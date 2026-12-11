@@ -1,0 +1,25 @@
+# Smoke test: the IBM tutorial's simulator problem (N2/STO-6G, 8 orbitals), tutorial-like settings.
+# Expect chemical accuracy in the first iteration (the tutorial reports the same).
+problem = "n2_sto6g"
+
+[runtime]
+total_cores = 2
+mem_budget_mb = 2000
+max_wall_s = 300
+
+[qpu]
+overhead_s = 1.0
+per_shot_s = 1e-5
+
+[policy]
+name = "fixed"
+initial_shots = 100000
+samples_per_batch = 1000
+num_batches = 2
+threads_per_batch = 1
+iterations = 3
+
+[[jobs]]
+job_id = "N2_1.00"
+pool = "N2_1.00"
+seed = 1

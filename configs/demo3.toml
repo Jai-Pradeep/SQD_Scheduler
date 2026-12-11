@@ -1,0 +1,38 @@
+# Three concurrent jobs (three N2 geometries, CAS(10e,12o) 6-31G) sharing 6 cores and one modeled QPU.
+# Development-sized: finishes in a few minutes on a laptop.
+problem = "n2_cas12"
+
+[runtime]
+total_cores = 6
+mem_budget_mb = 4000
+max_wall_s = 1800
+
+[qpu]
+overhead_s = 2.0
+per_shot_s = 2e-4      # 10k shots = 2 s of modeled QPU time
+
+[policy]
+name = "fixed"
+initial_shots = 10000
+shots_per_iteration = 5000
+samples_per_batch = 300
+num_batches = 2
+threads_per_batch = 1
+iterations = 5
+
+[[jobs]]
+job_id = "N2_1.00"
+pool = "N2_1.00"
+seed = 1
+
+[[jobs]]
+job_id = "N2_1.30"
+pool = "N2_1.30"
+arrival_s = 5.0
+seed = 2
+
+[[jobs]]
+job_id = "N2_2.00"
+pool = "N2_2.00"
+arrival_s = 10.0
+seed = 3
