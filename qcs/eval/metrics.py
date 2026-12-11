@@ -38,7 +38,10 @@ def evaluate(run_dir: Path) -> dict:
 
 
 def _f(x, fmt):
-    return "-" if x is None else format(x, fmt)
+    if x is None:
+        width = "".join(c for c in fmt.split(".")[0] if c.isdigit())
+        return "-".rjust(int(width) if width else 1)
+    return format(x, fmt)
 
 
 def print_table(ev: dict) -> None:
