@@ -1,0 +1,28 @@
+# Error-vs-cost grid (headroom study, step 1). Single job per run, fixed settings, run sequentially.
+#   python scripts/error_cost_grid.py configs/grid_error_cost.toml --dry-run
+#   python scripts/error_cost_grid.py configs/grid_error_cost.toml
+# Every iteration is logged, so one run with `iterations = 10` gives the full error-vs-cost curve for 1..10
+# iterations of that configuration. Error against the reference is computed later, in qcs/eval only.
+name = "grid_v1"
+problem = "n2_631g_fc"
+geometries = ["N2_1.00", "N2_1.30", "N2_2.00"]   # TUNING split only; held-out geometries are refused
+seeds = [11]                                      # job seed (recovery + subsampling RNG); same seed for every
+                                                  # configuration = common random numbers across the grid
+shots = [20000, 50000, 100000]                    # all requested before iteration 1 (pool prefix, so nested)
+samples_per_batch = [500, 1000, 2000]
+num_batches = [1, 2, 4]
+threads_per_batch = 1                             # 1 thread per batch: core-seconds comparable across K
+iterations = 10
+max_wall_s_per_run = 1200                         # a run hitting this keeps its finished iterations (stop=timeout)
+
+[runtime]
+total_cores = 4             # >= max(num_batches) * threads_per_batch
+mem_budget_mb = 5000
+
+[qpu]                       # modeled QPU time (not measured)
+overhead_s = 2.0
+per_shot_s = 2e-4
+
+[preflight]                 # checked before launch and before every run
+min_mem_available_mb = 2500
+max_load_per_core = 0.5     # 1-min load average / logical CPUs
