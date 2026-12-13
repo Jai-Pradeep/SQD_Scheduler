@@ -161,3 +161,88 @@ def test_run_alone_gives_slowdown_at_least_one():
     sd = slowdown(shared, alone)
     assert set(sd) == {j.job_id for j in jobs}
     assert all(v is not None and v > 0.9 for v in sd.values())  # sharing never makes a job much faster
+
+
+# ---- energy coverage safeguard ---------------------------------------------------------------------------------------
+
+def _small_b_policy():
+    # b = 10 draws far fewer strings than the fixture's recorded b = 200 runs: subspaces fall below the recorded range
+    return get_policy("fixed", initial_shots=20000, shots_per_iteration=5000, samples_per_batch=10, num_batches=2,
+                      iterations=3)
+
+
+def test_recorded_curve_classifies_coverage():
+    from qcs.sim.energy import recorded_curves as rc
+    c = next(iter(rc([FIXTURE]).values()))
+    assert c.coverage(c.d_min) == "in" and c.coverage(c.d_max) == "in"
+    assert c.coverage(c.d_min * 0.99) == "below" and c.coverage(c.d_max * 1.01) == "above"
+    # the flat hold that coverage guards against: outside the range mean() returns the end values
+    assert c.mean(c.d_min * 0.5, 0) == pytest.approx(c.mean(c.d_min, 0))
+    assert c.mean(c.d_max * 2.0, 0) == pytest.approx(c.mean(c.d_max, 0))
+
+
+def test_replay_refuses_energies_outside_recorded_range_by_default():
+    from qcs.sim.energy import EnergyCoverageError
+    cfg, jobs, _ = fixture_setup()
+    assert cfg.uncovered == "refuse"
+    with pytest.raises(EnergyCoverageError, match="below"):
+        Replay(cfg, jobs, _small_b_policy()).run()
+
+
+def test_replay_flag_mode_runs_and_counts_uncovered_batches(tmp_path):
+    cfg, jobs, _ = fixture_setup(uncovered="flag")
+    s = Replay(cfg, jobs, _small_b_policy(), tmp_path).run()
+    assert s["uncovered"] == "flag"
+    assert all(j["batches_below_coverage"] > 0 for j in s["jobs"])
+    lines = [json.loads(x) for x in (tmp_path / "telemetry.jsonl").read_text().splitlines()]
+    its = [x for x in lines if x["type"] == "iteration"]
+    assert its and all(len(x["energy_coverage"]) == len(x["batch_dims"]) for x in its)
+    n_below = sum(c == "below" for x in its for c in x["energy_coverage"])
+    assert n_below == sum(j["batches_below_coverage"] for j in s["jobs"])
+
+
+def test_in_range_replay_reports_full_coverage():
+    cfg, jobs, pol = fixture_setup()
+    r = Replay(cfg, jobs, pol)
+    s = r.run()
+    assert all(j["batches_below_coverage"] == 0 and j["batches_above_coverage"] == 0 for j in s["jobs"])
+    assert all(set(x["energy_coverage"]) == {"in"} for x in r.telemetry() if x["type"] == "iteration")
+
+
+def test_synthetic_replay_has_no_coverage_fields():
+    cfg, jobs, pol = fixture_setup()
+    cfg.energy = "synthetic"
+    r = Replay(cfg, jobs, pol)
+    s = r.run()
+    assert "batches_below_coverage" not in s["jobs"][0] and "uncovered" not in s
+    assert all("energy_coverage" not in x for x in r.telemetry() if x["type"] == "iteration")
+
+
+def test_unknown_uncovered_mode_is_rejected():
+    cfg, jobs, pol = fixture_setup(uncovered="clamp")
+    with pytest.raises(ValueError, match="uncovered"):
+        Replay(cfg, jobs, pol)
+
+
+def test_replay_validation_runs_and_reports_coverage_and_method(tmp_path):
+    """Mechanics only: the fixture is validated against ITSELF (in-sample), which says nothing about fidelity."""
+    import shutil
+
+    from qcs.eval.replay_validation import to_markdown, validate_run
+    run = tmp_path / "fixture"
+    shutil.copytree(FIXTURE, run)
+    (run / "config.json").write_text(json.dumps(dict(
+        policy=dict(name="fixed", initial_shots=20000, shots_per_iteration=5000, samples_per_batch=200,
+                    num_batches=2, iterations=3),
+        runtime=dict(total_cores=2, mem_budget_mb=1000), qpu=dict(overhead_s=0.2, per_shot_s=1e-6))))
+    res = validate_run(run, [run], seeds=(0,), cost_model=None)
+    assert set(res["jobs"]) == {"a", "b"}
+    # Even replaying a run against its own telemetry can step outside the recorded d range (replay's subspace draws
+    # differ from live), so validation flags such batches instead of refusing; the count must reach the report.
+    flagged = 0
+    for j in res["jobs"].values():
+        lo, hi = j["replay"]["batches_below_coverage"], j["replay"]["batches_above_coverage"]
+        assert lo >= 0 and hi >= 0 and j["strings"]
+        flagged += bool(lo or hi)
+    md = to_markdown([res], (0,), None)
+    assert f"outside the recorded d range | {flagged} of 2" in md and "leave-one-run-out" in md

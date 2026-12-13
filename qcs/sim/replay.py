@@ -12,7 +12,11 @@ Mirrors qcs/runtime.py decision for decision:
 
 What is modeled instead of run (all classical times in a replay are MODELED, and the summary says so):
   * subspace sizes: qcs.sim.pool.SubspaceProxy on the job's real shot pool;
-  * batch energies: a curve from qcs.sim.energy (recorded telemetry, or a synthetic curve for tests);
+  * batch energies: a curve from qcs.sim.energy (recorded telemetry, or a synthetic curve for tests). With recorded
+    telemetry, a batch whose subspace dimension is outside the recorded range of its pool has no supported energy:
+    by default (uncovered = "refuse") the replay raises EnergyCoverageError; with uncovered = "flag" it runs, tags
+    each iteration line with `energy_coverage` and counts the batches per job in the summary
+    (`batches_below_coverage`: optimistic energies, `batches_above_coverage`: pessimistic);
   * solve time: scale_job * d^alpha * (s + (1-s)/p) * lognormal noise, alpha and s from the cost model and the
     true per-job scale from telemetry (or the cost model default times scale_factor);
   * per-batch overhead (worker/IPC; ~0.35-0.5 s per batch in the n2_sto6g fixture) and prep time;
@@ -36,7 +40,7 @@ import numpy as np
 
 from qcs.models.cost import CostModel
 from qcs.quantum import ModeledQPU, QPUConfig
-from qcs.sim.energy import RecordedCurve, SyntheticCurve, recorded_curves
+from qcs.sim.energy import EnergyCoverageError, RecordedCurve, SyntheticCurve, recorded_curves
 from qcs.sim.pool import SimPool, SubspaceProxy, raw_stats, string_stats
 from qcs.types import (Action, ClusterView, IterationRecord, JobView, Policy, PolicyError, QuantumRecord,
                        RunningView)
@@ -68,6 +72,10 @@ class ReplayConfig:
     prep_s: float = 0.1  # per iteration, when telemetry gives none
     carry_frac: float = 1.0
     cost_model: str | None = None
+    uncovered: str = "refuse"  # recorded energy outside the recorded d range: "refuse" (raise) or "flag" (record)
+
+
+UNCOVERED_MODES = ("refuse", "flag")
 
 
 @dataclass
@@ -92,6 +100,7 @@ class _Solve:
     prep_s: float
     n_shots: int
     batches: list[_Batch]
+    coverage: tuple[str, ...] = ()  # per batch, recorded energy only: "below" / "in" / "above"
 
 
 @dataclass
@@ -113,6 +122,8 @@ class _Job:
     best: float | None = None
     t_done: float | None = None
     stop_reason: str | None = None
+    n_below: int = 0  # batches below / above the recorded d range (only with uncovered = "flag")
+    n_above: int = 0
 
     @property
     def ready(self) -> bool:
@@ -124,6 +135,8 @@ class Replay:
         ids = [j.job_id for j in jobs]
         if len(set(ids)) != len(ids):
             raise ValueError("job ids must be unique")
+        if cfg.uncovered not in UNCOVERED_MODES:
+            raise ValueError(f"uncovered must be one of {UNCOVERED_MODES}, got {cfg.uncovered!r}")
         self.cfg, self.policy = cfg, policy
         self.cm = CostModel.load(cfg.cost_model)
         curves = recorded_curves(cfg.telemetry, self.cm.model["time"]) if cfg.energy == "recorded" else {}
@@ -230,6 +243,17 @@ class Replay:
         it = len(j.history)
         drawn = [j.proxy.batch(j.n_shots, a.samples_per_batch, a.max_dim, j.rng) for _ in range(a.num_batches)]
         dims = [len(s) ** 2 for s, _ in drawn]
+        coverage = ()
+        if isinstance(j.curve, RecordedCurve):
+            coverage = tuple(j.curve.coverage(d) for d in dims)
+            out = [(d, c) for d, c in zip(dims, coverage) if c != "in"]
+            if out and self.cfg.uncovered == "refuse":
+                raise EnergyCoverageError(
+                    f"{j.spec.job_id} ({j.spec.pool}) iteration {it}: subspace dims {[d for d, _ in out]} are "
+                    f"{sorted({c for _, c in out})} the recorded range [{j.curve.d_min:.0f}, {j.curve.d_max:.0f}]; "
+                    "the recorded curve has no energy there (below = optimistic, above = pessimistic)")
+            j.n_below += sum(c == "below" for c in coverage)
+            j.n_above += sum(c == "above" for c in coverage)
         energies = j.curve.batch_energies(dims, it, j.rng)
         share = a.mem_reserve_mb / max(1, a.num_batches)
         batches = []
@@ -239,7 +263,7 @@ class Replay:
             batches.append(_Batch(a.threads_per_batch, self.now, self.now + solve + j.overhead_s, solve, share,
                                   peak, d, s, w, e))
         self.free_cores -= a.cores
-        j.solve = _Solve(a, t_start, prep, j.n_shots, batches)
+        j.solve = _Solve(a, t_start, prep, j.n_shots, batches, coverage)
 
     def _collect(self, j: _Job) -> bool:
         s = j.solve
@@ -269,7 +293,8 @@ class Replay:
                 core_seconds=sum(b.cores * (b.t_done - b.t_submit) for b in s.batches))
             j.history.append(rec)
             j.solve = None
-            self._log("iteration", **dataclasses.asdict(rec))
+            extra = {"energy_coverage": list(s.coverage)} if s.coverage else {}
+            self._log("iteration", **dataclasses.asdict(rec), **extra)
         return progressed
 
     # ---- main loop ---------------------------------------------------------------------------------------------
@@ -346,12 +371,16 @@ class Replay:
                 peak_mem_mb=max(mems) if mems else 0.0)
             if isinstance(j.curve, SyntheticCurve):
                 row["synthetic_limit"] = j.curve.e_limit
+            else:
+                row.update(recorded_d_range=[j.curve.d_min, j.curve.d_max],
+                           batches_below_coverage=j.n_below, batches_above_coverage=j.n_above)
             jobs.append(row)
         done = [x["t_done"] for x in jobs if x["t_done"] is not None]
+        extra = {"uncovered": self.cfg.uncovered} if self.cfg.energy == "recorded" else {}
         return dict(policy=self.policy.name, mode="replay", energy_source=self.cfg.energy,
                     classical_times="MODELED (replay)", quantum_times="MODELED", seed=self.cfg.seed,
                     total_cores=self.cfg.total_cores, mem_budget_mb=self.cfg.mem_budget_mb,
-                    makespan_s=max(done) if done else None, jobs=jobs)
+                    makespan_s=max(done) if done else None, jobs=jobs, **extra)
 
 
 def _jsonable(o):

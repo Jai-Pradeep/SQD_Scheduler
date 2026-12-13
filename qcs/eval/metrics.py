@@ -35,7 +35,11 @@ def p95(xs: list[float]) -> float | None:
 
 
 def evaluate(run_dir: Path) -> dict:
-    s = json.loads((Path(run_dir) / "summary.json").read_text())
+    return evaluate_summary(json.loads((Path(run_dir) / "summary.json").read_text()), str(run_dir))
+
+
+def evaluate_summary(s: dict, run: str = "<in memory>") -> dict:
+    """evaluate() on a summary dict (e.g. the return value of Replay.run()), without a run directory."""
     rows = []
     for j in s["jobs"]:
         ref, kind = job_reference(j)
@@ -52,7 +56,7 @@ def evaluate(run_dir: Path) -> dict:
         mean_error_mha=(sum(r["error_mha"] for r in rows if r["error_mha"] is not None) /
                         max(1, sum(r["error_mha"] is not None for r in rows))),
     )
-    return dict(run=str(run_dir), jobs=rows, totals=totals)
+    return dict(run=run, jobs=rows, totals=totals)
 
 
 def _f(x, fmt):
