@@ -1,12 +1,20 @@
 """Replay-vs-live validation on real 16-orbital grid telemetry (Dev B's simulator, unmodified). Read-only.
 
+  python scripts/replay_validate.py data/n2_631g_fc/telemetry/grid_v1 [out.json]
+
+VERSION 0: produced the evidence in docs/replay_calibration_plan.md §1. It is NOT yet the §4/§5 evaluation (no
+F1/F2 folds, no Kendall tau, no timing flag), and its energy line measures replay's gain from the LIVE iteration-0
+energy, which §4.3 replaces with each side's own iteration 0 plus a separate level error. To be extended to §4.
+
 For every completed grid run: replay it with FixedPolicy at the same (shots, b, K), energy="recorded" built from all
 OTHER runs (the replayed run is excluded: out-of-sample), and compare per iteration with the live recording:
   strings  = CI strings per spin (mean over batches)          [live: measured | replay: simulated]
   energy   = best energy, relative to the live iteration-0 value, mHa
-  core_s   = cumulative core-seconds                           [live: measured | replay: modeled]
-Also measures from live telemetry the per-batch overhead (core-seconds held beyond the measured solve) and prep_s,
-which replay currently takes from the 8-orbital fixture (0.4 s and 0.1 s).
+  core_s   = cumulative ALLOCATED core-seconds (cores reserved x time held; not CPU time)
+                                                               [live: measured | replay: modeled]
+Also measures from live telemetry the per-batch overhead (allocated time beyond the measured solve) and prep_s.
+In energy="recorded" mode replay already derives both from the recorded telemetry (qcs/sim/energy.py); the
+0.4 s / 0.1 s fixture defaults apply only in synthetic mode.
 No reference energies are read (energies are compared live vs replay only).
 """
 import json
@@ -33,8 +41,6 @@ for p in runs:
     r = json.loads((p / "config.json").read_text())["run"]
     live = its(p)
     for x in live:
-        for s in x["batch_solve_s"]:
-            pass
         held = x["core_seconds"] / x["threads_per_batch"]
         overhead[r["geometry"]].append((held - sum(x["batch_solve_s"])) / len(x["batch_solve_s"]))
         prep[r["geometry"]].append(x["prep_s"])
