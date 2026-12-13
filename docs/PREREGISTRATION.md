@@ -1,4 +1,6 @@
-# Pre-registration: resource-efficiency policies for SQD jobs (phase 2)
+# UNAPPROVED DRAFT — Pre-registration: resource-efficiency policies for SQD jobs (phase 2)
+
+**This is not an approved protocol. It governed no experiment or analysis in this repository.**
 
 > **STATUS: UNAPPROVED DRAFT. Committed 2026-12-13 only to preserve it.**
 > - It is **not approved**, it is **not** a prospective registration, and none of its values are frozen:

@@ -95,7 +95,7 @@ Per job and in total: error vs reference (mHa) and whether it is < 1.6 mHa; JCT 
 
 | Problem | Orbitals, electrons | FCI space | Use |
 |---|---|---|---|
-| `n2_sto6g` | 8, (5,5) | 3,136 | tutorial simulator example: smoke test (reaches 0.128 mHa, as the tutorial does) |
+| `n2_sto6g` | 8, (5,5) | 3,136 | tutorial simulator example: smoke test (reaches 0.128 mHa with the committed pool, as the tutorial does; an earlier recorded smoke run gave 18.5 mHa, see `experiments/README.md` §1) |
 | `n2_cas12` | 12, (5,5) | 627k | fast development (solves ≈ 1–4 s) |
 | `n2_631g_fc` | 16, (5,5) | 19.1M | **main experiment**: measured with 20k shots, b=250/500/1000 gives d=12k/27k/68k, 2.3/4.2/9.2 s on 1 thread, 1.0/1.6/3.3 s on 4 threads, error 16.5 mHa after one iteration |
 

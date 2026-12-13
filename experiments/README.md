@@ -74,8 +74,8 @@ runs). Committed evidence lives here; the two `results/` sub-folders inside `07_
   core-seconds depending on the setting; extra batches cost 2.2–5× and help consistently only at 1.30 Å;
   18.4% of multi-batch core-seconds go to duplicate batches; gains per core-second fall 32–60× from iteration 2
   to 10; oracle headroom 32–64% (in-sample).
-- **Known issue:** `REPORT.md` limitation 4 calls the samples "noiseless"; they carry p = 0.01 bit-flip noise.
-  The file is kept as produced; this note is the correction.
+- **Correction (2026-12-14):** `REPORT.md` limitation 4 originally called the samples "noiseless"; they carry
+  p = 0.01 synthetic bit-flip noise. That one sentence was corrected in place (marked there); no result changed.
 - **Not yet done:** Dev B has not reviewed the five analysis modules.
 
 ## 4. Interim analyses — SUPERSEDED

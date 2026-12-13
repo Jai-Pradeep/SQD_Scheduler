@@ -64,7 +64,7 @@ results/<timestamp>_<config>_<policy>/{config.json, telemetry.jsonl, summary.jso
 ## Verified facts the design relies on
 
 - The stepper reproduces `diagonalize_fermionic_hamiltonian` (StandardPolicy, symmetrize_spin, HF initial occupancies, `solve_sci_batch(spin_sq=0, max_cycle=200)`) energy for energy, including noisy pools and `max_dim`.
-- `n2_sto6g` matches the tutorial: HF -108.464958, CCSD -108.593331, FCI -108.595987, and SQD error 0.128 mHa.
+- `n2_sto6g` matches the tutorial: HF -108.464958, CCSD -108.593331, FCI -108.595987, and SQD error 0.128 mHa (with the committed pool; an earlier recorded smoke run gave 18.5 mHa, see `experiments/README.md` §1).
 - LUCJ must be built with `optimize=True`. Without it, the state is about 99% Hartree–Fock and sampling yields almost no new strings.
 - WSL2 supports resetting the per-process peak-RSS counter (`/proc/self/clear_refs` = 5), so persistent workers can measure peak memory per solve.
 - Laptop: 8 physical / 16 logical cores, about 7.5 GB RAM in WSL. The FCI reference for the 16-orbital problem takes about 7 min on 4 threads.

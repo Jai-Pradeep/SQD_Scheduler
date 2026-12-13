@@ -30,7 +30,8 @@ OMP_NUM_THREADS=4 python scripts/gen_pools.py --problem n2_631g_fc --ref-only --
 ## Run
 
 ```bash
-python scripts/run_experiment.py configs/smoke.toml      # tutorial's N2/STO-6G: ~0.13 mHa error, a few seconds
+python scripts/run_experiment.py configs/smoke.toml      # tutorial's N2/STO-6G: ~0.13 mHa error with the committed pool, a few seconds
+                                                         # (an earlier recorded run gave 18.5 mHa: experiments/README.md §1)
 python scripts/run_experiment.py configs/demo3.toml      # 3 jobs, 12 orbitals, 6 cores: ~1 min
 python scripts/run_experiment.py configs/main3.toml      # 3 jobs, 16 orbitals (main problem): several minutes
 python scripts/run_experiment.py configs/demo3.toml --policy fixed --param num_batches=4

@@ -84,3 +84,5 @@ Architecture: [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md).
   differ, the samples are near-uniform noise, and the random/reversed-bit-order controls are still pending.
 - That the draft pre-registration governed the experiments (it is an unapproved draft).
 - Any number from `experiments/04_interim_analyses_SUPERSEDED/`.
+- The smoke test (8-orbital tutorial problem, 0.128 mHa) as a performance result: it is a functional check only,
+  and an earlier recorded smoke run with the same config gave 18.5 mHa (`experiments/README.md` §1).
