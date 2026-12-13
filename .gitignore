@@ -22,3 +22,4 @@ __pycache__/
 # Experiment outputs (one folder per run; share summaries, not raw runs)
 results/
 scripts/logs/
+CLAUDE.local.md
