@@ -29,6 +29,14 @@ Liveness: if nothing is running and no plan fits in memory, the best job still g
 clipped to the free memory (otherwise the runtime would deadlock). Memory is not binding at laptop scale.
 
 Every threshold below is a parameter; tune them only on the TUNING split.
+
+Ablation switches (batch 3). Each removes ONE component and defaults to the full policy:
+  use_novelty=False      shots follow `fixed`'s schedule: before iteration t the job has initial_shots +
+                         shots_per_iteration * t shots; missing shots are requested and the job waits for them, as
+                         in `fixed` (no Good-Toulmin / missing-mass decision about shots).
+  use_batch_value=False  K = first_batches on the first iteration (as before), then K stays 1: only threads grow.
+  use_stop_rule=False    no convergence/saturation stop: the job stops at max_iterations (set it to tuned fixed's
+                         iteration count for the ablation).
 """
 from __future__ import annotations
 
@@ -69,6 +77,11 @@ class GoodputPolicy:
     min_marginal_frac: float = 0.5
     mem_safety: float = 1.5
     cost_model: str | None = None  # path to a cost_model.json (default data/cost_model.json)
+    # --- ablation switches (all True = the full policy) ---
+    use_novelty: bool = True
+    use_batch_value: bool = True
+    use_stop_rule: bool = True
+    shots_per_iteration: int = 0  # shot schedule used only when use_novelty=False (same meaning as in `fixed`)
     name: str = "goodput"
     _cm: CostModel = field(init=False, repr=False)
     _stop: StopRule = field(init=False, repr=False)
@@ -89,12 +102,19 @@ class GoodputPolicy:
     def stop_reason(self, job: JobView) -> str | None:
         if job.iterations >= self.max_iterations:
             return "max_iterations"
-        if not job.history:
+        if not job.history or not self.use_stop_rule:
             return None
         mm = job_missing_mass(job) if self._shot_budget(job) > 0 else 0.0
         return self._stop.check([r.best_energy for r in job.history], mm)
 
+    def scheduled_shots_missing(self, job: JobView) -> int:
+        """use_novelty=False: shots still missing before the next iteration under `fixed`'s schedule."""
+        target = self.initial_shots + self.shots_per_iteration * job.iterations
+        return min(self._shot_budget(job), max(0, target - job.shots_available))
+
     def shots_to_request(self, job: JobView) -> int:
+        if not self.use_novelty:
+            return 0  # the schedule is handled in decide(): the job waits for its scheduled shots
         budget = self._shot_budget(job)
         if budget <= 0 or job_missing_mass(job) < self.tau_missing_mass:
             return 0
@@ -145,7 +165,8 @@ class GoodputPolicy:
             best = None
             for jid, pl in plans.items():
                 cur = self._rate(pl.view, pl.k, pl.p)
-                opts = ([(pl.k + 1, pl.p)] if pl.k < self.max_batches else []) + \
+                more_k = pl.k < self.max_batches and (self.use_batch_value or pl.view.job.iterations == 0)
+                opts = ([(pl.k + 1, pl.p)] if more_k else []) + \
                        ([(pl.k, pl.p + 1)] if pl.p < self.max_threads else [])
                 for k, p in opts:
                     dc = k * p - pl.cores
@@ -177,6 +198,9 @@ class GoodputPolicy:
                 continue
             if self.stop_reason(job):
                 actions[job.job_id] = Action(stop=True)
+                continue
+            if not self.use_novelty and (missing := self.scheduled_shots_missing(job)) > 0:
+                actions[job.job_id] = Action(request_shots=missing)
                 continue
             solvable.append((job, self.shots_to_request(job)))
         plans = self.allocate([j for j, _ in solvable], cluster)

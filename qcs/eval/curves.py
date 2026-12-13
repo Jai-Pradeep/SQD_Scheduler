@@ -48,7 +48,11 @@ def read_run(run_dir: str | Path) -> tuple[dict, list[dict]]:
 
 
 def job_curves(run_dir: str | Path) -> dict[str, list[Point]]:
-    summary, lines = read_run(run_dir)
+    return job_curves_from(*read_run(run_dir))
+
+
+def job_curves_from(summary: dict, lines: list[dict]) -> dict[str, list[Point]]:
+    """job_curves() on an in-memory summary and telemetry (Replay.run() and Replay.telemetry())."""
     jobs = {j["job_id"]: j for j in summary["jobs"]}
     quantum = defaultdict(list)
     for x in lines:
@@ -143,10 +147,21 @@ def run_point(run_dir: str | Path) -> dict:
     """Totals used by Pareto plots: total core-s, QPU-s, shots, mean and max final error, mean/p95 JCT."""
     from qcs.eval.metrics import evaluate
 
-    ev = evaluate(Path(run_dir))
+    return _point(evaluate(Path(run_dir)))
+
+
+def run_point_from(summary: dict, run: str = "<in memory>") -> dict:
+    """run_point() on an in-memory summary."""
+    from qcs.eval.metrics import evaluate_summary
+
+    return _point(evaluate_summary(summary, run))
+
+
+def _point(ev: dict) -> dict:
     errs = [r["error_mha"] for r in ev["jobs"] if r["error_mha"] is not None]
     t = ev["totals"]
-    return dict(run=str(run_dir), policy=t["policy"], mode=t["mode"], core_s=t["core_seconds"],
-                qpu_s=t["qpu_service_s"], shots=t["shots"], mean_error_mha=sum(errs) / len(errs) if errs else None,
+    return dict(run=ev["run"], policy=t["policy"], mode=t["mode"], core_s=t["core_seconds"],
+                qpu_s=t["qpu_service_s"], shots=t["shots"], makespan_s=t["makespan_s"],
+                mean_error_mha=sum(errs) / len(errs) if errs else None,
                 max_error_mha=max(errs) if errs else None, mean_jct_s=t["mean_jct_s"], p95_jct_s=t["p95_jct_s"],
                 ref_kinds=sorted({r["ref_kind"] for r in ev["jobs"]}))
