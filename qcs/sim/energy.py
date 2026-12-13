@@ -2,9 +2,13 @@
 
 RecordedCurve (preferred): built from live telemetry of the same problem and pool (`iteration` lines).
     Every recorded batch gives a point (d, E). E(d) is the non-increasing least-squares fit of those points in
-    log d (pool-adjacent-violators), interpolated linearly in log d and held flat outside the recorded range: replay
-    never invents improvements beyond the largest recorded subspace. Batch noise sigma = median of the recorded
-    per-iteration batch standard deviations (K >= 2).
+    log d (pool-adjacent-violators), interpolated linearly in log d and held flat outside the recorded range. Batch
+    noise sigma = median of the recorded per-iteration batch standard deviations (K >= 2).
+    COVERAGE. Outside [d_min, d_max] the flat hold is not an estimate, and it is biased in a known direction:
+      below d_min  a smaller subspace gets the energy of the smallest RECORDED one: OPTIMISTIC (too low an error);
+      above d_max  a larger subspace gets no credit beyond the largest recorded one: PESSIMISTIC.
+    `coverage(d)` says which case applies. qcs.sim.replay refuses such batches by default (EnergyCoverageError);
+    with ReplayConfig.uncovered = "flag" it runs and records them instead. Neither mode invents a value.
     Also recovered from the same telemetry, as the replay's ground truth for classical costs (all MODELED in
     replay): the job's solve-time scale (fitted on every batch, no min_dim cut), per-batch overhead
     (allocated time - solve time, worker/IPC cost), and prep time.
@@ -65,6 +69,10 @@ def _isotonic_decreasing(x: np.ndarray, y: np.ndarray) -> np.ndarray:
     return np.concatenate([[s / c] * c for s, c in blocks])
 
 
+class EnergyCoverageError(ValueError):
+    """A replayed batch's subspace dimension lies outside the recorded telemetry's range for its pool."""
+
+
 @dataclass
 class RecordedCurve:
     log_d: np.ndarray
@@ -73,6 +81,23 @@ class RecordedCurve:
     log_scale: float | None = None  # solve-time scale of this pool (cost-model shape), from recorded batches
     overhead_s: float | None = None
     prep_s: float | None = None
+
+    @property
+    def d_min(self) -> float:
+        return float(np.exp(self.log_d[0]))
+
+    @property
+    def d_max(self) -> float:
+        return float(np.exp(self.log_d[-1]))
+
+    def coverage(self, d: float) -> str:
+        """'below', 'in' or 'above' the recorded range of d (endpoints are inside)."""
+        ld = np.log(max(d, 1.0))
+        if ld < self.log_d[0] - 1e-12:
+            return "below"
+        if ld > self.log_d[-1] + 1e-12:
+            return "above"
+        return "in"
 
     def mean(self, d: float, it: int) -> float:
         return float(np.interp(np.log(max(d, 1.0)), self.log_d, self.energy))

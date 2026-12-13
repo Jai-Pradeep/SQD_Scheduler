@@ -26,6 +26,10 @@ Guards (CLAUDE.md, batch 3 section 0):
   * Without --dry-run: energy must be "recorded" (synthetic curves are not results) and the 16-orbital cost model
     data/n2_631g_fc/cost_model.json must exist (the legacy 12-orbital one would mis-model solve times).
   * --dry-run writes everything under results/ (gitignored) and never touches docs/results/.
+  * Recorded energy is only defined inside the recorded subspace-dimension range of each pool. A replay that needs
+    an energy outside it fails with EnergyCoverageError (qcs.sim.replay, uncovered = "refuse"); the failure is a
+    record like any other failed replay (the point cannot qualify) and is counted separately as n_coverage_refused,
+    so grid points the telemetry cannot evaluate are visible, never silently scored.
 """
 from __future__ import annotations
 
@@ -203,9 +207,15 @@ def point_stats(recs: list[dict], lam: float = LAMBDA, target: float = TARGET_MH
                 else float("inf") for r in recs]
     scores = [score(r, lam) if "error" not in r else float("inf") for r in recs]
     return dict(params=recs[0]["params"], seeds=sorted(r["seed"] for r in recs), n_failed=len(recs) - len(ok),
+                n_coverage_refused=sum(is_coverage_refusal(r) for r in recs),
                 median_error_mha=med_err, median_mean_error_mha=statistics.median(mean_err),
                 median_score=statistics.median(scores),
                 qualifies=bool(jobs) and len(ok) == len(recs) and all(e <= target for e in med_err.values()))
+
+
+def is_coverage_refusal(rec: dict) -> bool:
+    """A replay refused because it left the recorded telemetry's subspace range (qcs.sim.energy)."""
+    return rec.get("error", "").startswith("EnergyCoverageError")
 
 
 def select(records: list[dict], lam: float = LAMBDA, target: float = TARGET_MHA) -> dict:
@@ -230,7 +240,8 @@ def select(records: list[dict], lam: float = LAMBDA, target: float = TARGET_MHA)
                 n_qualifying=len(qual), median_score=stats[i]["median_score"],
                 median_error_mha=stats[i]["median_error_mha"],
                 median_mean_error_mha=stats[i]["median_mean_error_mha"],
-                n_failed_points=sum(s["n_failed"] > 0 for s in stats))
+                n_failed_points=sum(s["n_failed"] > 0 for s in stats),
+                n_coverage_refused_points=sum(s["n_coverage_refused"] > 0 for s in stats))
 
 
 # ---- phases --------------------------------------------------------------------------------------------------------
@@ -259,7 +270,8 @@ def check_inputs(args) -> Settings:
 
 
 def telemetry_coverage(st: Settings) -> None:
-    """Print the recorded d range per pool (a policy that grows d beyond it gets no credit in replay)."""
+    """Print the recorded d range per pool. Replay refuses any batch outside it (EnergyCoverageError): below the
+    range the flat-held curve would be optimistic, above it pessimistic."""
     if st.energy != "recorded":
         return
     from qcs.sim.energy import load_iterations
@@ -304,6 +316,9 @@ def phase_tune(args, st: Settings) -> None:
               f"score {w['median_score']:.1f}")
         if any("error" in r for r in recs):
             print(f"  WARNING: {sum('error' in r for r in recs)} replays failed; see {out / 'runs.jsonl'}")
+        if w["n_coverage_refused_points"]:
+            print(f"  COVERAGE: {w['n_coverage_refused_points']}/{w['n_points']} grid points left the recorded "
+                  "telemetry range on at least one seed and were refused (not scored)")
     if "fixed" in order:
         winners["tutorial_fixed"] = dict(policy="fixed", params=TUTORIAL_FIXED, rule="not tuned (tutorial default)")
         tut = [r for r in recs_by["fixed"] if _key(r["params"]) == _key(TUTORIAL_FIXED)]

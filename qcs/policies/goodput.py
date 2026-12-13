@@ -34,7 +34,9 @@ Ablation switches (batch 3). Each removes ONE component and defaults to the full
   use_novelty=False      shots follow `fixed`'s schedule: before iteration t the job has initial_shots +
                          shots_per_iteration * t shots; missing shots are requested and the job waits for them, as
                          in `fixed` (no Good-Toulmin / missing-mass decision about shots).
-  use_batch_value=False  K = first_batches on the first iteration (as before), then K stays 1: only threads grow.
+  use_batch_value=False  from iteration 1 on, K stays 1: only threads grow. On the FIRST iteration nothing changes:
+                         K starts at first_batches and may still grow by the batch-value rule, exactly as in the
+                         full policy (so the switch removes batch value after iteration 0 only).
   use_stop_rule=False    no convergence/saturation stop: the job stops at max_iterations (set it to tuned fixed's
                          iteration count for the ablation).
 """

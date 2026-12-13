@@ -9,6 +9,17 @@ job: iterations, shots, final error vs FCI (mHa), JCT, core-seconds; and per ite
         --out docs/results/replay_validation.md [--seeds 0 1 2 3 4] [--cost-model ...]
 
 Live classical times are MEASURED; replay classical times are MODELED; QPU time is MODELED in both.
+
+Coverage: replays here run with uncovered = "flag" (qcs.sim.replay), so a batch whose subspace dimension falls
+outside the recorded range of the OTHER runs is still replayed, but counted: such a batch's energy is the flat-held
+curve end (below the range: optimistic; above: pessimistic), not an estimate. Its row is marked and the counts are in
+the summary; read every comparison that includes such batches as contaminated by that hold.
+
+Limitation (state it with any number from here): leave-one-run-out removes only the run itself. The pool's energy
+curve is still fitted on its sibling runs (same pool, same shot prefix, same job seed, neighbouring settings), so this
+is close to an in-sample check. docs/replay_calibration_plan.md asks for calibrate/validate folds by b instead
+(F1: calibrate on b = 500 and 2000, validate on b = 1000; F2: the reverse, an extrapolation test), which this module
+does not implement yet.
 """
 from __future__ import annotations
 
@@ -50,10 +61,15 @@ def validate_run(run: Path, others: list[Path], seeds, cost_model: str | None) -
     for s in seeds:
         rc = ReplayConfig(total_cores=rt.get("total_cores", 4), mem_budget_mb=rt.get("mem_budget_mb", 5000),
                           qpu=QPUConfig(**cfg.get("qpu", {})), max_wall_s=rt.get("max_wall_s", 3600) * 10, seed=s,
-                          energy="recorded", telemetry=[str(o) for o in others], cost_model=cost_model)
+                          energy="recorded", telemetry=[str(o) for o in others], cost_model=cost_model,
+                          uncovered="flag")
         rep = Replay(rc, jobs, get_policy(name, **pol))
         summ = rep.run()
         ev = {r["job_id"]: r for r in evaluate_summary(summ)["jobs"]}
+        cov = {r["job_id"]: (r.get("batches_below_coverage", 0), r.get("batches_above_coverage", 0))
+               for r in summ["jobs"]}
+        for jid, (lo, hi) in cov.items():
+            ev[jid] = {**ev[jid], "below": lo, "above": hi}
         its = _iterations(rep.telemetry())
         per_seed.append((ev, its))
     for jid, lv in live_ev.items():
@@ -73,7 +89,9 @@ def validate_run(run: Path, others: list[Path], seeds, cost_model: str | None) -
                         shots=statistics.median(r["shots"] for r in reps),
                         error_mha=statistics.median(r["error_mha"] for r in reps),
                         jct_s=statistics.median(r["jct_s"] for r in reps),
-                        core_s=statistics.median(r["core_seconds"] for r in reps)),
+                        core_s=statistics.median(r["core_seconds"] for r in reps),
+                        batches_below_coverage=sum(r["below"] for r in reps),
+                        batches_above_coverage=sum(r["above"] for r in reps)),
             strings=strings)
     return out
 
@@ -89,8 +107,10 @@ def validate(runs: list[Path], seeds=(0, 1, 2, 3, 4), cost_model: str | None = N
 def to_markdown(res: list[dict], seeds, cost_model: str | None) -> str:
     L = ["| run | job | iters live/replay | shots live/replay | error mHa live | error mHa replay | "
          "JCT s live | JCT s replay | core-s live | core-s replay | strings it0 live/replay | "
-         "strings last it live/replay |", "|---" * 12 + "|"]
+         "strings last it live/replay | replay batches below/above recorded d range (all seeds) |",
+         "|---" * 13 + "|"]
     d_err, r_jct, r_core, r_str0, r_strl = [], [], [], [], []
+    n_rows = n_flagged = 0
     for r in res:
         for jid, j in r["jobs"].items():
             lv, rp, st = j["live"], j["replay"], j["strings"]
@@ -102,9 +122,13 @@ def to_markdown(res: list[dict], seeds, cost_model: str | None) -> str:
                 r_strl.append(st[-1][2] / st[-1][1])
             s0 = f"{st[0][1]:.0f}/{st[0][2]:.0f}" if st else "-"
             sl = f"{st[-1][1]:.0f}/{st[-1][2]:.0f}" if st else "-"
+            lo, hi = rp.get("batches_below_coverage", 0), rp.get("batches_above_coverage", 0)
+            n_rows += 1
+            n_flagged += bool(lo or hi)
+            cv = f"**{lo}/{hi}**" if lo or hi else "0/0"
             L.append(f"| {r['run']} | {jid} | {lv['iterations']}/{rp['iterations']:g} | {lv['shots']}/{rp['shots']:g} "
                      f"| {lv['error_mha']:.2f} | {rp['error_mha']:.2f} | {lv['jct_s']:.1f} | {rp['jct_s']:.1f} "
-                     f"| {lv['core_s']:.1f} | {rp['core_s']:.1f} | {s0} | {sl} |")
+                     f"| {lv['core_s']:.1f} | {rp['core_s']:.1f} | {s0} | {sl} | {cv} |")
 
     def q(xs, fmt):
         xs = sorted(xs)
@@ -119,7 +143,10 @@ def to_markdown(res: list[dict], seeds, cost_model: str | None) -> str:
         f"| JCT, replay / live | {q(r_jct, '.2f')} |",
         f"| core-seconds, replay / live | {q(r_core, '.2f')} |",
         f"| strings per batch, iteration 0, replay / live | {q(r_str0, '.2f')} |",
-        f"| strings per batch, last iteration, replay / live | {q(r_strl, '.2f')} |", ""]
+        f"| strings per batch, last iteration, replay / live | {q(r_strl, '.2f')} |",
+        f"| job rows with replay batches outside the recorded d range | {n_flagged} of {n_rows} |", "",
+        "Validation method: leave-one-run-out (near in-sample: sibling runs of the same pool stay in the curve). "
+        "Not the b-fold design of docs/replay_calibration_plan.md.\n"]
     return "\n".join(head + L) + "\n"
 
 

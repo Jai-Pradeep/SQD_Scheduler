@@ -261,3 +261,13 @@ def test_no_stop_rule_runs_to_max_iterations():
     pol = GoodputPolicy(use_stop_rule=False, max_iterations=5)
     assert not pol.decide([job], CLUSTER)["a"].stop
     assert pol.decide([_job(5, energies=flat + [-109.0])], CLUSTER)["a"].stop  # iteration cap still applies
+
+
+def test_coverage_refusals_are_counted_separately_and_never_win():
+    recs = [_rec(0, s, [1.0, 1.0], core=10) for s in range(3)] + [_rec(1, s, [1.0, 1.2], core=50) for s in range(3)]
+    recs[1] = dict(label="fixed", policy="fixed", params={"p": 0}, point=0, seed=1,
+                   error="EnergyCoverageError: N2_1.00 iteration 0: subspace dims [9] are ['below'] the range")
+    w = sweep.select(recs)
+    assert w["params"] == {"p": 1}  # the cheaper point cannot be scored on one seed, so it cannot qualify
+    assert w["n_coverage_refused_points"] == 1 and w["n_failed_points"] == 1
+    assert sweep.is_coverage_refusal(recs[1]) and not sweep.is_coverage_refusal(recs[0])
