@@ -1,0 +1,3 @@
+# Third-party inputs and derived sample files are fetched/regenerated, never committed (see README.md).
+downloads/
+data/*.npz

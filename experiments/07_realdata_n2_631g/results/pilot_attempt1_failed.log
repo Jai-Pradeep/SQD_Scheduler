@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "<projects>/QCS-realdata/scripts/run_sqd.py", line 173, in <module>
+    main()
+  File "<projects>/QCS-realdata/scripts/run_sqd.py", line 119, in main
+    packages={m: __import__(m).__version__ for m in ("numpy", "pyscf", "qiskit_addon_sqd", "scipy")})
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: module 'qiskit_addon_sqd' has no attribute '__version__'
+exit 1

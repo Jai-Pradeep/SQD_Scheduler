@@ -1,0 +1,254 @@
+[
+ {
+  "metric": "core_s",
+  "target": "best+1",
+  "tier1": 774.9549085310027,
+  "tier2": null,
+  "tier3": null,
+  "oracle": {
+   "N2_1.00": "100k shots, b=500, K=1, t=8",
+   "N2_1.30": "50k shots, b=500, K=4, t=8",
+   "N2_2.00": "100k shots, b=500, K=1, t=10"
+  }
+ },
+ {
+  "metric": "core_s",
+  "target": "best+2",
+  "tier1": 546.6657673290028,
+  "tier2": null,
+  "tier3": null,
+  "oracle": {
+   "N2_1.00": "100k shots, b=500, K=1, t=7",
+   "N2_1.30": "50k shots, b=500, K=2, t=10",
+   "N2_2.00": "100k shots, b=500, K=1, t=9"
+  }
+ },
+ {
+  "metric": "core_s",
+  "target": "best+3",
+  "tier1": 301.2012798800097,
+  "tier2": null,
+  "tier3": null,
+  "oracle": {
+   "N2_1.00": "100k shots, b=500, K=1, t=5",
+   "N2_1.30": "50k shots, b=500, K=1, t=10",
+   "N2_2.00": "100k shots, b=500, K=1, t=7"
+  }
+ },
+ {
+  "metric": "core_s",
+  "target": "best+5",
+  "tier1": 164.55975055000636,
+  "tier2": 212.23873042400555,
+  "tier3": 253.7929588770039,
+  "oracle": {
+   "N2_1.00": "100k shots, b=500, K=1, t=3",
+   "N2_1.30": "100k shots, b=500, K=1, t=5",
+   "N2_2.00": "100k shots, b=500, K=1, t=6"
+  }
+ },
+ {
+  "metric": "core_s",
+  "target": "frac 0.5",
+  "tier1": 100.16075515900411,
+  "tier2": 118.27258094300487,
+  "tier3": 275.31463027400605,
+  "oracle": {
+   "N2_1.00": "100k shots, b=500, K=1, t=4",
+   "N2_1.30": "100k shots, b=500, K=1, t=4",
+   "N2_2.00": "100k shots, b=500, K=1, t=3"
+  }
+ },
+ {
+  "metric": "core_s",
+  "target": "frac 0.75",
+  "tier1": 229.75174889600748,
+  "tier2": 319.11437334200673,
+  "tier3": 390.6663003100057,
+  "oracle": {
+   "N2_1.00": "100k shots, b=500, K=1, t=7",
+   "N2_1.30": "50k shots, b=500, K=1, t=6",
+   "N2_2.00": "100k shots, b=500, K=1, t=6"
+  }
+ },
+ {
+  "metric": "core_s",
+  "target": "frac 0.9",
+  "tier1": 590.092745508,
+  "tier2": null,
+  "tier3": null,
+  "oracle": {
+   "N2_1.00": "100k shots, b=500, K=1, t=9",
+   "N2_1.30": "50k shots, b=500, K=4, t=6",
+   "N2_2.00": "100k shots, b=500, K=1, t=9"
+  }
+ },
+ {
+  "metric": "qpu_s",
+  "target": "best+1",
+  "tier1": 46.0,
+  "tier2": null,
+  "tier3": null,
+  "oracle": {
+   "N2_1.00": "50k shots, b=500, K=2, t=8",
+   "N2_1.30": "50k shots, b=500, K=4, t=8",
+   "N2_2.00": "100k shots, b=500, K=1, t=10"
+  }
+ },
+ {
+  "metric": "qpu_s",
+  "target": "best+2",
+  "tier1": 46.0,
+  "tier2": null,
+  "tier3": null,
+  "oracle": {
+   "N2_1.00": "50k shots, b=500, K=1, t=10",
+   "N2_1.30": "50k shots, b=500, K=2, t=10",
+   "N2_2.00": "100k shots, b=500, K=1, t=9"
+  }
+ },
+ {
+  "metric": "qpu_s",
+  "target": "best+3",
+  "tier1": 40.0,
+  "tier2": null,
+  "tier3": null,
+  "oracle": {
+   "N2_1.00": "50k shots, b=500, K=1, t=7",
+   "N2_1.30": "20k shots, b=500, K=4, t=10",
+   "N2_2.00": "100k shots, b=500, K=1, t=7"
+  }
+ },
+ {
+  "metric": "qpu_s",
+  "target": "best+5",
+  "tier1": 24.0,
+  "tier2": 36.0,
+  "tier3": 36.0,
+  "oracle": {
+   "N2_1.00": "20k shots, b=500, K=2, t=6",
+   "N2_1.30": "20k shots, b=500, K=1, t=8",
+   "N2_2.00": "50k shots, b=500, K=1, t=7"
+  }
+ },
+ {
+  "metric": "qpu_s",
+  "target": "frac 0.5",
+  "tier1": 30.0,
+  "tier2": 36.0,
+  "tier3": 36.0,
+  "oracle": {
+   "N2_1.00": "50k shots, b=500, K=1, t=5",
+   "N2_1.30": "20k shots, b=500, K=1, t=4",
+   "N2_2.00": "50k shots, b=500, K=1, t=4"
+  }
+ },
+ {
+  "metric": "qpu_s",
+  "target": "frac 0.75",
+  "tier1": 30.0,
+  "tier2": 36.0,
+  "tier3": 36.0,
+  "oracle": {
+   "N2_1.00": "50k shots, b=500, K=1, t=10",
+   "N2_1.30": "20k shots, b=500, K=1, t=9",
+   "N2_2.00": "50k shots, b=500, K=1, t=7"
+  }
+ },
+ {
+  "metric": "qpu_s",
+  "target": "frac 0.9",
+  "tier1": 46.0,
+  "tier2": null,
+  "tier3": null,
+  "oracle": {
+   "N2_1.00": "50k shots, b=500, K=2, t=9",
+   "N2_1.30": "50k shots, b=500, K=4, t=6",
+   "N2_2.00": "100k shots, b=500, K=1, t=9"
+  }
+ },
+ {
+  "metric": "time_to_result_s",
+  "target": "best+1",
+  "tier1": 471.84022817000005,
+  "tier2": null,
+  "tier3": null,
+  "oracle": {
+   "N2_1.00": "50k shots, b=500, K=4, t=7",
+   "N2_1.30": "50k shots, b=500, K=4, t=8",
+   "N2_2.00": "100k shots, b=500, K=1, t=10"
+  }
+ },
+ {
+  "metric": "time_to_result_s",
+  "target": "best+2",
+  "tier1": 364.50182377300007,
+  "tier2": null,
+  "tier3": null,
+  "oracle": {
+   "N2_1.00": "50k shots, b=500, K=2, t=5",
+   "N2_1.30": "50k shots, b=500, K=4, t=6",
+   "N2_2.00": "100k shots, b=500, K=1, t=9"
+  }
+ },
+ {
+  "metric": "time_to_result_s",
+  "target": "best+3",
+  "tier1": 279.80364198200004,
+  "tier2": null,
+  "tier3": null,
+  "oracle": {
+   "N2_1.00": "50k shots, b=500, K=2, t=4",
+   "N2_1.30": "50k shots, b=500, K=4, t=5",
+   "N2_2.00": "100k shots, b=500, K=1, t=7"
+  }
+ },
+ {
+  "metric": "time_to_result_s",
+  "target": "best+5",
+  "tier1": 189.35165020500062,
+  "tier2": 250.78306794899981,
+  "tier3": 223.37708819999898,
+  "oracle": {
+   "N2_1.00": "50k shots, b=500, K=2, t=2",
+   "N2_1.30": "50k shots, b=500, K=4, t=4",
+   "N2_2.00": "50k shots, b=500, K=4, t=5"
+  }
+ },
+ {
+  "metric": "time_to_result_s",
+  "target": "frac 0.5",
+  "tier1": 133.99606862499968,
+  "tier2": 142.60049073299888,
+  "tier3": 199.4879705100011,
+  "oracle": {
+   "N2_1.00": "50k shots, b=500, K=2, t=3",
+   "N2_1.30": "20k shots, b=500, K=4, t=3",
+   "N2_2.00": "50k shots, b=500, K=4, t=3"
+  }
+ },
+ {
+  "metric": "time_to_result_s",
+  "target": "frac 0.75",
+  "tier1": 229.35117173800063,
+  "tier2": 309.8080577769997,
+  "tier3": 332.08254853499966,
+  "oracle": {
+   "N2_1.00": "50k shots, b=500, K=2, t=5",
+   "N2_1.30": "50k shots, b=500, K=4, t=4",
+   "N2_2.00": "50k shots, b=500, K=4, t=5"
+  }
+ },
+ {
+  "metric": "time_to_result_s",
+  "target": "frac 0.9",
+  "tier1": 418.1934478139992,
+  "tier2": null,
+  "tier3": null,
+  "oracle": {
+   "N2_1.00": "100k shots, b=500, K=1, t=9",
+   "N2_1.30": "50k shots, b=500, K=4, t=6",
+   "N2_2.00": "100k shots, b=500, K=1, t=9"
+  }
+ }
+]

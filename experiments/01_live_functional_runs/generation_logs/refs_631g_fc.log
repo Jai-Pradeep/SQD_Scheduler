@@ -1,0 +1,17 @@
+n2_631g_fc N2_0.90: norb=16 nelec=(5, 5) HF=-108.679361 CCSD=-108.863400
+  FCI reference E=-108.868309077  (1140s)
+  done in 1141s
+n2_631g_fc N2_1.00: norb=16 nelec=(5, 5) HF=-108.835237 CCSD=-109.039826
+  done in 1s
+n2_631g_fc N2_1.10: norb=16 nelec=(5, 5) HF=-108.867618 CCSD=-109.093921
+  FCI reference E=-109.103365464  (1179s)
+  done in 1179s
+n2_631g_fc N2_1.30: norb=16 nelec=(5, 5) HF=-108.773482 CCSD=-109.047656
+  FCI reference E=-109.064795614  (3173s)
+  done in 3174s
+n2_631g_fc N2_1.60: norb=16 nelec=(5, 5) HF=-108.551571 CCSD=-108.908794
+  FCI reference E=-108.942251711  (704s)
+  done in 705s
+n2_631g_fc N2_2.00: norb=16 nelec=(5, 5) HF=-108.309601 CCSD=-108.866992
+  FCI reference E=-108.859683145  (1205s)
+  done in 1207s

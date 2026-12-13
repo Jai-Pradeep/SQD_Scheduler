@@ -1,0 +1,62 @@
+{
+ "source": {
+  "repo": "https://github.com/jrm874/sqd_data_repository",
+  "commit": "865bd762d3f96ee79bb362eb3dd46951b48b426e",
+  "file": "experiments/N2_6-31G/experiment_data.zip",
+  "zip_git_blob_sha1": "5c0dca2035ed19929ba5978e826587dd43c8ce6f",
+  "zip_sha256": "f3286a9f2623eb5b576f56b3559ef082a91373b47b8cf4f48f2f320b0b15259f",
+  "member": "experiment_data/2023-11-17T14_14.npy",
+  "member_sha256": "92373e090cc61ae9c18c463674e9aee9c69c03b9df814907a988f9aa04212352"
+ },
+ "method": "pickletools.genops opcode parse; the pickle was never loaded/unpickled; allowed globals: numpy dtype, numpy ndarray, numpy.core.multiarray _reconstruct",
+ "label": "1.0",
+ "bond_angstrom": 1.0975135,
+ "entries": [
+  6,
+  7
+ ],
+ "n_dicts_in_file": 48,
+ "assumptions": [
+  "Entry mapping: dicts 2i, 2i+1 belong to bond label arange(0.70, 3.01, 0.10)[i] (their load_data_dict.py); label 1.0 -> entries 6, 7. Their bond labels are multiples of 1.0975135 Angstrom (README).",
+  "Bit order: Qiskit convention; character 0 = highest qubit. Left 16 chars = qubits 31..16 = beta orbitals 15..0; right 16 = qubits 15..0 = alpha orbitals 15..0 (ffsim JW: alpha first). Verified separately.",
+  "Counts: weights are normalized (not integer counts); count = max(1, round(w * 50000)). Residuals recorded.",
+  "Shot order: none in the source; strings expanded by count and shuffled with numpy default_rng(0).",
+  "The two dicts per label are treated as one pool (concatenated); keys repeated across the two dicts are kept as separate shots."
+ ],
+ "per_entry": [
+  {
+   "entry": 6,
+   "n_keys": 50000,
+   "n_unique_keys": 50000,
+   "weight_sum": 0.9999914169780874,
+   "weight_min": 1.9998374735562717e-05,
+   "weight_max": 2.3943334583151428e-05,
+   "n_negative": 0,
+   "w_x50000_hist": {
+    "1": 50000
+   },
+   "max_abs_rounding_residual": 0.19716672915757139,
+   "mean_abs_rounding_residual": 0.0001375057313022277,
+   "shots": 50000
+  },
+  {
+   "entry": 7,
+   "n_keys": 50000,
+   "n_unique_keys": 50000,
+   "weight_sum": 0.9999919609985117,
+   "weight_min": 1.9998522421105603e-05,
+   "weight_max": 2.39435590100107e-05,
+   "n_negative": 0,
+   "w_x50000_hist": {
+    "1": 50000
+   },
+   "max_abs_rounding_residual": 0.19717795050053488,
+   "mean_abs_rounding_residual": 0.0001240155974303351,
+   "shots": 50000
+  }
+ ],
+ "overlap_keys_between_entries": 0,
+ "total_shots": 100000,
+ "total_unique_rows": 100000,
+ "output": "hw_N2_1.0975.npz"
+}

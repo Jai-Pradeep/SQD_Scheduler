@@ -1,0 +1,5 @@
+metric,target_mha,shared_config,fixed_cost,oracle_cost,headroom,n_shared_feasible,oracle_N2_1.00,oracle_N2_1.30,oracle_N2_2.00
+core_s,50.0,"50k shots, b=500, K=1, t=2",46.6448879999989,29.902827935999994,0.35892593554944974,43,"20k shots, b=500, K=1, t=1","50k shots, b=500, K=1, t=1","50k shots, b=500, K=1, t=2"
+qpu_s,50.0,"20k shots, b=500, K=4, t=9",18.0,18.0,0.0,43,"20k shots, b=500, K=1, t=1","20k shots, b=500, K=1, t=1","20k shots, b=500, K=1, t=3"
+time_to_result_s,50.0,"20k shots, b=500, K=4, t=2",74.43195389500033,52.50923969900032,0.2945336384280056,43,"20k shots, b=500, K=1, t=1","20k shots, b=500, K=2, t=1","20k shots, b=500, K=4, t=2"
+combined_l100,50.0,"20k shots, b=500, K=1, t=3",1877.7323265830028,1844.8991345950017,0.01748555506191296,43,"20k shots, b=500, K=1, t=1","20k shots, b=500, K=1, t=1","20k shots, b=500, K=1, t=3"

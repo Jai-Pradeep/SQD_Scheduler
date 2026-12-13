@@ -1,0 +1,1687 @@
+grid grid_v1: 81 runs, 0 already finished, 81 to run
+preflight: {'mem_available_mb': 6291.3, 'mem_total_mb': 7531.9, 'load1': 0.69384765625, 'logical_cpus': 16}, physical cores 8, need 4 (+1 for runtime)
+
+=== [1/81] N2_1.00_s20000_b500_K1_p1_seed11  (mem avail 6291 MB, load 0.69)
+[    0.0s] starting workers
+[    6.0s] N2_1.00 got 20000 shots (modeled wait 0.0s, service 6.0s); total 20000
+[    6.4s] N2_1.00 it0 start: K=1 p=1 b=500 max_dim=None dims=[28900] prep=0.43s
+[   10.8s] N2_1.00 it0 done: E=-109.026391 best=-109.026391 dims=[28900] solve=[4.31]s mem=[11]MB wall=4.80s
+[   11.1s] N2_1.00 it1 start: K=1 p=1 b=500 max_dim=None dims=[45796] prep=0.31s
+[   18.2s] N2_1.00 it1 done: E=-109.028903 best=-109.028903 dims=[45796] solve=[7.01]s mem=[17]MB wall=7.36s
+[   18.4s] N2_1.00 it2 start: K=1 p=1 b=500 max_dim=None dims=[56644] prep=0.21s
+[   26.4s] N2_1.00 it2 done: E=-109.029871 best=-109.029871 dims=[56644] solve=[7.98]s mem=[19]MB wall=8.24s
+[   26.6s] N2_1.00 it3 start: K=1 p=1 b=500 max_dim=None dims=[64009] prep=0.24s
+[   35.5s] N2_1.00 it3 done: E=-109.030032 best=-109.030032 dims=[64009] solve=[8.77]s mem=[21]MB wall=9.06s
+[   35.7s] N2_1.00 it4 start: K=1 p=1 b=500 max_dim=None dims=[65536] prep=0.21s
+[   44.6s] N2_1.00 it4 done: E=-109.030385 best=-109.030385 dims=[65536] solve=[8.9]s mem=[15]MB wall=9.15s
+[   44.9s] N2_1.00 it5 start: K=1 p=1 b=500 max_dim=None dims=[66564] prep=0.24s
+[   53.3s] N2_1.00 it5 done: E=-109.030391 best=-109.030391 dims=[66564] solve=[8.37]s mem=[14]MB wall=8.65s
+[   53.6s] N2_1.00 it6 start: K=1 p=1 b=500 max_dim=None dims=[71824] prep=0.29s
+[   64.4s] N2_1.00 it6 done: E=-109.030493 best=-109.030493 dims=[71824] solve=[10.82]s mem=[15]MB wall=11.15s
+[   64.7s] N2_1.00 it7 start: K=1 p=1 b=500 max_dim=None dims=[76176] prep=0.27s
+[   76.5s] N2_1.00 it7 done: E=-109.031157 best=-109.031157 dims=[76176] solve=[11.78]s mem=[16]MB wall=12.09s
+[   76.8s] N2_1.00 it8 start: K=1 p=1 b=500 max_dim=None dims=[76176] prep=0.25s
+[   87.6s] N2_1.00 it8 done: E=-109.031160 best=-109.031160 dims=[76176] solve=[10.8]s mem=[16]MB wall=11.08s
+[   87.8s] N2_1.00 it9 start: K=1 p=1 b=500 max_dim=None dims=[78400] prep=0.24s
+[   98.6s] N2_1.00 it9 done: E=-109.031176 best=-109.031176 dims=[78400] solve=[10.73]s mem=[16]MB wall=11.01s
+[   98.6s] N2_1.00 done (max_iterations) after 10 iterations, E=-109.0311758635153
+--- N2_1.00_s20000_b500_K1_p1_seed11: ok in 104s (iters 10, core-s 90); grid elapsed 1.7 min, 80 left
+
+=== [2/81] N2_1.30_s20000_b500_K1_p1_seed11  (mem avail 6320 MB, load 1.17)
+[    0.0s] starting workers
+[    6.0s] N2_1.30 got 20000 shots (modeled wait 0.0s, service 6.0s); total 20000
+[    6.8s] N2_1.30 it0 start: K=1 p=1 b=500 max_dim=None dims=[27556] prep=0.75s
+[   13.2s] N2_1.30 it0 done: E=-109.040479 best=-109.040479 dims=[27556] solve=[6.46]s mem=[12]MB wall=7.24s
+[   14.0s] N2_1.30 it1 start: K=1 p=1 b=500 max_dim=None dims=[43264] prep=0.72s
+[   22.5s] N2_1.30 it1 done: E=-109.045648 best=-109.045648 dims=[43264] solve=[8.44]s mem=[18]MB wall=9.21s
+[   23.0s] N2_1.30 it2 start: K=1 p=1 b=500 max_dim=None dims=[52441] prep=0.50s
+[   32.2s] N2_1.30 it2 done: E=-109.046707 best=-109.046707 dims=[52441] solve=[9.23]s mem=[20]MB wall=9.77s
+[   32.7s] N2_1.30 it3 start: K=1 p=1 b=500 max_dim=None dims=[67081] prep=0.43s
+[   43.3s] N2_1.30 it3 done: E=-109.048427 best=-109.048427 dims=[67081] solve=[10.64]s mem=[24]MB wall=11.11s
+[   43.8s] N2_1.30 it4 start: K=1 p=1 b=500 max_dim=None dims=[78400] prep=0.43s
+[   56.9s] N2_1.30 it4 done: E=-109.049337 best=-109.049337 dims=[78400] solve=[13.06]s mem=[21]MB wall=13.53s
+[   57.3s] N2_1.30 it5 start: K=1 p=1 b=500 max_dim=None dims=[91204] prep=0.46s
+[   72.0s] N2_1.30 it5 done: E=-109.050277 best=-109.050277 dims=[91204] solve=[14.67]s mem=[24]MB wall=15.16s
+[   72.5s] N2_1.30 it6 start: K=1 p=1 b=500 max_dim=None dims=[100489] prep=0.48s
+[   88.1s] N2_1.30 it6 done: E=-109.050573 best=-109.050573 dims=[100489] solve=[15.59]s mem=[25]MB wall=16.11s
+[   88.8s] N2_1.30 it7 start: K=1 p=1 b=500 max_dim=None dims=[112225] prep=0.69s
+[  105.3s] N2_1.30 it7 done: E=-109.052250 best=-109.052250 dims=[112225] solve=[16.45]s mem=[28]MB wall=17.18s
+[  105.8s] N2_1.30 it8 start: K=1 p=1 b=500 max_dim=None dims=[121104] prep=0.48s
+[  123.5s] N2_1.30 it8 done: E=-109.052408 best=-109.052408 dims=[121104] solve=[17.65]s mem=[29]MB wall=18.17s
+[  123.9s] N2_1.30 it9 start: K=1 p=1 b=500 max_dim=None dims=[127449] prep=0.46s
+[  145.7s] N2_1.30 it9 done: E=-109.052485 best=-109.052485 dims=[127449] solve=[21.67]s mem=[30]MB wall=22.18s
+[  145.7s] N2_1.30 done (max_iterations) after 10 iterations, E=-109.05248513263167
+--- N2_1.30_s20000_b500_K1_p1_seed11: ok in 150s (iters 10, core-s 134); grid elapsed 4.2 min, 79 left
+
+=== [3/81] N2_2.00_s20000_b500_K1_p1_seed11  (mem avail 6300 MB, load 1.38)
+[    0.0s] starting workers
+[    6.0s] N2_2.00 got 20000 shots (modeled wait 0.0s, service 6.0s); total 20000
+[    6.5s] N2_2.00 it0 start: K=1 p=1 b=500 max_dim=None dims=[25281] prep=0.49s
+[   17.9s] N2_2.00 it0 done: E=-108.789454 best=-108.789454 dims=[25281] solve=[11.37]s mem=[11]MB wall=11.92s
+[   18.1s] N2_2.00 it1 start: K=1 p=1 b=500 max_dim=None dims=[30625] prep=0.20s
+[   29.6s] N2_2.00 it1 done: E=-108.809276 best=-108.809276 dims=[30625] solve=[11.44]s mem=[12]MB wall=11.68s
+[   29.8s] N2_2.00 it2 start: K=1 p=1 b=500 max_dim=None dims=[32400] prep=0.18s
+[   40.9s] N2_2.00 it2 done: E=-108.809938 best=-108.809938 dims=[32400] solve=[11.1]s mem=[13]MB wall=11.33s
+[   41.1s] N2_2.00 it3 start: K=1 p=1 b=500 max_dim=None dims=[34596] prep=0.19s
+[   52.6s] N2_2.00 it3 done: E=-108.810616 best=-108.810616 dims=[34596] solve=[11.39]s mem=[14]MB wall=11.63s
+[   52.7s] N2_2.00 it4 start: K=1 p=1 b=500 max_dim=None dims=[35721] prep=0.18s
+[   64.0s] N2_2.00 it4 done: E=-108.811229 best=-108.811229 dims=[35721] solve=[11.19]s mem=[9]MB wall=11.40s
+[   64.2s] N2_2.00 it5 start: K=1 p=1 b=500 max_dim=None dims=[36864] prep=0.20s
+[   75.2s] N2_2.00 it5 done: E=-108.811983 best=-108.811983 dims=[36864] solve=[11.03]s mem=[9]MB wall=11.25s
+[   75.4s] N2_2.00 it6 start: K=1 p=1 b=500 max_dim=None dims=[38416] prep=0.21s
+[   87.9s] N2_2.00 it6 done: E=-108.812465 best=-108.812465 dims=[38416] solve=[12.5]s mem=[9]MB wall=12.74s
+[   88.2s] N2_2.00 it7 start: K=1 p=1 b=500 max_dim=None dims=[39204] prep=0.23s
+[  101.7s] N2_2.00 it7 done: E=-108.813508 best=-108.813508 dims=[39204] solve=[13.48]s mem=[9]MB wall=13.74s
+[  101.9s] N2_2.00 it8 start: K=1 p=1 b=500 max_dim=None dims=[39601] prep=0.23s
+[  116.0s] N2_2.00 it8 done: E=-108.813700 best=-108.813700 dims=[39601] solve=[14.03]s mem=[3]MB wall=14.29s
+[  116.2s] N2_2.00 it9 start: K=1 p=1 b=500 max_dim=None dims=[41209] prep=0.20s
+[  128.9s] N2_2.00 it9 done: E=-108.814187 best=-108.814187 dims=[41209] solve=[12.67]s mem=[9]MB wall=12.90s
+[  128.9s] N2_2.00 done (max_iterations) after 10 iterations, E=-108.81418686679487
+--- N2_2.00_s20000_b500_K1_p1_seed11: ok in 135s (iters 10, core-s 121); grid elapsed 6.5 min, 78 left
+
+=== [4/81] N2_1.00_s20000_b500_K2_p1_seed11  (mem avail 6279 MB, load 1.54)
+[    0.0s] starting workers
+[    6.0s] N2_1.00 got 20000 shots (modeled wait 0.0s, service 6.0s); total 20000
+[    6.4s] N2_1.00 it0 start: K=2 p=1 b=500 max_dim=None dims=[28900, 31684] prep=0.38s
+[   12.2s] N2_1.00 it0 done: E=-109.026940 best=-109.026940 dims=[28900, 31684] solve=[4.77, 5.82]s mem=[11, 13]MB wall=6.24s
+[   12.6s] N2_1.00 it1 start: K=2 p=1 b=500 max_dim=None dims=[48400, 49284] prep=0.36s
+[   21.1s] N2_1.00 it1 done: E=-109.030129 best=-109.030129 dims=[48400, 49284] solve=[8.44, 8.47]s mem=[17, 18]MB wall=8.88s
+[   21.4s] N2_1.00 it2 start: K=2 p=1 b=500 max_dim=None dims=[58081, 61009] prep=0.24s
+[   31.9s] N2_1.00 it2 done: E=-109.030534 best=-109.030534 dims=[58081, 61009] solve=[9.98, 10.45]s mem=[13, 14]MB wall=10.73s
+[   32.2s] N2_1.00 it3 start: K=2 p=1 b=500 max_dim=None dims=[67081, 65025] prep=0.30s
+[   43.5s] N2_1.00 it3 done: E=-109.031040 best=-109.031040 dims=[67081, 65025] solve=[11.31, 11.09]s mem=[14, 14]MB wall=11.64s
+[   43.7s] N2_1.00 it4 start: K=2 p=1 b=500 max_dim=None dims=[71289, 69696] prep=0.23s
+[   55.1s] N2_1.00 it4 done: E=-109.031348 best=-109.031348 dims=[71289, 69696] solve=[11.37, 11.11]s mem=[15, 15]MB wall=11.64s
+[   55.5s] N2_1.00 it5 start: K=2 p=1 b=500 max_dim=None dims=[75076, 76729] prep=0.34s
+[   67.0s] N2_1.00 it5 done: E=-109.031569 best=-109.031569 dims=[75076, 76729] solve=[11.28, 11.44]s mem=[15, 16]MB wall=11.82s
+[   67.2s] N2_1.00 it6 start: K=2 p=1 b=500 max_dim=None dims=[75625, 77841] prep=0.22s
+[   79.4s] N2_1.00 it6 done: E=-109.031591 best=-109.031591 dims=[75625, 77841] solve=[11.82, 12.19]s mem=[16, 16]MB wall=12.47s
+[   79.7s] N2_1.00 it7 start: K=2 p=1 b=500 max_dim=None dims=[79524, 78961] prep=0.26s
+[   92.6s] N2_1.00 it7 done: E=-109.031607 best=-109.031607 dims=[79524, 78961] solve=[12.83, 12.77]s mem=[17, 16]MB wall=13.13s
+[   92.8s] N2_1.00 it8 start: K=2 p=1 b=500 max_dim=None dims=[81796, 81225] prep=0.26s
+[  105.1s] N2_1.00 it8 done: E=-109.031617 best=-109.031617 dims=[81796, 81225] solve=[12.29, 12.26]s mem=[17, 17]MB wall=12.57s
+[  105.4s] N2_1.00 it9 start: K=2 p=1 b=500 max_dim=None dims=[83521, 84100] prep=0.24s
+[  118.2s] N2_1.00 it9 done: E=-109.031626 best=-109.031626 dims=[83521, 84100] solve=[12.77, 12.76]s mem=[17, 18]MB wall=13.04s
+[  118.2s] N2_1.00 done (max_iterations) after 10 iterations, E=-109.031625604527
+--- N2_1.00_s20000_b500_K2_p1_seed11: ok in 122s (iters 10, core-s 216); grid elapsed 8.5 min, 77 left
+
+=== [5/81] N2_1.30_s20000_b500_K2_p1_seed11  (mem avail 6259 MB, load 2.44)
+[    0.0s] starting workers
+[    6.0s] N2_1.30 got 20000 shots (modeled wait 0.0s, service 6.0s); total 20000
+[    6.7s] N2_1.30 it0 start: K=2 p=1 b=500 max_dim=None dims=[27556, 25921] prep=0.65s
+[   12.7s] N2_1.30 it0 done: E=-109.040479 best=-109.040479 dims=[27556, 25921] solve=[6.0, 5.69]s mem=[12, 12]MB wall=6.68s
+[   13.1s] N2_1.30 it1 start: K=2 p=1 b=500 max_dim=None dims=[43681, 42849] prep=0.45s
+[   21.9s] N2_1.30 it1 done: E=-109.045101 best=-109.045101 dims=[43681, 42849] solve=[8.66, 8.75]s mem=[17, 17]MB wall=9.23s
+[   22.4s] N2_1.30 it2 start: K=2 p=1 b=500 max_dim=None dims=[57121, 56644] prep=0.53s
+[   33.5s] N2_1.30 it2 done: E=-109.047351 best=-109.047351 dims=[57121, 56644] solve=[11.04, 11.02]s mem=[15, 15]MB wall=11.60s
+[   34.1s] N2_1.30 it3 start: K=2 p=1 b=500 max_dim=None dims=[68121, 69696] prep=0.55s
+[   47.2s] N2_1.30 it3 done: E=-109.049340 best=-109.049340 dims=[68121, 69696] solve=[12.32, 13.1]s mem=[17, 18]MB wall=13.67s
+[   47.6s] N2_1.30 it4 start: K=2 p=1 b=500 max_dim=None dims=[80656, 76729] prep=0.42s
+[   61.8s] N2_1.30 it4 done: E=-109.051202 best=-109.051202 dims=[80656, 76729] solve=[14.14, 13.74]s mem=[21, 19]MB wall=14.60s
+[   62.2s] N2_1.30 it5 start: K=2 p=1 b=500 max_dim=None dims=[90000, 90000] prep=0.42s
+[   78.2s] N2_1.30 it5 done: E=-109.051680 best=-109.051680 dims=[90000, 90000] solve=[15.51, 16.0]s mem=[22, 22]MB wall=16.45s
+[   78.7s] N2_1.30 it6 start: K=2 p=1 b=500 max_dim=None dims=[101124, 101124] prep=0.47s
+[   96.1s] N2_1.30 it6 done: E=-109.052048 best=-109.052048 dims=[101124, 101124] solve=[17.07, 17.34]s mem=[24, 24]MB wall=17.85s
+[   96.6s] N2_1.30 it7 start: K=2 p=1 b=500 max_dim=None dims=[109561, 112225] prep=0.48s
+[  116.8s] N2_1.30 it7 done: E=-109.052484 best=-109.052484 dims=[109561, 112225] solve=[19.36, 20.16]s mem=[25, 26]MB wall=20.69s
+[  117.4s] N2_1.30 it8 start: K=2 p=1 b=500 max_dim=None dims=[116964, 114921] prep=0.66s
+[  137.3s] N2_1.30 it8 done: E=-109.052816 best=-109.052816 dims=[116964, 114921] solve=[19.81, 19.41]s mem=[26, 25]MB wall=20.53s
+[  137.8s] N2_1.30 it9 start: K=2 p=1 b=500 max_dim=None dims=[122500, 123904] prep=0.47s
+[  158.8s] N2_1.30 it9 done: E=-109.052982 best=-109.052982 dims=[122500, 123904] solve=[20.33, 20.95]s mem=[27, 27]MB wall=21.47s
+[  158.8s] N2_1.30 done (max_iterations) after 10 iterations, E=-109.05298243475215
+--- N2_1.30_s20000_b500_K2_p1_seed11: ok in 162s (iters 10, core-s 291); grid elapsed 11.2 min, 76 left
+
+=== [6/81] N2_2.00_s20000_b500_K2_p1_seed11  (mem avail 6253 MB, load 2.53)
+[    0.0s] starting workers
+[    6.0s] N2_2.00 got 20000 shots (modeled wait 0.0s, service 6.0s); total 20000
+[    6.4s] N2_2.00 it0 start: K=2 p=1 b=500 max_dim=None dims=[25281, 25281] prep=0.36s
+[   15.8s] N2_2.00 it0 done: E=-108.807942 best=-108.807942 dims=[25281, 25281] solve=[8.91, 9.37]s mem=[11, 11]MB wall=9.77s
+[   15.9s] N2_2.00 it1 start: K=2 p=1 b=500 max_dim=None dims=[28561, 28900] prep=0.17s
+[   26.7s] N2_2.00 it1 done: E=-108.809294 best=-108.809294 dims=[28561, 28900] solve=[10.65, 10.75]s mem=[14, 12]MB wall=10.96s
+[   26.9s] N2_2.00 it2 start: K=2 p=1 b=500 max_dim=None dims=[32400, 32041] prep=0.18s
+[   38.7s] N2_2.00 it2 done: E=-108.810433 best=-108.810433 dims=[32400, 32041] solve=[11.74, 11.69]s mem=[7, 7]MB wall=11.95s
+[   38.9s] N2_2.00 it3 start: K=2 p=1 b=500 max_dim=None dims=[34225, 34225] prep=0.19s
+[   51.0s] N2_2.00 it3 done: E=-108.811209 best=-108.811209 dims=[34225, 34225] solve=[12.05, 12.09]s mem=[3, 8]MB wall=12.30s
+[   51.2s] N2_2.00 it4 start: K=2 p=1 b=500 max_dim=None dims=[34969, 34969] prep=0.26s
+[   63.5s] N2_2.00 it4 done: E=-108.812204 best=-108.812204 dims=[34969, 34969] solve=[12.16, 12.25]s mem=[8, 8]MB wall=12.53s
+[   63.7s] N2_2.00 it5 start: K=2 p=1 b=500 max_dim=None dims=[37636, 37249] prep=0.21s
+[   75.9s] N2_2.00 it5 done: E=-108.812581 best=-108.812581 dims=[37636, 37249] solve=[12.19, 12.04]s mem=[7, 8]MB wall=12.43s
+[   76.1s] N2_2.00 it6 start: K=2 p=1 b=500 max_dim=None dims=[39204, 38809] prep=0.17s
+[   89.8s] N2_2.00 it6 done: E=-108.812998 best=-108.812998 dims=[39204, 38809] solve=[13.66, 13.38]s mem=[8, 8]MB wall=13.86s
+[   90.0s] N2_2.00 it7 start: K=2 p=1 b=500 max_dim=None dims=[40401, 40401] prep=0.18s
+[  103.8s] N2_2.00 it7 done: E=-108.813552 best=-108.813552 dims=[40401, 40401] solve=[13.68, 13.74]s mem=[9, 8]MB wall=13.95s
+[  104.0s] N2_2.00 it8 start: K=2 p=1 b=500 max_dim=None dims=[41209, 41209] prep=0.20s
+[  117.9s] N2_2.00 it8 done: E=-108.813616 best=-108.813616 dims=[41209, 41209] solve=[13.96, 13.95]s mem=[9, 9]MB wall=14.19s
+[  118.1s] N2_2.00 it9 start: K=2 p=1 b=500 max_dim=None dims=[42436, 42436] prep=0.17s
+[  132.6s] N2_2.00 it9 done: E=-108.813967 best=-108.813967 dims=[42436, 42436] solve=[14.33, 14.41]s mem=[9, 8]MB wall=14.61s
+[  132.6s] N2_2.00 done (max_iterations) after 10 iterations, E=-108.81396672349354
+--- N2_2.00_s20000_b500_K2_p1_seed11: ok in 136s (iters 10, core-s 248); grid elapsed 13.5 min, 75 left
+
+=== [7/81] N2_1.00_s20000_b500_K4_p1_seed11  (mem avail 6271 MB, load 3.11)
+[    0.0s] starting workers
+[    6.0s] N2_1.00 got 20000 shots (modeled wait 0.0s, service 6.0s); total 20000
+[    6.4s] N2_1.00 it0 start: K=4 p=1 b=500 max_dim=None dims=[28900, 31684, 29584, 31684] prep=0.36s
+[   13.2s] N2_1.00 it0 done: E=-109.028824 best=-109.028824 dims=[28900, 31684, 29584, 31684] solve=[5.87, 6.77, 6.08, 6.41]s mem=[11, 13, 11, 12]MB wall=7.16s
+[   13.5s] N2_1.00 it1 start: K=4 p=1 b=500 max_dim=None dims=[47961, 47961, 44100, 46225] prep=0.29s
+[   22.1s] N2_1.00 it1 done: E=-109.030206 best=-109.030206 dims=[47961, 47961, 44100, 46225] solve=[8.65, 8.28, 7.74, 8.12]s mem=[11, 10, 10, 10]MB wall=8.97s
+[   22.4s] N2_1.00 it2 start: K=4 p=1 b=500 max_dim=None dims=[54756, 60025, 54289, 56169] prep=0.22s
+[   32.8s] N2_1.00 it2 done: E=-109.030775 best=-109.030775 dims=[54756, 60025, 54289, 56169] solve=[9.83, 10.42, 9.67, 10.06]s mem=[11, 13, 11, 11]MB wall=10.67s
+[   33.0s] N2_1.00 it3 start: K=4 p=1 b=500 max_dim=None dims=[60516, 63001, 61009, 65025] prep=0.22s
+[   44.0s] N2_1.00 it3 done: E=-109.031230 best=-109.031230 dims=[60516, 63001, 61009, 65025] solve=[10.33, 10.81, 10.23, 10.89]s mem=[13, 13, 12, 13]MB wall=11.15s
+[   44.2s] N2_1.00 it4 start: K=4 p=1 b=500 max_dim=None dims=[66049, 67081, 66049, 67081] prep=0.21s
+[   55.6s] N2_1.00 it4 done: E=-109.031324 best=-109.031324 dims=[66049, 67081, 66049, 67081] solve=[11.11, 11.37, 11.02, 11.07]s mem=[14, 14, 13, 13]MB wall=11.63s
+[   55.8s] N2_1.00 it5 start: K=4 p=1 b=500 max_dim=None dims=[69696, 72900, 68644, 70225] prep=0.25s
+[   68.1s] N2_1.00 it5 done: E=-109.031367 best=-109.031367 dims=[69696, 72900, 68644, 70225] solve=[11.89, 11.96, 11.91, 12.18]s mem=[14, 15, 14, 14]MB wall=12.48s
+[   68.3s] N2_1.00 it6 start: K=4 p=1 b=500 max_dim=None dims=[77841, 75625, 76176, 73441] prep=0.22s
+[   81.2s] N2_1.00 it6 done: E=-109.031556 best=-109.031556 dims=[77841, 75625, 76176, 73441] solve=[12.92, 12.7, 12.51, 12.41]s mem=[16, 15, 15, 14]MB wall=13.19s
+[   81.5s] N2_1.00 it7 start: K=4 p=1 b=500 max_dim=None dims=[77841, 80089, 78400, 77841] prep=0.24s
+[   94.6s] N2_1.00 it7 done: E=-109.031590 best=-109.031590 dims=[77841, 80089, 78400, 77841] solve=[12.51, 13.07, 12.91, 12.61]s mem=[16, 16, 16, 15]MB wall=13.35s
+[   94.9s] N2_1.00 it8 start: K=4 p=1 b=500 max_dim=None dims=[81796, 79524, 81225, 78961] prep=0.27s
+[  108.3s] N2_1.00 it8 done: E=-109.031597 best=-109.031597 dims=[81796, 79524, 81225, 78961] solve=[13.35, 13.09, 13.25, 13.08]s mem=[16, 16, 17, 16]MB wall=13.66s
+[  108.5s] N2_1.00 it9 start: K=4 p=1 b=500 max_dim=None dims=[84100, 82944, 82944, 82944] prep=0.28s
+[  122.0s] N2_1.00 it9 done: E=-109.031618 best=-109.031618 dims=[84100, 82944, 82944, 82944] solve=[13.09, 12.78, 13.15, 13.42]s mem=[17, 17, 17, 17]MB wall=13.74s
+[  122.0s] N2_1.00 done (max_iterations) after 10 iterations, E=-109.03161813303512
+--- N2_1.00_s20000_b500_K4_p1_seed11: ok in 125s (iters 10, core-s 441); grid elapsed 15.6 min, 74 left
+
+=== [8/81] N2_1.30_s20000_b500_K4_p1_seed11  (mem avail 6300 MB, load 4.13)
+[    0.0s] starting workers
+[    6.0s] N2_1.30 got 20000 shots (modeled wait 0.0s, service 6.0s); total 20000
+[    6.6s] N2_1.30 it0 start: K=4 p=1 b=500 max_dim=None dims=[27556, 25921, 22801, 22201] prep=0.64s
+[   13.4s] N2_1.30 it0 done: E=-109.040479 best=-109.040479 dims=[27556, 25921, 22801, 22201] solve=[6.67, 6.72, 5.79, 5.95]s mem=[12, 12, 11, 12]MB wall=7.42s
+[   13.8s] N2_1.30 it1 start: K=4 p=1 b=500 max_dim=None dims=[46656, 45369, 41209, 43681] prep=0.42s
+[   23.3s] N2_1.30 it1 done: E=-109.046394 best=-109.046394 dims=[46656, 45369, 41209, 43681] solve=[9.35, 8.99, 8.34, 9.38]s mem=[12, 7, 10, 11]MB wall=9.84s
+[   23.7s] N2_1.30 it2 start: K=4 p=1 b=500 max_dim=None dims=[58564, 56169, 57121, 59536] prep=0.40s
+[   36.4s] N2_1.30 it2 done: E=-109.048912 best=-109.048912 dims=[58564, 56169, 57121, 59536] solve=[11.76, 11.27, 11.54, 12.73]s mem=[14, 13, 14, 15]MB wall=13.17s
+[   37.0s] N2_1.30 it3 start: K=4 p=1 b=500 max_dim=None dims=[71824, 68121, 69169, 68644] prep=0.54s
+[   51.8s] N2_1.30 it3 done: E=-109.050114 best=-109.050114 dims=[71824, 68121, 69169, 68644] solve=[14.41, 13.96, 14.23, 14.76]s mem=[16, 16, 16, 17]MB wall=15.34s
+[   52.3s] N2_1.30 it4 start: K=4 p=1 b=500 max_dim=None dims=[81225, 82944, 81225, 84100] prep=0.49s
+[   68.7s] N2_1.30 it4 done: E=-109.050971 best=-109.050971 dims=[81225, 82944, 81225, 84100] solve=[15.65, 15.42, 15.59, 16.38]s mem=[19, 19, 18, 20]MB wall=16.91s
+[   69.1s] N2_1.30 it5 start: K=4 p=1 b=500 max_dim=None dims=[93025, 87616, 91204, 94249] prep=0.45s
+[   87.1s] N2_1.30 it5 done: E=-109.051592 best=-109.051592 dims=[93025, 87616, 91204, 94249] solve=[17.13, 16.31, 16.68, 17.94]s mem=[21, 19, 21, 22]MB wall=18.44s
+[   87.6s] N2_1.30 it6 start: K=4 p=1 b=500 max_dim=None dims=[102400, 103041, 103684, 104329] prep=0.48s
+[  107.1s] N2_1.30 it6 done: E=-109.052206 best=-109.052206 dims=[102400, 103041, 103684, 104329] solve=[18.66, 18.47, 18.82, 19.47]s mem=[23, 24, 23, 24]MB wall=20.00s
+[  107.7s] N2_1.30 it7 start: K=4 p=1 b=500 max_dim=None dims=[109561, 113569, 108241, 108241] prep=0.53s
+[  128.0s] N2_1.30 it7 done: E=-109.052543 best=-109.052543 dims=[109561, 113569, 108241, 108241] solve=[19.39, 20.3, 19.41, 20.33]s mem=[24, 25, 24, 23]MB wall=20.92s
+[  128.5s] N2_1.30 it8 start: K=4 p=1 b=500 max_dim=None dims=[122500, 121801, 123904, 121801] prep=0.47s
+[  151.0s] N2_1.30 it8 done: E=-109.052876 best=-109.052876 dims=[122500, 121801, 123904, 121801] solve=[21.11, 21.01, 21.34, 22.4]s mem=[28, 27, 28, 28]MB wall=22.91s
+[  151.4s] N2_1.30 it9 start: K=4 p=1 b=500 max_dim=None dims=[130321, 132496, 128881, 126025] prep=0.42s
+[  175.2s] N2_1.30 it9 done: E=-109.053279 best=-109.053279 dims=[130321, 132496, 128881, 126025] solve=[23.28, 23.08, 23.08, 23.76]s mem=[29, 29, 28, 27]MB wall=24.22s
+[  175.2s] N2_1.30 done (max_iterations) after 10 iterations, E=-109.05327921368917
+--- N2_1.30_s20000_b500_K4_p1_seed11: ok in 178s (iters 10, core-s 633); grid elapsed 18.5 min, 73 left
+
+=== [9/81] N2_2.00_s20000_b500_K4_p1_seed11  (mem avail 6282 MB, load 5.15)
+[    0.0s] starting workers
+[    6.0s] N2_2.00 got 20000 shots (modeled wait 0.0s, service 6.0s); total 20000
+[    6.3s] N2_2.00 it0 start: K=4 p=1 b=500 max_dim=None dims=[25281, 25281, 24964, 24336] prep=0.33s
+[   17.0s] N2_2.00 it0 done: E=-108.807942 best=-108.807942 dims=[25281, 25281, 24964, 24336] solve=[10.13, 10.62, 10.48, 10.12]s mem=[11, 11, 11, 11]MB wall=10.99s
+[   17.2s] N2_2.00 it1 start: K=4 p=1 b=500 max_dim=None dims=[30276, 30276, 30625, 29929] prep=0.17s
+[   29.0s] N2_2.00 it1 done: E=-108.810313 best=-108.810313 dims=[30276, 30276, 30625, 29929] solve=[11.68, 11.82, 11.69, 11.81]s mem=[6, 6, 7, 6]MB wall=12.03s
+[   29.2s] N2_2.00 it2 start: K=4 p=1 b=500 max_dim=None dims=[33124, 33856, 33489, 33489] prep=0.19s
+[   41.8s] N2_2.00 it2 done: E=-108.814248 best=-108.814248 dims=[33124, 33856, 33489, 33489] solve=[12.25, 12.53, 12.48, 12.36]s mem=[7, 8, 8, 7]MB wall=12.76s
+[   42.0s] N2_2.00 it3 start: K=4 p=1 b=500 max_dim=None dims=[34969, 34969, 34969, 34596] prep=0.25s
+[   55.4s] N2_2.00 it3 done: E=-108.814672 best=-108.814672 dims=[34969, 34969, 34969, 34596] solve=[13.13, 13.31, 13.14, 12.99]s mem=[7, 7, 8, 6]MB wall=13.59s
+[   55.6s] N2_2.00 it4 start: K=4 p=1 b=500 max_dim=None dims=[38025, 37249, 38025, 38025] prep=0.22s
+[   69.4s] N2_2.00 it4 done: E=-108.815372 best=-108.815372 dims=[38025, 37249, 38025, 38025] solve=[13.38, 13.31, 13.6, 13.74]s mem=[7, 8, 8, 8]MB wall=14.00s
+[   69.5s] N2_2.00 it5 start: K=4 p=1 b=500 max_dim=None dims=[39204, 39204, 39204, 39204] prep=0.17s
+[   83.4s] N2_2.00 it5 done: E=-108.815388 best=-108.815388 dims=[39204, 39204, 39204, 39204] solve=[13.75, 13.65, 13.64, 13.82]s mem=[8, 8, 9, 8]MB wall=14.02s
+[   83.7s] N2_2.00 it6 start: K=4 p=1 b=500 max_dim=None dims=[40000, 40000, 40000, 40000] prep=0.27s
+[   97.9s] N2_2.00 it6 done: E=-108.815423 best=-108.815423 dims=[40000, 40000, 40000, 40000] solve=[13.98, 14.03, 14.24, 14.18]s mem=[9, 8, 8, 8]MB wall=14.54s
+[   98.2s] N2_2.00 it7 start: K=4 p=1 b=500 max_dim=None dims=[41209, 41209, 41209, 41209] prep=0.24s
+[  112.8s] N2_2.00 it7 done: E=-108.815708 best=-108.815708 dims=[41209, 41209, 41209, 41209] solve=[14.12, 14.45, 14.52, 14.61]s mem=[9, 8, 9, 9]MB wall=14.89s
+[  113.0s] N2_2.00 it8 start: K=4 p=1 b=500 max_dim=None dims=[41209, 41209, 41209, 41209] prep=0.18s
+[  127.4s] N2_2.00 it8 done: E=-108.815708 best=-108.815708 dims=[41209, 41209, 41209, 41209] solve=[14.1, 14.17, 14.22, 14.35]s mem=[9, 8, 8, 8]MB wall=14.56s
+[  127.6s] N2_2.00 it9 start: K=4 p=1 b=500 max_dim=None dims=[42849, 42849, 42436, 42849] prep=0.17s
+[  142.9s] N2_2.00 it9 done: E=-108.816000 best=-108.816000 dims=[42849, 42849, 42436, 42849] solve=[15.06, 14.98, 14.91, 15.35]s mem=[9, 9, 9, 9]MB wall=15.55s
+[  142.9s] N2_2.00 done (max_iterations) after 10 iterations, E=-108.81599997695007
+--- N2_2.00_s20000_b500_K4_p1_seed11: ok in 146s (iters 10, core-s 532); grid elapsed 21.0 min, 72 left
+
+=== [10/81] N2_1.00_s50000_b500_K1_p1_seed11  (mem avail 6246 MB, load 4.49)
+[    0.0s] starting workers
+[   12.0s] N2_1.00 got 50000 shots (modeled wait 0.0s, service 12.0s); total 50000
+[   12.8s] N2_1.00 it0 start: K=1 p=1 b=500 max_dim=None dims=[32761] prep=0.84s
+[   17.8s] N2_1.00 it0 done: E=-109.028894 best=-109.028894 dims=[32761] solve=[4.97]s mem=[12]MB wall=5.84s
+[   18.4s] N2_1.00 it1 start: K=1 p=1 b=500 max_dim=None dims=[51076] prep=0.53s
+[   26.2s] N2_1.00 it1 done: E=-109.031344 best=-109.031344 dims=[51076] solve=[7.73]s mem=[18]MB wall=8.30s
+[   26.6s] N2_1.00 it2 start: K=1 p=1 b=500 max_dim=None dims=[70756] prep=0.43s
+[   35.9s] N2_1.00 it2 done: E=-109.031959 best=-109.031959 dims=[70756] solve=[9.32]s mem=[23]MB wall=9.79s
+[   36.4s] N2_1.00 it3 start: K=1 p=1 b=500 max_dim=None dims=[78400] prep=0.44s
+[   46.4s] N2_1.00 it3 done: E=-109.032441 best=-109.032441 dims=[78400] solve=[10.01]s mem=[25]MB wall=10.49s
+[   46.9s] N2_1.00 it4 start: K=1 p=1 b=500 max_dim=None dims=[91204] prep=0.45s
+[   58.9s] N2_1.00 it4 done: E=-109.033170 best=-109.033170 dims=[91204] solve=[12.0]s mem=[22]MB wall=12.49s
+[   59.4s] N2_1.00 it5 start: K=1 p=1 b=500 max_dim=None dims=[99225] prep=0.50s
+[   72.0s] N2_1.00 it5 done: E=-109.033314 best=-109.033314 dims=[99225] solve=[12.57]s mem=[22]MB wall=13.11s
+[   72.5s] N2_1.00 it6 start: K=1 p=1 b=500 max_dim=None dims=[106276] prep=0.47s
+[   85.9s] N2_1.00 it6 done: E=-109.033650 best=-109.033650 dims=[106276] solve=[13.37]s mem=[23]MB wall=13.88s
+[   86.3s] N2_1.00 it7 start: K=1 p=1 b=500 max_dim=None dims=[111556] prep=0.43s
+[  100.1s] N2_1.00 it7 done: E=-109.034036 best=-109.034036 dims=[111556] solve=[13.74]s mem=[24]MB wall=14.21s
+[  100.6s] N2_1.00 it8 start: K=1 p=1 b=500 max_dim=None dims=[114244] prep=0.49s
+[  114.6s] N2_1.00 it8 done: E=-109.034145 best=-109.034145 dims=[114244] solve=[13.92]s mem=[24]MB wall=14.46s
+[  115.0s] N2_1.00 it9 start: K=1 p=1 b=500 max_dim=None dims=[116964] prep=0.41s
+[  129.4s] N2_1.00 it9 done: E=-109.034612 best=-109.034612 dims=[116964] solve=[14.37]s mem=[24]MB wall=14.83s
+[  129.4s] N2_1.00 done (max_iterations) after 10 iterations, E=-109.0346115488304
+--- N2_1.00_s50000_b500_K1_p1_seed11: ok in 134s (iters 10, core-s 112); grid elapsed 23.2 min, 71 left
+
+=== [11/81] N2_1.30_s50000_b500_K1_p1_seed11  (mem avail 6275 MB, load 1.99)
+[    0.0s] starting workers
+[   12.0s] N2_1.30 got 50000 shots (modeled wait 0.0s, service 12.0s); total 50000
+[   13.4s] N2_1.30 it0 start: K=1 p=1 b=500 max_dim=None dims=[27889] prep=1.36s
+[   18.8s] N2_1.30 it0 done: E=-109.029169 best=-109.029169 dims=[27889] solve=[5.37]s mem=[12]MB wall=6.77s
+[   19.7s] N2_1.30 it1 start: K=1 p=1 b=500 max_dim=None dims=[46656] prep=0.96s
+[   28.1s] N2_1.30 it1 done: E=-109.041767 best=-109.041767 dims=[46656] solve=[8.29]s mem=[18]MB wall=9.29s
+[   29.0s] N2_1.30 it2 start: K=1 p=1 b=500 max_dim=None dims=[66564] prep=0.90s
+[   39.8s] N2_1.30 it2 done: E=-109.045604 best=-109.045604 dims=[66564] solve=[10.8]s mem=[24]MB wall=11.74s
+[   40.7s] N2_1.30 it3 start: K=1 p=1 b=500 max_dim=None dims=[84100] prep=0.90s
+[   54.7s] N2_1.30 it3 done: E=-109.050393 best=-109.050393 dims=[84100] solve=[13.95]s mem=[29]MB wall=14.89s
+[   55.6s] N2_1.30 it4 start: K=1 p=1 b=500 max_dim=None dims=[95481] prep=0.92s
+[   71.2s] N2_1.30 it4 done: E=-109.052002 best=-109.052002 dims=[95481] solve=[15.57]s mem=[26]MB wall=16.53s
+[   72.0s] N2_1.30 it5 start: K=1 p=1 b=500 max_dim=None dims=[103041] prep=0.76s
+[   87.1s] N2_1.30 it5 done: E=-109.052371 best=-109.052371 dims=[103041] solve=[15.11]s mem=[27]MB wall=15.91s
+[   88.1s] N2_1.30 it6 start: K=1 p=1 b=500 max_dim=None dims=[116964] prep=0.94s
+[  105.1s] N2_1.30 it6 done: E=-109.052829 best=-109.052829 dims=[116964] solve=[17.0]s mem=[30]MB wall=17.98s
+[  105.9s] N2_1.30 it7 start: K=1 p=1 b=500 max_dim=None dims=[128881] prep=0.79s
+[  123.8s] N2_1.30 it7 done: E=-109.053223 best=-109.053223 dims=[128881] solve=[17.82]s mem=[33]MB wall=18.65s
+[  124.7s] N2_1.30 it8 start: K=1 p=1 b=500 max_dim=None dims=[132496] prep=0.91s
+[  143.9s] N2_1.30 it8 done: E=-109.053255 best=-109.053255 dims=[132496] solve=[19.15]s mem=[31]MB wall=20.12s
+[  144.8s] N2_1.30 it9 start: K=1 p=1 b=500 max_dim=None dims=[139876] prep=0.87s
+[  164.4s] N2_1.30 it9 done: E=-109.053334 best=-109.053334 dims=[139876] solve=[19.53]s mem=[33]MB wall=20.45s
+[  164.4s] N2_1.30 done (max_iterations) after 10 iterations, E=-109.05333370679811
+--- N2_1.30_s50000_b500_K1_p1_seed11: ok in 168s (iters 10, core-s 143); grid elapsed 26.0 min, 70 left
+
+=== [12/81] N2_2.00_s50000_b500_K1_p1_seed11  (mem avail 6287 MB, load 1.27)
+[    0.0s] starting workers
+[   12.0s] N2_2.00 got 50000 shots (modeled wait 0.0s, service 12.0s); total 50000
+[   12.7s] N2_2.00 it0 start: K=1 p=1 b=500 max_dim=None dims=[27889] prep=0.71s
+[   20.9s] N2_2.00 it0 done: E=-108.790126 best=-108.790126 dims=[27889] solve=[8.17]s mem=[12]MB wall=8.92s
+[   21.2s] N2_2.00 it1 start: K=1 p=1 b=500 max_dim=None dims=[41209] prep=0.28s
+[   33.1s] N2_2.00 it1 done: E=-108.814250 best=-108.814250 dims=[41209] solve=[11.89]s mem=[17]MB wall=12.21s
+[   33.5s] N2_2.00 it2 start: K=1 p=1 b=500 max_dim=None dims=[48841] prep=0.33s
+[   47.0s] N2_2.00 it2 done: E=-108.816633 best=-108.816633 dims=[48841] solve=[13.52]s mem=[19]MB wall=13.89s
+[   47.3s] N2_2.00 it3 start: K=1 p=1 b=500 max_dim=None dims=[56169] prep=0.28s
+[   61.9s] N2_2.00 it3 done: E=-108.818129 best=-108.818129 dims=[56169] solve=[14.53]s mem=[21]MB wall=14.85s
+[   62.1s] N2_2.00 it4 start: K=1 p=1 b=500 max_dim=None dims=[60516] prep=0.26s
+[   79.4s] N2_2.00 it4 done: E=-108.819296 best=-108.819296 dims=[60516] solve=[17.26]s mem=[16]MB wall=17.55s
+[   79.7s] N2_2.00 it5 start: K=1 p=1 b=500 max_dim=None dims=[62001] prep=0.28s
+[   97.2s] N2_2.00 it5 done: E=-108.819863 best=-108.819863 dims=[62001] solve=[17.45]s mem=[15]MB wall=17.76s
+[   97.5s] N2_2.00 it6 start: K=1 p=1 b=500 max_dim=None dims=[65025] prep=0.34s
+[  114.4s] N2_2.00 it6 done: E=-108.822894 best=-108.822894 dims=[65025] solve=[16.83]s mem=[16]MB wall=17.20s
+[  114.7s] N2_2.00 it7 start: K=1 p=1 b=500 max_dim=None dims=[66049] prep=0.29s
+[  131.9s] N2_2.00 it7 done: E=-108.822930 best=-108.822930 dims=[66049] solve=[17.18]s mem=[16]MB wall=17.50s
+[  132.2s] N2_2.00 it8 start: K=1 p=1 b=500 max_dim=None dims=[68644] prep=0.34s
+[  150.4s] N2_2.00 it8 done: E=-108.823050 best=-108.823050 dims=[68644] solve=[18.12]s mem=[16]MB wall=18.50s
+[  150.7s] N2_2.00 it9 start: K=1 p=1 b=500 max_dim=None dims=[70225] prep=0.28s
+[  169.1s] N2_2.00 it9 done: E=-108.823293 best=-108.823293 dims=[70225] solve=[18.41]s mem=[16]MB wall=18.71s
+[  169.1s] N2_2.00 done (max_iterations) after 10 iterations, E=-108.8232930122138
+--- N2_2.00_s50000_b500_K1_p1_seed11: ok in 173s (iters 10, core-s 154); grid elapsed 28.9 min, 69 left
+
+=== [13/81] N2_1.00_s50000_b500_K2_p1_seed11  (mem avail 6275 MB, load 1.39)
+[    0.0s] starting workers
+[   12.0s] N2_1.00 got 50000 shots (modeled wait 0.0s, service 12.0s); total 50000
+[   12.8s] N2_1.00 it0 start: K=2 p=1 b=500 max_dim=None dims=[32761, 27889] prep=0.81s
+[   19.0s] N2_1.00 it0 done: E=-109.028894 best=-109.028894 dims=[32761, 27889] solve=[6.11, 5.35]s mem=[13, 11]MB wall=6.96s
+[   19.4s] N2_1.00 it1 start: K=2 p=1 b=500 max_dim=None dims=[53361, 55225] prep=0.39s
+[   28.7s] N2_1.00 it1 done: E=-109.032016 best=-109.032016 dims=[53361, 55225] solve=[9.03, 9.26]s mem=[19, 19]MB wall=9.69s
+[   29.0s] N2_1.00 it2 start: K=2 p=1 b=500 max_dim=None dims=[72900, 68121] prep=0.39s
+[   40.4s] N2_1.00 it2 done: E=-109.033038 best=-109.033038 dims=[72900, 68121] solve=[11.32, 10.8]s mem=[17, 16]MB wall=11.74s
+[   40.8s] N2_1.00 it3 start: K=2 p=1 b=500 max_dim=None dims=[83521, 85849] prep=0.39s
+[   53.8s] N2_1.00 it3 done: E=-109.034206 best=-109.034206 dims=[83521, 85849] solve=[12.57, 12.97]s mem=[18, 19]MB wall=13.40s
+[   54.2s] N2_1.00 it4 start: K=2 p=1 b=500 max_dim=None dims=[101124, 90601] prep=0.44s
+[   68.7s] N2_1.00 it4 done: E=-109.034590 best=-109.034590 dims=[101124, 90601] solve=[14.38, 13.47]s mem=[22, 19]MB wall=14.86s
+[   69.0s] N2_1.00 it5 start: K=2 p=1 b=500 max_dim=None dims=[110889, 109561] prep=0.38s
+[   84.8s] N2_1.00 it5 done: E=-109.035251 best=-109.035251 dims=[110889, 109561] solve=[15.72, 15.75]s mem=[24, 24]MB wall=16.18s
+[   85.3s] N2_1.00 it6 start: K=2 p=1 b=500 max_dim=None dims=[116281, 114921] prep=0.46s
+[   99.1s] N2_1.00 it6 done: E=-109.035383 best=-109.035383 dims=[116281, 114921] solve=[13.8, 13.6]s mem=[24, 24]MB wall=14.30s
+[   99.5s] N2_1.00 it7 start: K=2 p=1 b=500 max_dim=None dims=[118336, 123904] prep=0.38s
+[  116.4s] N2_1.00 it7 done: E=-109.035515 best=-109.035515 dims=[118336, 123904] solve=[16.33, 16.78]s mem=[24, 25]MB wall=17.21s
+[  116.8s] N2_1.00 it8 start: K=2 p=1 b=500 max_dim=None dims=[121801, 123201] prep=0.44s
+[  134.1s] N2_1.00 it8 done: E=-109.035824 best=-109.035824 dims=[121801, 123201] solve=[17.27, 17.18]s mem=[25, 25]MB wall=17.75s
+[  134.5s] N2_1.00 it9 start: K=2 p=1 b=500 max_dim=None dims=[128881, 128881] prep=0.41s
+[  152.1s] N2_1.00 it9 done: E=-109.036100 best=-109.036100 dims=[128881, 128881] solve=[17.48, 17.56]s mem=[26, 26]MB wall=18.01s
+[  152.1s] N2_1.00 done (max_iterations) after 10 iterations, E=-109.0361003516784
+--- N2_1.00_s50000_b500_K2_p1_seed11: ok in 155s (iters 10, core-s 268); grid elapsed 31.5 min, 68 left
+
+=== [14/81] N2_1.30_s50000_b500_K2_p1_seed11  (mem avail 6250 MB, load 2.48)
+[    0.0s] starting workers
+[   12.0s] N2_1.30 got 50000 shots (modeled wait 0.0s, service 12.0s); total 50000
+[   13.1s] N2_1.30 it0 start: K=2 p=1 b=500 max_dim=None dims=[27889, 22801] prep=1.10s
+[   19.2s] N2_1.30 it0 done: E=-109.037669 best=-109.037669 dims=[27889, 22801] solve=[6.11, 5.11]s mem=[12, 10]MB wall=7.24s
+[   20.0s] N2_1.30 it1 start: K=2 p=1 b=500 max_dim=None dims=[42025, 40401] prep=0.78s
+[   28.4s] N2_1.30 it1 done: E=-109.044122 best=-109.044122 dims=[42025, 40401] solve=[8.28, 7.96]s mem=[17, 17]MB wall=9.11s
+[   29.1s] N2_1.30 it2 start: K=2 p=1 b=500 max_dim=None dims=[59049, 61504] prep=0.76s
+[   40.5s] N2_1.30 it2 done: E=-109.048452 best=-109.048452 dims=[59049, 61504] solve=[11.17, 11.38]s mem=[20, 16]MB wall=12.17s
+[   41.3s] N2_1.30 it3 start: K=2 p=1 b=500 max_dim=None dims=[73984, 74529] prep=0.76s
+[   55.1s] N2_1.30 it3 done: E=-109.050520 best=-109.050520 dims=[73984, 74529] solve=[13.83, 13.1]s mem=[19, 19]MB wall=14.62s
+[   56.1s] N2_1.30 it4 start: K=2 p=1 b=500 max_dim=None dims=[91204, 87025] prep=0.94s
+[   72.4s] N2_1.30 it4 done: E=-109.052262 best=-109.052262 dims=[91204, 87025] solve=[16.27, 15.69]s mem=[23, 22]MB wall=17.23s
+[   73.1s] N2_1.30 it5 start: K=2 p=1 b=500 max_dim=None dims=[104329, 104976] prep=0.75s
+[   91.6s] N2_1.30 it5 done: E=-109.052880 best=-109.052880 dims=[104329, 104976] solve=[18.45, 18.48]s mem=[26, 25]MB wall=19.26s
+[   92.4s] N2_1.30 it6 start: K=2 p=1 b=500 max_dim=None dims=[112896, 111556] prep=0.76s
+[  111.6s] N2_1.30 it6 done: E=-109.053329 best=-109.053329 dims=[112896, 111556] solve=[19.16, 19.15]s mem=[26, 26]MB wall=19.95s
+[  112.4s] N2_1.30 it7 start: K=2 p=1 b=500 max_dim=None dims=[122500, 126736] prep=0.78s
+[  133.9s] N2_1.30 it7 done: E=-109.053743 best=-109.053743 dims=[122500, 126736] solve=[21.15, 21.5]s mem=[28, 29]MB wall=22.31s
+[  134.6s] N2_1.30 it8 start: K=2 p=1 b=500 max_dim=None dims=[130321, 130321] prep=0.73s
+[  156.3s] N2_1.30 it8 done: E=-109.053995 best=-109.053995 dims=[130321, 130321] solve=[21.47, 21.63]s mem=[29, 29]MB wall=22.40s
+[  157.1s] N2_1.30 it9 start: K=2 p=1 b=500 max_dim=None dims=[139876, 139876] prep=0.75s
+[  179.7s] N2_1.30 it9 done: E=-109.054275 best=-109.054275 dims=[139876, 139876] solve=[22.63, 22.59]s mem=[31, 32]MB wall=23.44s
+[  179.7s] N2_1.30 done (max_iterations) after 10 iterations, E=-109.05427461478948
+--- N2_1.30_s50000_b500_K2_p1_seed11: ok in 183s (iters 10, core-s 316); grid elapsed 34.5 min, 67 left
+
+=== [15/81] N2_2.00_s50000_b500_K2_p1_seed11  (mem avail 6241 MB, load 2.73)
+[    0.0s] starting workers
+[   12.0s] N2_2.00 got 50000 shots (modeled wait 0.0s, service 12.0s); total 50000
+[   12.7s] N2_2.00 it0 start: K=2 p=1 b=500 max_dim=None dims=[27889, 26569] prep=0.66s
+[   23.2s] N2_2.00 it0 done: E=-108.801458 best=-108.801458 dims=[27889, 26569] solve=[10.36, 10.48]s mem=[12, 12]MB wall=11.17s
+[   23.4s] N2_2.00 it1 start: K=2 p=1 b=500 max_dim=None dims=[40804, 43264] prep=0.26s
+[   38.3s] N2_2.00 it1 done: E=-108.813977 best=-108.813977 dims=[40804, 43264] solve=[14.46, 14.86]s mem=[17, 17]MB wall=15.16s
+[   38.6s] N2_2.00 it2 start: K=2 p=1 b=500 max_dim=None dims=[47524, 47524] prep=0.28s
+[   54.9s] N2_2.00 it2 done: E=-108.815915 best=-108.815915 dims=[47524, 47524] solve=[16.21, 16.11]s mem=[12, 12]MB wall=16.52s
+[   55.1s] N2_2.00 it3 start: K=2 p=1 b=500 max_dim=None dims=[54756, 53824] prep=0.27s
+[   73.3s] N2_2.00 it3 done: E=-108.817744 best=-108.817744 dims=[54756, 53824] solve=[18.16, 17.43]s mem=[13, 13]MB wall=18.46s
+[   73.7s] N2_2.00 it4 start: K=2 p=1 b=500 max_dim=None dims=[59536, 60025] prep=0.36s
+[   93.2s] N2_2.00 it4 done: E=-108.818574 best=-108.818574 dims=[59536, 60025] solve=[19.5, 19.44]s mem=[14, 15]MB wall=19.88s
+[   93.5s] N2_2.00 it5 start: K=2 p=1 b=500 max_dim=None dims=[65536, 63001] prep=0.28s
+[  115.2s] N2_2.00 it5 done: E=-108.819146 best=-108.819146 dims=[65536, 63001] solve=[21.69, 21.14]s mem=[15, 15]MB wall=22.00s
+[  115.5s] N2_2.00 it6 start: K=2 p=1 b=500 max_dim=None dims=[67600, 67600] prep=0.27s
+[  137.1s] N2_2.00 it6 done: E=-108.819802 best=-108.819802 dims=[67600, 67600] solve=[21.59, 21.56]s mem=[15, 16]MB wall=21.89s
+[  137.4s] N2_2.00 it7 start: K=2 p=1 b=500 max_dim=None dims=[70225, 69169] prep=0.28s
+[  158.8s] N2_2.00 it7 done: E=-108.820388 best=-108.820388 dims=[70225, 69169] solve=[21.42, 21.24]s mem=[16, 15]MB wall=21.73s
+[  159.1s] N2_2.00 it8 start: K=2 p=1 b=500 max_dim=None dims=[69696, 70225] prep=0.28s
+[  181.7s] N2_2.00 it8 done: E=-108.821083 best=-108.821083 dims=[69696, 70225] solve=[22.44, 22.56]s mem=[15, 15]MB wall=22.87s
+[  182.0s] N2_2.00 it9 start: K=2 p=1 b=500 max_dim=None dims=[71289, 71824] prep=0.35s
+[  204.5s] N2_2.00 it9 done: E=-108.821205 best=-108.821205 dims=[71289, 71824] solve=[22.46, 22.47]s mem=[15, 16]MB wall=22.86s
+[  204.5s] N2_2.00 done (max_iterations) after 10 iterations, E=-108.82120502532902
+--- N2_2.00_s50000_b500_K2_p1_seed11: ok in 208s (iters 10, core-s 376); grid elapsed 38.0 min, 66 left
+
+=== [16/81] N2_1.00_s50000_b500_K4_p1_seed11  (mem avail 6228 MB, load 2.64)
+[    0.0s] starting workers
+[   12.0s] N2_1.00 got 50000 shots (modeled wait 0.0s, service 12.0s); total 50000
+[   12.8s] N2_1.00 it0 start: K=4 p=1 b=500 max_dim=None dims=[32761, 27889, 28561, 31329] prep=0.79s
+[   18.8s] N2_1.00 it0 done: E=-109.028894 best=-109.028894 dims=[32761, 27889, 28561, 31329] solve=[5.95, 5.49, 5.9, 5.73]s mem=[13, 11, 11, 12]MB wall=6.79s
+[   19.2s] N2_1.00 it1 start: K=4 p=1 b=500 max_dim=None dims=[56644, 53361, 49729, 53361] prep=0.40s
+[   29.0s] N2_1.00 it1 done: E=-109.031879 best=-109.031879 dims=[56644, 53361, 49729, 53361] solve=[9.79, 9.14, 8.66, 9.14]s mem=[13, 12, 11, 12]MB wall=10.22s
+[   29.5s] N2_1.00 it2 start: K=4 p=1 b=500 max_dim=None dims=[70756, 74529, 70225, 72900] prep=0.44s
+[   40.9s] N2_1.00 it2 done: E=-109.032942 best=-109.032942 dims=[70756, 74529, 70225, 72900] solve=[11.15, 11.44, 11.02, 10.93]s mem=[16, 16, 15, 15]MB wall=11.91s
+[   41.6s] N2_1.00 it3 start: K=4 p=1 b=500 max_dim=None dims=[80656, 85849, 87025, 88804] prep=0.64s
+[   54.9s] N2_1.00 it3 done: E=-109.034269 best=-109.034269 dims=[80656, 85849, 87025, 88804] solve=[12.42, 12.95, 13.26, 13.31]s mem=[17, 18, 18, 19]MB wall=14.00s
+[   55.3s] N2_1.00 it4 start: K=4 p=1 b=500 max_dim=None dims=[96721, 93025, 94249, 97969] prep=0.40s
+[   70.3s] N2_1.00 it4 done: E=-109.034575 best=-109.034575 dims=[96721, 93025, 94249, 97969] solve=[14.54, 14.25, 14.55, 14.92]s mem=[21, 19, 20, 21]MB wall=15.37s
+[   70.7s] N2_1.00 it5 start: K=4 p=1 b=500 max_dim=None dims=[104329, 106276, 107584, 106276] prep=0.37s
+[   86.5s] N2_1.00 it5 done: E=-109.034811 best=-109.034811 dims=[104329, 106276, 107584, 106276] solve=[15.06, 14.87, 15.58, 15.75]s mem=[22, 22, 23, 21]MB wall=16.17s
+[   86.9s] N2_1.00 it6 start: K=4 p=1 b=500 max_dim=None dims=[112896, 114921, 112896, 116281] prep=0.46s
+[  104.1s] N2_1.00 it6 done: E=-109.035585 best=-109.035585 dims=[112896, 114921, 112896, 116281] solve=[16.13, 16.17, 15.98, 17.07]s mem=[23, 24, 23, 24]MB wall=17.59s
+[  104.7s] N2_1.00 it7 start: K=4 p=1 b=500 max_dim=None dims=[123201, 119716, 123904, 120409] prep=0.62s
+[  123.4s] N2_1.00 it7 done: E=-109.035707 best=-109.035707 dims=[123201, 119716, 123904, 120409] solve=[18.59, 18.29, 18.61, 18.69]s mem=[25, 24, 26, 24]MB wall=19.37s
+[  123.8s] N2_1.00 it8 start: K=4 p=1 b=500 max_dim=None dims=[123201, 124609, 128164, 125316] prep=0.34s
+[  141.0s] N2_1.00 it8 done: E=-109.036422 best=-109.036422 dims=[123201, 124609, 128164, 125316] solve=[16.56, 16.75, 17.08, 17.16]s mem=[26, 25, 25, 25]MB wall=17.55s
+[  141.5s] N2_1.00 it9 start: K=4 p=1 b=500 max_dim=None dims=[131769, 131769, 128881, 128881] prep=0.52s
+[  160.4s] N2_1.00 it9 done: E=-109.036483 best=-109.036483 dims=[131769, 131769, 128881, 128881] solve=[18.18, 18.59, 18.54, 18.84]s mem=[27, 26, 26, 26]MB wall=19.41s
+[  160.4s] N2_1.00 done (max_iterations) after 10 iterations, E=-109.03648294153824
+--- N2_1.00_s50000_b500_K4_p1_seed11: ok in 163s (iters 10, core-s 559); grid elapsed 40.7 min, 65 left
+
+=== [17/81] N2_1.30_s50000_b500_K4_p1_seed11  (mem avail 6254 MB, load 3.90)
+[    0.0s] starting workers
+[   12.0s] N2_1.30 got 50000 shots (modeled wait 0.0s, service 12.0s); total 50000
+[   13.1s] N2_1.30 it0 start: K=4 p=1 b=500 max_dim=None dims=[27889, 22801, 26896, 26244] prep=1.14s
+[   19.6s] N2_1.30 it0 done: E=-109.042311 best=-109.042311 dims=[27889, 22801, 26896, 26244] solve=[6.38, 5.51, 6.16, 6.24]s mem=[12, 11, 12, 12]MB wall=7.55s
+[   20.5s] N2_1.30 it1 start: K=4 p=1 b=500 max_dim=None dims=[47089, 46225, 47089, 50176] prep=0.97s
+[   30.5s] N2_1.30 it1 done: E=-109.048003 best=-109.048003 dims=[47089, 46225, 47089, 50176] solve=[9.38, 9.54, 9.72, 9.9]s mem=[13, 12, 13, 13]MB wall=10.90s
+[   31.3s] N2_1.30 it2 start: K=4 p=1 b=500 max_dim=None dims=[69169, 64009, 67081, 68644] prep=0.80s
+[   44.5s] N2_1.30 it2 done: E=-109.050348 best=-109.050348 dims=[69169, 64009, 67081, 68644] solve=[12.59, 12.03, 12.04, 13.2]s mem=[17, 15, 16, 17]MB wall=14.06s
+[   46.6s] N2_1.30 it3 start: K=4 p=1 b=500 max_dim=None dims=[84681, 81796, 85264, 84681] prep=2.12s
+[   63.3s] N2_1.30 it3 done: E=-109.052866 best=-109.052866 dims=[84681, 81796, 85264, 84681] solve=[16.18, 16.12, 16.1, 16.58]s mem=[22, 20, 21, 20]MB wall=18.73s
+[   64.2s] N2_1.30 it4 start: K=4 p=1 b=500 max_dim=None dims=[98596, 100489, 96721, 101761] prep=0.99s
+[   83.0s] N2_1.30 it4 done: E=-109.054039 best=-109.054039 dims=[98596, 100489, 96721, 101761] solve=[17.88, 18.54, 18.01, 18.75]s mem=[23, 24, 21, 24]MB wall=19.79s
+[   84.0s] N2_1.30 it5 start: K=4 p=1 b=500 max_dim=None dims=[111556, 110889, 109561, 109561] prep=0.94s
+[  104.1s] N2_1.30 it5 done: E=-109.054757 best=-109.054757 dims=[111556, 110889, 109561, 109561] solve=[20.08, 19.78, 20.11, 19.87]s mem=[25, 25, 24, 24]MB wall=21.10s
+[  105.0s] N2_1.30 it6 start: K=4 p=1 b=500 max_dim=None dims=[121801, 125316, 126025, 120409] prep=0.80s
+[  126.4s] N2_1.30 it6 done: E=-109.055154 best=-109.055154 dims=[121801, 125316, 126025, 120409] solve=[21.09, 21.43, 21.32, 20.9]s mem=[27, 28, 28, 27]MB wall=22.27s
+[  127.2s] N2_1.30 it7 start: K=4 p=1 b=500 max_dim=None dims=[128164, 126736, 133956, 132496] prep=0.80s
+[  149.9s] N2_1.30 it7 done: E=-109.055683 best=-109.055683 dims=[128164, 126736, 133956, 132496] solve=[21.3, 21.89, 22.17, 22.59]s mem=[28, 27, 29, 28]MB wall=23.44s
+[  150.6s] N2_1.30 it8 start: K=4 p=1 b=500 max_dim=None dims=[144400, 138384, 140625, 139876] prep=0.76s
+[  174.2s] N2_1.30 it8 done: E=-109.055855 best=-109.055855 dims=[144400, 138384, 140625, 139876] solve=[23.56, 22.64, 23.29, 22.92]s mem=[32, 29, 31, 30]MB wall=24.38s
+[  175.0s] N2_1.30 it9 start: K=4 p=1 b=500 max_dim=None dims=[148225, 148996, 152881, 151321] prep=0.80s
+[  201.5s] N2_1.30 it9 done: E=-109.056265 best=-109.056265 dims=[148225, 148996, 152881, 151321] solve=[24.4, 25.44, 26.38, 25.1]s mem=[31, 32, 33, 32]MB wall=27.23s
+[  201.5s] N2_1.30 done (max_iterations) after 10 iterations, E=-109.05626450340449
+--- N2_1.30_s50000_b500_K4_p1_seed11: ok in 206s (iters 10, core-s 699); grid elapsed 44.1 min, 64 left
+
+=== [18/81] N2_2.00_s50000_b500_K4_p1_seed11  (mem avail 6262 MB, load 4.20)
+[    0.0s] starting workers
+[   12.0s] N2_2.00 got 50000 shots (modeled wait 0.0s, service 12.0s); total 50000
+[   12.8s] N2_2.00 it0 start: K=4 p=1 b=500 max_dim=None dims=[27889, 26569, 27556, 26244] prep=0.78s
+[   23.6s] N2_2.00 it0 done: E=-108.808612 best=-108.808612 dims=[27889, 26569, 27556, 26244] solve=[10.38, 10.32, 10.77, 10.2]s mem=[12, 12, 12, 11]MB wall=11.59s
+[   23.9s] N2_2.00 it1 start: K=4 p=1 b=500 max_dim=None dims=[40000, 42025, 40401, 41209] prep=0.34s
+[   39.5s] N2_2.00 it1 done: E=-108.815477 best=-108.815477 dims=[40000, 42025, 40401, 41209] solve=[15.01, 15.37, 15.19, 15.5]s mem=[10, 10, 10, 10]MB wall=15.93s
+[   39.8s] N2_2.00 it2 start: K=4 p=1 b=500 max_dim=None dims=[48400, 49729, 48841, 51529] prep=0.30s
+[   57.2s] N2_2.00 it2 done: E=-108.818152 best=-108.818152 dims=[48400, 49729, 48841, 51529] solve=[16.57, 16.78, 16.9, 17.29]s mem=[11, 11, 11, 12]MB wall=17.62s
+[   57.4s] N2_2.00 it3 start: K=4 p=1 b=500 max_dim=None dims=[56169, 55225, 54756, 55225] prep=0.29s
+[   76.6s] N2_2.00 it3 done: E=-108.821978 best=-108.821978 dims=[56169, 55225, 54756, 55225] solve=[19.17, 19.11, 18.92, 19.14]s mem=[13, 13, 12, 12]MB wall=19.49s
+[   76.9s] N2_2.00 it4 start: K=4 p=1 b=500 max_dim=None dims=[58081, 57121, 58081, 60516] prep=0.30s
+[   97.4s] N2_2.00 it4 done: E=-108.822709 best=-108.822709 dims=[58081, 57121, 58081, 60516] solve=[19.49, 19.32, 19.77, 20.46]s mem=[13, 12, 13, 14]MB wall=20.80s
+[   97.7s] N2_2.00 it5 start: K=4 p=1 b=500 max_dim=None dims=[64009, 63001, 62001, 63001] prep=0.29s
+[  119.2s] N2_2.00 it5 done: E=-108.823130 best=-108.823130 dims=[64009, 63001, 62001, 63001] solve=[21.39, 20.93, 20.89, 21.42]s mem=[14, 14, 14, 14]MB wall=21.75s
+[  119.6s] N2_2.00 it6 start: K=4 p=1 b=500 max_dim=None dims=[67081, 65025, 65536, 65536] prep=0.39s
+[  141.3s] N2_2.00 it6 done: E=-108.823321 best=-108.823321 dims=[67081, 65025, 65536, 65536] solve=[21.61, 21.17, 21.43, 21.67]s mem=[15, 14, 14, 14]MB wall=22.10s
+[  141.6s] N2_2.00 it7 start: K=4 p=1 b=500 max_dim=None dims=[67600, 67600, 67600, 66564] prep=0.30s
+[  164.2s] N2_2.00 it7 done: E=-108.823444 best=-108.823444 dims=[67600, 67600, 67600, 66564] solve=[22.28, 22.51, 22.36, 22.54]s mem=[15, 15, 15, 14]MB wall=22.87s
+[  164.4s] N2_2.00 it8 start: K=4 p=1 b=500 max_dim=None dims=[69169, 68121, 69169, 70756] prep=0.27s
+[  187.7s] N2_2.00 it8 done: E=-108.823912 best=-108.823912 dims=[69169, 68121, 69169, 70756] solve=[22.37, 22.35, 23.1, 23.26]s mem=[15, 15, 15, 16]MB wall=23.57s
+[  188.0s] N2_2.00 it9 start: K=4 p=1 b=500 max_dim=None dims=[70225, 70225, 72361, 71824] prep=0.29s
+[  210.6s] N2_2.00 it9 done: E=-108.824337 best=-108.824337 dims=[70225, 70225, 72361, 71824] solve=[21.74, 21.73, 22.48, 22.23]s mem=[15, 15, 15, 15]MB wall=22.81s
+[  210.6s] N2_2.00 done (max_iterations) after 10 iterations, E=-108.8243372803177
+--- N2_2.00_s50000_b500_K4_p1_seed11: ok in 217s (iters 10, core-s 767); grid elapsed 47.7 min, 63 left
+
+=== [19/81] N2_1.00_s100000_b500_K1_p1_seed11  (mem avail 6280 MB, load 4.39)
+[    0.0s] starting workers
+[   22.0s] N2_1.00 got 100000 shots (modeled wait 0.0s, service 22.0s); total 100000
+[   23.5s] N2_1.00 it0 start: K=1 p=1 b=500 max_dim=None dims=[32761] prep=1.49s
+[   28.5s] N2_1.00 it0 done: E=-109.029892 best=-109.029892 dims=[32761] solve=[5.0]s mem=[13]MB wall=6.53s
+[   29.2s] N2_1.00 it1 start: K=1 p=1 b=500 max_dim=None dims=[51984] prep=0.63s
+[   36.0s] N2_1.00 it1 done: E=-109.031052 best=-109.031052 dims=[51984] solve=[6.75]s mem=[19]MB wall=7.42s
+[   36.6s] N2_1.00 it2 start: K=1 p=1 b=500 max_dim=None dims=[69696] prep=0.64s
+[   45.5s] N2_1.00 it2 done: E=-109.031702 best=-109.031702 dims=[69696] solve=[8.82]s mem=[23]MB wall=9.50s
+[   46.1s] N2_1.00 it3 start: K=1 p=1 b=500 max_dim=None dims=[82369] prep=0.63s
+[   56.1s] N2_1.00 it3 done: E=-109.032934 best=-109.032934 dims=[82369] solve=[9.92]s mem=[26]MB wall=10.59s
+[   56.7s] N2_1.00 it4 start: K=1 p=1 b=500 max_dim=None dims=[90601] prep=0.60s
+[   67.3s] N2_1.00 it4 done: E=-109.033678 best=-109.033678 dims=[90601] solve=[10.66]s mem=[21]MB wall=11.28s
+[   68.0s] N2_1.00 it5 start: K=1 p=1 b=500 max_dim=None dims=[101761] prep=0.64s
+[   80.1s] N2_1.00 it5 done: E=-109.034134 best=-109.034134 dims=[101761] solve=[12.14]s mem=[23]MB wall=12.81s
+[   80.8s] N2_1.00 it6 start: K=1 p=1 b=500 max_dim=None dims=[110224] prep=0.69s
+[   93.5s] N2_1.00 it6 done: E=-109.035266 best=-109.035266 dims=[110224] solve=[12.59]s mem=[24]MB wall=13.32s
+[   94.1s] N2_1.00 it7 start: K=1 p=1 b=500 max_dim=None dims=[117649] prep=0.59s
+[  107.7s] N2_1.00 it7 done: E=-109.035556 best=-109.035556 dims=[117649] solve=[13.58]s mem=[26]MB wall=14.21s
+[  108.3s] N2_1.00 it8 start: K=1 p=1 b=500 max_dim=None dims=[130321] prep=0.63s
+[  122.3s] N2_1.00 it8 done: E=-109.036170 best=-109.036170 dims=[130321] solve=[14.0]s mem=[28]MB wall=14.67s
+[  123.0s] N2_1.00 it9 start: K=1 p=1 b=500 max_dim=None dims=[136161] prep=0.63s
+[  137.4s] N2_1.00 it9 done: E=-109.036210 best=-109.036210 dims=[136161] solve=[14.39]s mem=[28]MB wall=15.07s
+[  137.4s] N2_1.00 done (max_iterations) after 10 iterations, E=-109.03621018285652
+--- N2_1.00_s100000_b500_K1_p1_seed11: ok in 143s (iters 10, core-s 108); grid elapsed 50.1 min, 62 left
+
+=== [20/81] N2_1.30_s100000_b500_K1_p1_seed11  (mem avail 6184 MB, load 1.74)
+[    0.0s] starting workers
+[   22.0s] N2_1.30 got 100000 shots (modeled wait 0.0s, service 22.0s); total 100000
+[   24.0s] N2_1.30 it0 start: K=1 p=1 b=500 max_dim=None dims=[23104] prep=1.94s
+[   28.3s] N2_1.30 it0 done: E=-109.034274 best=-109.034274 dims=[23104] solve=[4.31]s mem=[11]MB wall=6.28s
+[   29.5s] N2_1.30 it1 start: K=1 p=1 b=500 max_dim=None dims=[42436] prep=1.19s
+[   36.7s] N2_1.30 it1 done: E=-109.045110 best=-109.045110 dims=[42436] solve=[7.14]s mem=[18]MB wall=8.36s
+[   38.2s] N2_1.30 it2 start: K=1 p=1 b=500 max_dim=None dims=[57600] prep=1.49s
+[   48.6s] N2_1.30 it2 done: E=-109.047297 best=-109.047297 dims=[57600] solve=[10.38]s mem=[22]MB wall=11.91s
+[   49.9s] N2_1.30 it3 start: K=1 p=1 b=500 max_dim=None dims=[77284] prep=1.32s
+[   62.8s] N2_1.30 it3 done: E=-109.049591 best=-109.049591 dims=[77284] solve=[12.91]s mem=[27]MB wall=14.28s
+[   64.5s] N2_1.30 it4 start: K=1 p=1 b=500 max_dim=None dims=[89401] prep=1.68s
+[   79.2s] N2_1.30 it4 done: E=-109.051303 best=-109.051303 dims=[89401] solve=[14.65]s mem=[24]MB wall=16.37s
+[   80.5s] N2_1.30 it5 start: K=1 p=1 b=500 max_dim=None dims=[99225] prep=1.28s
+[   95.4s] N2_1.30 it5 done: E=-109.051663 best=-109.051663 dims=[99225] solve=[14.82]s mem=[26]MB wall=16.13s
+[   96.6s] N2_1.30 it6 start: K=1 p=1 b=500 max_dim=None dims=[106929] prep=1.29s
+[  113.6s] N2_1.30 it6 done: E=-109.051989 best=-109.051989 dims=[106929] solve=[16.92]s mem=[27]MB wall=18.25s
+[  115.1s] N2_1.30 it7 start: K=1 p=1 b=500 max_dim=None dims=[119716] prep=1.45s
+[  132.6s] N2_1.30 it7 done: E=-109.052729 best=-109.052729 dims=[119716] solve=[17.5]s mem=[30]MB wall=19.01s
+[  134.2s] N2_1.30 it8 start: K=1 p=1 b=500 max_dim=None dims=[131769] prep=1.60s
+[  153.2s] N2_1.30 it8 done: E=-109.052901 best=-109.052901 dims=[131769] solve=[18.96]s mem=[32]MB wall=20.60s
+[  154.6s] N2_1.30 it9 start: K=1 p=1 b=500 max_dim=None dims=[140625] prep=1.38s
+[  173.6s] N2_1.30 it9 done: E=-109.053107 best=-109.053107 dims=[140625] solve=[19.0]s mem=[34]MB wall=20.43s
+[  173.6s] N2_1.30 done (max_iterations) after 10 iterations, E=-109.05310739196979
+--- N2_1.30_s100000_b500_K1_p1_seed11: ok in 180s (iters 10, core-s 137); grid elapsed 53.1 min, 61 left
+
+=== [21/81] N2_2.00_s100000_b500_K1_p1_seed11  (mem avail 6277 MB, load 1.72)
+[    0.0s] starting workers
+[   22.0s] N2_2.00 got 100000 shots (modeled wait 0.0s, service 22.0s); total 100000
+[   23.5s] N2_2.00 it0 start: K=1 p=1 b=500 max_dim=None dims=[27889] prep=1.47s
+[   32.6s] N2_2.00 it0 done: E=-108.806986 best=-108.806986 dims=[27889] solve=[9.06]s mem=[12]MB wall=10.56s
+[   33.0s] N2_2.00 it1 start: K=1 p=1 b=500 max_dim=None dims=[39601] prep=0.42s
+[   44.3s] N2_2.00 it1 done: E=-108.814594 best=-108.814594 dims=[39601] solve=[11.22]s mem=[16]MB wall=11.68s
+[   44.7s] N2_2.00 it2 start: K=1 p=1 b=500 max_dim=None dims=[51984] prep=0.42s
+[   58.9s] N2_2.00 it2 done: E=-108.818579 best=-108.818579 dims=[51984] solve=[14.24]s mem=[20]MB wall=14.69s
+[   59.4s] N2_2.00 it3 start: K=1 p=1 b=500 max_dim=None dims=[62001] prep=0.46s
+[   77.5s] N2_2.00 it3 done: E=-108.821398 best=-108.821398 dims=[62001] solve=[18.06]s mem=[23]MB wall=18.57s
+[   78.0s] N2_2.00 it4 start: K=1 p=1 b=500 max_dim=None dims=[71289] prep=0.45s
+[   98.5s] N2_2.00 it4 done: E=-108.822484 best=-108.822484 dims=[71289] solve=[20.46]s mem=[18]MB wall=20.94s
+[   98.9s] N2_2.00 it5 start: K=1 p=1 b=500 max_dim=None dims=[82369] prep=0.46s
+[  120.0s] N2_2.00 it5 done: E=-108.824009 best=-108.824009 dims=[82369] solve=[21.04]s mem=[21]MB wall=21.52s
+[  120.4s] N2_2.00 it6 start: K=1 p=1 b=500 max_dim=None dims=[85264] prep=0.43s
+[  143.0s] N2_2.00 it6 done: E=-108.824783 best=-108.824783 dims=[85264] solve=[22.52]s mem=[21]MB wall=22.98s
+[  143.5s] N2_2.00 it7 start: K=1 p=1 b=500 max_dim=None dims=[90601] prep=0.50s
+[  167.0s] N2_2.00 it7 done: E=-108.825619 best=-108.825619 dims=[90601] solve=[23.53]s mem=[22]MB wall=24.07s
+[  167.5s] N2_2.00 it8 start: K=1 p=1 b=500 max_dim=None dims=[93636] prep=0.43s
+[  191.7s] N2_2.00 it8 done: E=-108.826257 best=-108.826257 dims=[93636] solve=[24.19]s mem=[22]MB wall=24.67s
+[  192.1s] N2_2.00 it9 start: K=1 p=1 b=500 max_dim=None dims=[98596] prep=0.41s
+[  217.9s] N2_2.00 it9 done: E=-108.827703 best=-108.827703 dims=[98596] solve=[25.77]s mem=[22]MB wall=26.21s
+[  217.9s] N2_2.00 done (max_iterations) after 10 iterations, E=-108.82770320251898
+--- N2_2.00_s100000_b500_K1_p1_seed11: ok in 225s (iters 10, core-s 190); grid elapsed 56.9 min, 60 left
+
+=== [22/81] N2_1.00_s100000_b500_K2_p1_seed11  (mem avail 6258 MB, load 1.57)
+[    0.0s] starting workers
+[   22.0s] N2_1.00 got 100000 shots (modeled wait 0.0s, service 22.0s); total 100000
+[   23.5s] N2_1.00 it0 start: K=2 p=1 b=500 max_dim=None dims=[32761, 31329] prep=1.49s
+[   29.3s] N2_1.00 it0 done: E=-109.029892 best=-109.029892 dims=[32761, 31329] solve=[5.8, 5.23]s mem=[13, 12]MB wall=7.33s
+[   30.0s] N2_1.00 it1 start: K=2 p=1 b=500 max_dim=None dims=[51529, 48841] prep=0.69s
+[   38.4s] N2_1.00 it1 done: E=-109.032202 best=-109.032202 dims=[51529, 48841] solve=[8.36, 8.04]s mem=[18, 17]MB wall=9.10s
+[   39.2s] N2_1.00 it2 start: K=2 p=1 b=500 max_dim=None dims=[70225, 65536] prep=0.77s
+[   49.6s] N2_1.00 it2 done: E=-109.032840 best=-109.032840 dims=[70225, 65536] solve=[10.38, 9.84]s mem=[16, 15]MB wall=11.18s
+[   50.5s] N2_1.00 it3 start: K=2 p=1 b=500 max_dim=None dims=[81796, 90000] prep=0.83s
+[   63.7s] N2_1.00 it3 done: E=-109.033772 best=-109.033772 dims=[81796, 90000] solve=[12.24, 13.2]s mem=[18, 20]MB wall=14.07s
+[   64.3s] N2_1.00 it4 start: K=2 p=1 b=500 max_dim=None dims=[96721, 96100] prep=0.61s
+[   78.2s] N2_1.00 it4 done: E=-109.034781 best=-109.034781 dims=[96721, 96100] solve=[13.85, 13.72]s mem=[21, 21]MB wall=14.49s
+[   78.8s] N2_1.00 it5 start: K=2 p=1 b=500 max_dim=None dims=[105625, 108241] prep=0.60s
+[   93.7s] N2_1.00 it5 done: E=-109.036063 best=-109.036063 dims=[105625, 108241] solve=[14.42, 14.88]s mem=[23, 23]MB wall=15.53s
+[   94.5s] N2_1.00 it6 start: K=2 p=1 b=500 max_dim=None dims=[113569, 113569] prep=0.75s
+[  109.8s] N2_1.00 it6 done: E=-109.036202 best=-109.036202 dims=[113569, 113569] solve=[15.3, 15.2]s mem=[24, 24]MB wall=16.10s
+[  110.6s] N2_1.00 it7 start: K=2 p=1 b=500 max_dim=None dims=[125316, 123201] prep=0.80s
+[  127.7s] N2_1.00 it7 done: E=-109.036376 best=-109.036376 dims=[125316, 123201] solve=[17.0, 17.01]s mem=[26, 26]MB wall=17.85s
+[  128.4s] N2_1.00 it8 start: K=2 p=1 b=500 max_dim=None dims=[132496, 127449] prep=0.77s
+[  146.0s] N2_1.00 it8 done: E=-109.036561 best=-109.036561 dims=[132496, 127449] solve=[17.53, 17.17]s mem=[29, 26]MB wall=18.35s
+[  146.7s] N2_1.00 it9 start: K=2 p=1 b=500 max_dim=None dims=[139129, 143641] prep=0.68s
+[  164.7s] N2_1.00 it9 done: E=-109.036937 best=-109.036937 dims=[139129, 143641] solve=[17.56, 17.95]s mem=[29, 29]MB wall=18.70s
+[  164.7s] N2_1.00 done (max_iterations) after 10 iterations, E=-109.0369373670272
+--- N2_1.00_s100000_b500_K2_p1_seed11: ok in 171s (iters 10, core-s 266); grid elapsed 59.7 min, 59 left
+
+=== [23/81] N2_1.30_s100000_b500_K2_p1_seed11  (mem avail 6227 MB, load 2.74)
+[    0.0s] starting workers
+[   22.0s] N2_1.30 got 100000 shots (modeled wait 0.0s, service 22.0s); total 100000
+[   24.1s] N2_1.30 it0 start: K=2 p=1 b=500 max_dim=None dims=[23104, 24964] prep=2.11s
+[   29.7s] N2_1.30 it0 done: E=-109.034274 best=-109.034274 dims=[23104, 24964] solve=[5.31, 5.52]s mem=[11, 11]MB wall=7.67s
+[   31.0s] N2_1.30 it1 start: K=2 p=1 b=500 max_dim=None dims=[40000, 43681] prep=1.30s
+[   39.3s] N2_1.30 it1 done: E=-109.046267 best=-109.046267 dims=[40000, 43681] solve=[7.68, 8.28]s mem=[17, 18]MB wall=9.61s
+[   40.6s] N2_1.30 it2 start: K=2 p=1 b=500 max_dim=None dims=[53361, 59049] prep=1.31s
+[   51.2s] N2_1.30 it2 done: E=-109.048646 best=-109.048646 dims=[53361, 59049] solve=[9.74, 10.54]s mem=[14, 16]MB wall=11.89s
+[   52.5s] N2_1.30 it3 start: K=2 p=1 b=500 max_dim=None dims=[66049, 68644] prep=1.35s
+[   65.0s] N2_1.30 it3 done: E=-109.050416 best=-109.050416 dims=[66049, 68644] solve=[11.33, 12.43]s mem=[17, 17]MB wall=13.82s
+[   67.0s] N2_1.30 it4 start: K=2 p=1 b=500 max_dim=None dims=[81225, 84100] prep=1.98s
+[   81.8s] N2_1.30 it4 done: E=-109.051224 best=-109.051224 dims=[81225, 84100] solve=[14.43, 14.81]s mem=[21, 20]MB wall=16.83s
+[   83.1s] N2_1.30 it5 start: K=2 p=1 b=500 max_dim=None dims=[98596, 91809] prep=1.28s
+[  107.3s] N2_1.30 it5 done: E=-109.051980 best=-109.051980 dims=[98596, 91809] solve=[24.14, 22.46]s mem=[25, 22]MB wall=25.47s
+[  111.2s] N2_1.30 it6 start: K=2 p=1 b=500 max_dim=None dims=[110889, 107584] prep=3.87s
+[  133.5s] N2_1.30 it6 done: E=-109.052337 best=-109.052337 dims=[110889, 107584] solve=[22.3, 21.91]s mem=[26, 24]MB wall=26.22s
+[  134.9s] N2_1.30 it7 start: K=2 p=1 b=500 max_dim=None dims=[119025, 121801] prep=1.39s
+[  154.4s] N2_1.30 it7 done: E=-109.052917 best=-109.052917 dims=[119025, 121801] solve=[19.02, 19.5]s mem=[28, 28]MB wall=20.93s
+[  155.7s] N2_1.30 it8 start: K=2 p=1 b=500 max_dim=None dims=[131769, 132496] prep=1.21s
+[  176.4s] N2_1.30 it8 done: E=-109.053273 best=-109.053273 dims=[131769, 132496] solve=[20.67, 20.59]s mem=[30, 31]MB wall=21.92s
+[  177.6s] N2_1.30 it9 start: K=2 p=1 b=500 max_dim=None dims=[139876, 142129] prep=1.25s
+[  199.3s] N2_1.30 it9 done: E=-109.053692 best=-109.053692 dims=[139876, 142129] solve=[21.49, 21.67]s mem=[32, 32]MB wall=22.96s
+[  199.3s] N2_1.30 done (max_iterations) after 10 iterations, E=-109.05369176766582
+--- N2_1.30_s100000_b500_K2_p1_seed11: ok in 206s (iters 10, core-s 315); grid elapsed 63.1 min, 58 left
+
+=== [24/81] N2_2.00_s100000_b500_K2_p1_seed11  (mem avail 6251 MB, load 2.81)
+[    0.0s] starting workers
+[   22.0s] N2_2.00 got 100000 shots (modeled wait 0.0s, service 22.0s); total 100000
+[   23.3s] N2_2.00 it0 start: K=2 p=1 b=500 max_dim=None dims=[27889, 29241] prep=1.30s
+[   33.8s] N2_2.00 it0 done: E=-108.810741 best=-108.810741 dims=[27889, 29241] solve=[10.24, 10.44]s mem=[12, 13]MB wall=11.77s
+[   34.2s] N2_2.00 it1 start: K=2 p=1 b=500 max_dim=None dims=[47961, 46225] prep=0.42s
+[   49.4s] N2_2.00 it1 done: E=-108.819179 best=-108.819179 dims=[47961, 46225] solve=[15.12, 14.99]s mem=[18, 18]MB wall=15.57s
+[   49.9s] N2_2.00 it2 start: K=2 p=1 b=500 max_dim=None dims=[60025, 59049] prep=0.56s
+[   68.8s] N2_2.00 it2 done: E=-108.822746 best=-108.822746 dims=[60025, 59049] solve=[18.84, 17.99]s mem=[15, 15]MB wall=19.43s
+[   69.2s] N2_2.00 it3 start: K=2 p=1 b=500 max_dim=None dims=[71824, 69169] prep=0.43s
+[   90.7s] N2_2.00 it3 done: E=-108.824281 best=-108.824281 dims=[71824, 69169] solve=[21.44, 21.23]s mem=[17, 17]MB wall=21.91s
+[   91.2s] N2_2.00 it4 start: K=2 p=1 b=500 max_dim=None dims=[77841, 77284] prep=0.49s
+[  113.3s] N2_2.00 it4 done: E=-108.825953 best=-108.825953 dims=[77841, 77284] solve=[21.96, 22.09]s mem=[19, 19]MB wall=22.62s
+[  113.7s] N2_2.00 it5 start: K=2 p=1 b=500 max_dim=None dims=[84681, 83521] prep=0.42s
+[  142.6s] N2_2.00 it5 done: E=-108.827020 best=-108.827020 dims=[84681, 83521] solve=[28.79, 28.75]s mem=[19, 19]MB wall=29.25s
+[  143.6s] N2_2.00 it6 start: K=2 p=1 b=500 max_dim=None dims=[87616, 90601] prep=1.00s
+[  163.4s] N2_2.00 it6 done: E=-108.827681 best=-108.827681 dims=[87616, 90601] solve=[19.4, 19.78]s mem=[19, 21]MB wall=20.84s
+[  163.7s] N2_2.00 it7 start: K=2 p=1 b=500 max_dim=None dims=[94249, 96100] prep=0.26s
+[  181.1s] N2_2.00 it7 done: E=-108.828837 best=-108.828837 dims=[94249, 96100] solve=[16.79, 17.45]s mem=[21, 21]MB wall=17.75s
+[  181.4s] N2_2.00 it8 start: K=2 p=1 b=500 max_dim=None dims=[96100, 97344] prep=0.26s
+[  199.6s] N2_2.00 it8 done: E=-108.829083 best=-108.829083 dims=[96100, 97344] solve=[17.94, 18.14]s mem=[20, 21]MB wall=18.42s
+[  199.8s] N2_2.00 it9 start: K=2 p=1 b=500 max_dim=None dims=[99225, 100489] prep=0.27s
+[  218.0s] N2_2.00 it9 done: E=-108.829808 best=-108.829808 dims=[99225, 100489] solve=[18.05, 18.09]s mem=[21, 15]MB wall=18.38s
+[  218.0s] N2_2.00 done (max_iterations) after 10 iterations, E=-108.8298081203522
+--- N2_2.00_s100000_b500_K2_p1_seed11: ok in 35861s (iters 10, core-s 378); grid elapsed 660.8 min, 57 left
+
+=== [25/81] N2_1.00_s100000_b500_K4_p1_seed11  (mem avail 6174 MB, load 2.51)
+[    0.0s] starting workers
+[   22.0s] N2_1.00 got 100000 shots (modeled wait 0.0s, service 22.0s); total 100000
+[   23.8s] N2_1.00 it0 start: K=4 p=1 b=500 max_dim=None dims=[32761, 31329, 34596, 31329] prep=1.84s
+[   30.8s] N2_1.00 it0 done: E=-109.029892 best=-109.029892 dims=[32761, 31329, 34596, 31329] solve=[6.72, 6.15, 6.89, 6.29]s mem=[13, 12, 14, 12]MB wall=8.77s
+[   31.5s] N2_1.00 it1 start: K=4 p=1 b=500 max_dim=None dims=[53361, 52900, 53824, 52441] prep=0.68s
+[   41.5s] N2_1.00 it1 done: E=-109.032148 best=-109.032148 dims=[53361, 52900, 53824, 52441] solve=[10.02, 9.23, 9.6, 9.33]s mem=[13, 12, 12, 11]MB wall=10.73s
+[   42.2s] N2_1.00 it2 start: K=4 p=1 b=500 max_dim=None dims=[65025, 67600, 74529, 65536] prep=0.69s
+[   54.2s] N2_1.00 it2 done: E=-109.033445 best=-109.033445 dims=[65025, 67600, 74529, 65536] solve=[10.95, 11.32, 12.02, 10.8]s mem=[14, 14, 16, 13]MB wall=12.74s
+[   55.0s] N2_1.00 it3 start: K=4 p=1 b=500 max_dim=None dims=[83521, 79524, 84681, 83521] prep=0.70s
+[   68.4s] N2_1.00 it3 done: E=-109.034349 best=-109.034349 dims=[83521, 79524, 84681, 83521] solve=[12.88, 12.54, 13.01, 13.39]s mem=[18, 17, 18, 18]MB wall=14.16s
+[   69.2s] N2_1.00 it4 start: K=4 p=1 b=500 max_dim=None dims=[91809, 93636, 96100, 90601] prep=0.75s
+[   83.9s] N2_1.00 it4 done: E=-109.035137 best=-109.035137 dims=[91809, 93636, 96100, 90601] solve=[14.3, 14.23, 14.65, 14.33]s mem=[19, 20, 20, 19]MB wall=15.45s
+[   84.5s] N2_1.00 it5 start: K=4 p=1 b=500 max_dim=None dims=[103041, 106929, 99225, 107584] prep=0.67s
+[  100.7s] N2_1.00 it5 done: E=-109.035605 best=-109.035605 dims=[103041, 106929, 99225, 107584] solve=[15.13, 15.95, 15.12, 16.12]s mem=[21, 23, 20, 22]MB wall=16.85s
+[  101.4s] N2_1.00 it6 start: K=4 p=1 b=500 max_dim=None dims=[110224, 115600, 115600, 114921] prep=0.75s
+[  118.6s] N2_1.00 it6 done: E=-109.036141 best=-109.036141 dims=[110224, 115600, 115600, 114921] solve=[16.51, 16.61, 17.07, 16.92]s mem=[24, 24, 24, 24]MB wall=17.87s
+[  119.2s] N2_1.00 it7 start: K=4 p=1 b=500 max_dim=None dims=[121104, 124609, 126025, 122500] prep=0.64s
+[  137.5s] N2_1.00 it7 done: E=-109.036938 best=-109.036938 dims=[121104, 124609, 126025, 122500] solve=[17.59, 18.0, 17.96, 18.27]s mem=[25, 26, 26, 25]MB wall=18.97s
+[  138.3s] N2_1.00 it8 start: K=4 p=1 b=500 max_dim=None dims=[133956, 135424, 131769, 136161] prep=0.81s
+[  157.5s] N2_1.00 it8 done: E=-109.037096 best=-109.037096 dims=[133956, 135424, 131769, 136161] solve=[18.81, 18.88, 18.7, 19.11]s mem=[28, 27, 26, 28]MB wall=19.97s
+[  158.4s] N2_1.00 it9 start: K=4 p=1 b=500 max_dim=None dims=[139876, 142884, 143641, 142129] prep=0.85s
+[  179.4s] N2_1.00 it9 done: E=-109.037298 best=-109.037298 dims=[139876, 142884, 143641, 142129] solve=[20.14, 20.49, 20.95, 20.7]s mem=[28, 28, 29, 28]MB wall=21.86s
+[  179.4s] N2_1.00 done (max_iterations) after 10 iterations, E=-109.03729833126002
+--- N2_1.00_s100000_b500_K4_p1_seed11: ok in 179s (iters 10, core-s 580); grid elapsed 663.8 min, 56 left
+
+=== [26/81] N2_1.30_s100000_b500_K4_p1_seed11  (mem avail 6223 MB, load 4.54)
+[    0.0s] starting workers
+[   22.0s] N2_1.30 got 100000 shots (modeled wait 0.0s, service 22.0s); total 100000
+[   24.2s] N2_1.30 it0 start: K=4 p=1 b=500 max_dim=None dims=[23104, 24964, 24336, 27556] prep=2.15s
+[   30.9s] N2_1.30 it0 done: E=-109.038855 best=-109.038855 dims=[23104, 24964, 24336, 27556] solve=[5.93, 6.2, 6.15, 6.73]s mem=[11, 12, 11, 13]MB wall=8.93s
+[   32.4s] N2_1.30 it1 start: K=4 p=1 b=500 max_dim=None dims=[48400, 42849, 48400, 44521] prep=1.44s
+[   43.4s] N2_1.30 it1 done: E=-109.044576 best=-109.044576 dims=[48400, 42849, 48400, 44521] solve=[10.66, 9.69, 11.02, 9.71]s mem=[13, 11, 13, 11]MB wall=12.50s
+[   45.0s] N2_1.30 it2 start: K=4 p=1 b=500 max_dim=None dims=[64009, 65025, 64009, 70225] prep=1.59s
+[   60.8s] N2_1.30 it2 done: E=-109.048987 best=-109.048987 dims=[64009, 65025, 64009, 70225] solve=[14.59, 14.63, 14.51, 15.69]s mem=[16, 16, 16, 18]MB wall=17.33s
+[   62.2s] N2_1.30 it3 start: K=4 p=1 b=500 max_dim=None dims=[83521, 82944, 90000, 82369] prep=1.41s
+[   79.8s] N2_1.30 it3 done: E=-109.050883 best=-109.050883 dims=[83521, 82944, 90000, 82369] solve=[15.47, 16.61, 17.52, 16.49]s mem=[22, 21, 23, 20]MB wall=18.98s
+[   81.0s] N2_1.30 it4 start: K=4 p=1 b=500 max_dim=None dims=[100489, 92416, 96721, 93025] prep=1.28s
+[  100.7s] N2_1.30 it4 done: E=-109.051852 best=-109.051852 dims=[100489, 92416, 96721, 93025] solve=[19.68, 18.54, 18.93, 18.75]s mem=[25, 21, 22, 20]MB wall=20.99s
+[  102.3s] N2_1.30 it5 start: K=4 p=1 b=500 max_dim=None dims=[108900, 112225, 110224, 113569] prep=1.56s
+[  124.8s] N2_1.30 it5 done: E=-109.052448 best=-109.052448 dims=[108900, 112225, 110224, 113569] solve=[21.57, 22.25, 21.93, 22.39]s mem=[25, 26, 25, 26]MB wall=24.01s
+[  126.2s] N2_1.30 it6 start: K=4 p=1 b=500 max_dim=None dims=[122500, 120409, 128881, 119025] prep=1.43s
+[  148.8s] N2_1.30 it6 done: E=-109.053391 best=-109.053391 dims=[122500, 120409, 128881, 119025] solve=[21.94, 21.76, 22.59, 21.73]s mem=[27, 26, 29, 26]MB wall=24.08s
+[  150.5s] N2_1.30 it7 start: K=4 p=1 b=500 max_dim=None dims=[137641, 141376, 137641, 145161] prep=1.69s
+[  176.5s] N2_1.30 it7 done: E=-109.053665 best=-109.053665 dims=[137641, 141376, 137641, 145161] solve=[25.07, 25.72, 25.04, 25.94]s mem=[31, 31, 30, 32]MB wall=27.69s
+[  178.1s] N2_1.30 it8 start: K=4 p=1 b=500 max_dim=None dims=[148996, 153664, 152100, 152100] prep=1.55s
+[  205.9s] N2_1.30 it8 done: E=-109.053793 best=-109.053793 dims=[148996, 153664, 152100, 152100] solve=[27.07, 27.54, 27.66, 27.65]s mem=[23, 25, 23, 24]MB wall=29.34s
+[  207.3s] N2_1.30 it9 start: K=4 p=1 b=500 max_dim=None dims=[159201, 162409, 161604, 159201] prep=1.41s
+[  236.4s] N2_1.30 it9 done: E=-109.054169 best=-109.054169 dims=[159201, 162409, 161604, 159201] solve=[28.27, 28.93, 28.82, 29.06]s mem=[25, 25, 24, 24]MB wall=30.54s
+[  236.4s] N2_1.30 done (max_iterations) after 10 iterations, E=-109.05416933885905
+--- N2_1.30_s100000_b500_K4_p1_seed11: ok in 236s (iters 10, core-s 773); grid elapsed 667.7 min, 55 left
+
+=== [27/81] N2_2.00_s100000_b500_K4_p1_seed11  (mem avail 6251 MB, load 4.28)
+[    0.0s] starting workers
+[   22.0s] N2_2.00 got 100000 shots (modeled wait 0.0s, service 22.0s); total 100000
+[   23.4s] N2_2.00 it0 start: K=4 p=1 b=500 max_dim=None dims=[27889, 29241, 29929, 27225] prep=1.43s
+[   35.3s] N2_2.00 it0 done: E=-108.810741 best=-108.810741 dims=[27889, 29241, 29929, 27225] solve=[11.61, 11.83, 11.55, 11.48]s mem=[12, 12, 13, 12]MB wall=13.30s
+[   35.8s] N2_2.00 it1 start: K=4 p=1 b=500 max_dim=None dims=[46225, 50176, 45796, 46656] prep=0.44s
+[   54.9s] N2_2.00 it1 done: E=-108.818896 best=-108.818896 dims=[46225, 50176, 45796, 46656] solve=[17.81, 19.08, 17.72, 18.18]s mem=[11, 13, 11, 11]MB wall=19.56s
+[   55.4s] N2_2.00 it2 start: K=4 p=1 b=500 max_dim=None dims=[55696, 58081, 57600, 59049] prep=0.56s
+[   76.4s] N2_2.00 it2 done: E=-108.821833 best=-108.821833 dims=[55696, 58081, 57600, 59049] solve=[19.56, 19.81, 20.27, 20.88]s mem=[13, 13, 13, 14]MB wall=21.48s
+[   76.9s] N2_2.00 it3 start: K=4 p=1 b=500 max_dim=None dims=[69696, 70225, 72361, 68644] prep=0.58s
+[  100.5s] N2_2.00 it3 done: E=-108.825409 best=-108.825409 dims=[69696, 70225, 72361, 68644] solve=[23.18, 23.35, 23.56, 23.5]s mem=[16, 17, 17, 15]MB wall=24.18s
+[  101.0s] N2_2.00 it4 start: K=4 p=1 b=500 max_dim=None dims=[79524, 78961, 80089, 79524] prep=0.45s
+[  127.5s] N2_2.00 it4 done: E=-108.827418 best=-108.827418 dims=[79524, 78961, 80089, 79524] solve=[26.53, 25.68, 25.34, 26.52]s mem=[18, 17, 18, 18]MB wall=27.01s
+[  128.1s] N2_2.00 it5 start: K=4 p=1 b=500 max_dim=None dims=[87616, 88804, 89401, 89401] prep=0.51s
+[  157.8s] N2_2.00 it5 done: E=-108.829240 best=-108.829240 dims=[87616, 88804, 89401, 89401] solve=[28.82, 29.58, 29.3, 29.72]s mem=[18, 19, 14, 14]MB wall=30.27s
+[  158.3s] N2_2.00 it6 start: K=4 p=1 b=500 max_dim=None dims=[91809, 92416, 94864, 93636] prep=0.47s
+[  189.0s] N2_2.00 it6 done: E=-108.829709 best=-108.829709 dims=[91809, 92416, 94864, 93636] solve=[30.2, 29.87, 30.45, 30.69]s mem=[14, 14, 15, 14]MB wall=31.20s
+[  189.5s] N2_2.00 it7 start: K=4 p=1 b=500 max_dim=None dims=[97969, 99225, 96100, 96100] prep=0.45s
+[  221.0s] N2_2.00 it7 done: E=-108.830318 best=-108.830318 dims=[97969, 99225, 96100, 96100] solve=[31.39, 31.5, 29.86, 30.38]s mem=[15, 16, 14, 14]MB wall=31.99s
+[  221.5s] N2_2.00 it8 start: K=4 p=1 b=500 max_dim=None dims=[101761, 102400, 103684, 102400] prep=0.44s
+[  254.5s] N2_2.00 it8 done: E=-108.830642 best=-108.830642 dims=[101761, 102400, 103684, 102400] solve=[32.55, 32.11, 32.93, 32.93]s mem=[16, 16, 16, 15]MB wall=33.43s
+[  254.9s] N2_2.00 it9 start: K=4 p=1 b=500 max_dim=None dims=[106929, 108900, 105625, 107584] prep=0.43s
+[  288.7s] N2_2.00 it9 done: E=-108.831077 best=-108.831077 dims=[106929, 108900, 105625, 107584] solve=[33.22, 33.6, 32.92, 33.79]s mem=[16, 16, 16, 16]MB wall=34.28s
+[  288.7s] N2_2.00 done (max_iterations) after 10 iterations, E=-108.83107740610724
+--- N2_2.00_s100000_b500_K4_p1_seed11: ok in 288s (iters 10, core-s 1025); grid elapsed 672.5 min, 54 left
+
+=== [28/81] N2_1.00_s20000_b1000_K1_p1_seed11  (mem avail 6262 MB, load 4.40)
+[    0.0s] starting workers
+[    6.0s] N2_1.00 got 20000 shots (modeled wait 0.0s, service 6.0s); total 20000
+[    6.4s] N2_1.00 it0 start: K=1 p=1 b=1000 max_dim=None dims=[68644] prep=0.35s
+[   15.8s] N2_1.00 it0 done: E=-109.030818 best=-109.030818 dims=[68644] solve=[9.44]s mem=[23]MB wall=9.83s
+[   16.2s] N2_1.00 it1 start: K=1 p=1 b=1000 max_dim=None dims=[74529] prep=0.33s
+[   26.4s] N2_1.00 it1 done: E=-109.030867 best=-109.030867 dims=[74529] solve=[10.22]s mem=[24]MB wall=10.60s
+[   26.7s] N2_1.00 it2 start: K=1 p=1 b=1000 max_dim=None dims=[84100] prep=0.23s
+[   38.2s] N2_1.00 it2 done: E=-109.031555 best=-109.031555 dims=[84100] solve=[11.52]s mem=[26]MB wall=11.80s
+[   38.4s] N2_1.00 it3 start: K=1 p=1 b=1000 max_dim=None dims=[87025] prep=0.21s
+[   50.1s] N2_1.00 it3 done: E=-109.031579 best=-109.031579 dims=[87025] solve=[11.61]s mem=[27]MB wall=11.87s
+[   50.3s] N2_1.00 it4 start: K=1 p=1 b=1000 max_dim=None dims=[88209] prep=0.21s
+[   61.3s] N2_1.00 it4 done: E=-109.031589 best=-109.031589 dims=[88209] solve=[10.98]s mem=[19]MB wall=11.22s
+[   61.5s] N2_1.00 it5 start: K=1 p=1 b=1000 max_dim=None dims=[89401] prep=0.21s
+[   72.8s] N2_1.00 it5 done: E=-109.031601 best=-109.031601 dims=[89401] solve=[11.19]s mem=[19]MB wall=11.43s
+[   73.0s] N2_1.00 it6 start: K=1 p=1 b=1000 max_dim=None dims=[90601] prep=0.25s
+[   84.8s] N2_1.00 it6 done: E=-109.031614 best=-109.031614 dims=[90601] solve=[11.72]s mem=[19]MB wall=12.00s
+[   85.0s] N2_1.00 it7 start: K=1 p=1 b=1000 max_dim=None dims=[91204] prep=0.24s
+[   96.6s] N2_1.00 it7 done: E=-109.031635 best=-109.031635 dims=[91204] solve=[11.52]s mem=[20]MB wall=11.81s
+[   96.8s] N2_1.00 it8 start: K=1 p=1 b=1000 max_dim=None dims=[93636] prep=0.22s
+[  108.9s] N2_1.00 it8 done: E=-109.031637 best=-109.031637 dims=[93636] solve=[12.06]s mem=[19]MB wall=12.32s
+[  109.1s] N2_1.00 it9 start: K=1 p=1 b=1000 max_dim=None dims=[95481] prep=0.21s
+[  121.2s] N2_1.00 it9 done: E=-109.031640 best=-109.031640 dims=[95481] solve=[12.07]s mem=[19]MB wall=12.32s
+[  121.2s] N2_1.00 done (max_iterations) after 10 iterations, E=-109.0316404442919
+--- N2_1.00_s20000_b1000_K1_p1_seed11: ok in 123s (iters 10, core-s 113); grid elapsed 674.6 min, 53 left
+
+=== [29/81] N2_1.30_s20000_b1000_K1_p1_seed11  (mem avail 6263 MB, load 1.66)
+[    0.0s] starting workers
+[    6.0s] N2_1.30 got 20000 shots (modeled wait 0.0s, service 6.0s); total 20000
+[    6.5s] N2_1.30 it0 start: K=1 p=1 b=1000 max_dim=None dims=[64009] prep=0.53s
+[   16.9s] N2_1.30 it0 done: E=-109.048383 best=-109.048383 dims=[64009] solve=[10.33]s mem=[24]MB wall=10.91s
+[   17.3s] N2_1.30 it1 start: K=1 p=1 b=1000 max_dim=None dims=[94864] prep=0.43s
+[   32.3s] N2_1.30 it1 done: E=-109.050576 best=-109.050576 dims=[94864] solve=[14.93]s mem=[32]MB wall=15.42s
+[   32.8s] N2_1.30 it2 start: K=1 p=1 b=1000 max_dim=None dims=[126025] prep=0.42s
+[   52.3s] N2_1.30 it2 done: E=-109.052350 best=-109.052350 dims=[126025] solve=[19.48]s mem=[41]MB wall=19.98s
+[   52.8s] N2_1.30 it3 start: K=1 p=1 b=1000 max_dim=None dims=[144400] prep=0.54s
+[   73.7s] N2_1.30 it3 done: E=-109.052903 best=-109.052903 dims=[144400] solve=[20.75]s mem=[45]MB wall=21.35s
+[   74.2s] N2_1.30 it4 start: K=1 p=1 b=1000 max_dim=None dims=[164025] prep=0.54s
+[   99.0s] N2_1.30 it4 done: E=-109.053477 best=-109.053477 dims=[164025] solve=[24.7]s mem=[42]MB wall=25.33s
+[   99.5s] N2_1.30 it5 start: K=1 p=1 b=1000 max_dim=None dims=[168921] prep=0.49s
+[  123.5s] N2_1.30 it5 done: E=-109.053866 best=-109.053866 dims=[168921] solve=[24.0]s mem=[43]MB wall=24.55s
+[  123.9s] N2_1.30 it6 start: K=1 p=1 b=1000 max_dim=None dims=[178929] prep=0.41s
+[  149.1s] N2_1.30 it6 done: E=-109.054065 best=-109.054065 dims=[178929] solve=[25.09]s mem=[44]MB wall=25.54s
+[  149.5s] N2_1.30 it7 start: K=1 p=1 b=1000 max_dim=None dims=[187489] prep=0.41s
+[  175.6s] N2_1.30 it7 done: E=-109.054086 best=-109.054086 dims=[187489] solve=[25.99]s mem=[47]MB wall=26.46s
+[  176.0s] N2_1.30 it8 start: K=1 p=1 b=1000 max_dim=None dims=[190096] prep=0.45s
+[  201.8s] N2_1.30 it8 done: E=-109.054157 best=-109.054157 dims=[190096] solve=[25.72]s mem=[31]MB wall=26.22s
+[  202.2s] N2_1.30 it9 start: K=1 p=1 b=1000 max_dim=None dims=[199809] prep=0.42s
+[  228.4s] N2_1.30 it9 done: E=-109.054243 best=-109.054243 dims=[199809] solve=[26.16]s mem=[54]MB wall=26.66s
+[  228.4s] N2_1.30 done (max_iterations) after 10 iterations, E=-109.0542434298306
+--- N2_1.30_s20000_b1000_K1_p1_seed11: ok in 229s (iters 10, core-s 218); grid elapsed 678.4 min, 52 left
+
+=== [30/81] N2_2.00_s20000_b1000_K1_p1_seed11  (mem avail 6219 MB, load 1.51)
+[    0.0s] starting workers
+[    6.0s] N2_2.00 got 20000 shots (modeled wait 0.0s, service 6.0s); total 20000
+[    6.3s] N2_2.00 it0 start: K=1 p=1 b=1000 max_dim=None dims=[27556] prep=0.30s
+[   14.9s] N2_2.00 it0 done: E=-108.808315 best=-108.808315 dims=[27556] solve=[8.54]s mem=[12]MB wall=8.88s
+[   15.1s] N2_2.00 it1 start: K=1 p=1 b=1000 max_dim=None dims=[30625] prep=0.18s
+[   24.3s] N2_2.00 it1 done: E=-108.809793 best=-108.809793 dims=[30625] solve=[9.19]s mem=[13]MB wall=9.41s
+[   24.5s] N2_2.00 it2 start: K=1 p=1 b=1000 max_dim=None dims=[32400] prep=0.18s
+[   34.5s] N2_2.00 it2 done: E=-108.810115 best=-108.810115 dims=[32400] solve=[9.95]s mem=[14]MB wall=10.16s
+[   34.6s] N2_2.00 it3 start: K=1 p=1 b=1000 max_dim=None dims=[34225] prep=0.17s
+[   44.9s] N2_2.00 it3 done: E=-108.810651 best=-108.810651 dims=[34225] solve=[10.21]s mem=[15]MB wall=10.41s
+[   45.1s] N2_2.00 it4 start: K=1 p=1 b=1000 max_dim=None dims=[36481] prep=0.16s
+[   55.7s] N2_2.00 it4 done: E=-108.811498 best=-108.811498 dims=[36481] solve=[10.67]s mem=[9]MB wall=10.85s
+[   56.0s] N2_2.00 it5 start: K=1 p=1 b=1000 max_dim=None dims=[37636] prep=0.23s
+[   68.2s] N2_2.00 it5 done: E=-108.812320 best=-108.812320 dims=[37636] solve=[12.19]s mem=[9]MB wall=12.44s
+[   68.4s] N2_2.00 it6 start: K=1 p=1 b=1000 max_dim=None dims=[38809] prep=0.19s
+[   80.2s] N2_2.00 it6 done: E=-108.812726 best=-108.812726 dims=[38809] solve=[11.81]s mem=[10]MB wall=12.02s
+[   80.4s] N2_2.00 it7 start: K=1 p=1 b=1000 max_dim=None dims=[40000] prep=0.16s
+[   90.8s] N2_2.00 it7 done: E=-108.813149 best=-108.813149 dims=[40000] solve=[10.36]s mem=[9]MB wall=10.61s
+[   90.9s] N2_2.00 it8 start: K=1 p=1 b=1000 max_dim=None dims=[41209] prep=0.10s
+[   98.3s] N2_2.00 it8 done: E=-108.813396 best=-108.813396 dims=[41209] solve=[7.34]s mem=[9]MB wall=7.46s
+[   98.4s] N2_2.00 it9 start: K=1 p=1 b=1000 max_dim=None dims=[42025] prep=0.09s
+[  105.5s] N2_2.00 it9 done: E=-108.813411 best=-108.813411 dims=[42025] solve=[7.1]s mem=[9]MB wall=7.21s
+[  105.5s] N2_2.00 done (max_iterations) after 10 iterations, E=-108.8134105840125
+--- N2_2.00_s20000_b1000_K1_p1_seed11: ok in 1030s (iters 10, core-s 98); grid elapsed 695.6 min, 51 left
+
+=== [31/81] N2_1.00_s20000_b1000_K2_p1_seed11  (mem avail 6262 MB, load 1.83)
+[    0.0s] starting workers
+[    6.0s] N2_1.00 got 20000 shots (modeled wait 0.0s, service 6.0s); total 20000
+[    6.2s] N2_1.00 it0 start: K=2 p=1 b=1000 max_dim=None dims=[68644, 68644] prep=0.23s
+[   13.0s] N2_1.00 it0 done: E=-109.030818 best=-109.030818 dims=[68644, 68644] solve=[6.69, 6.69]s mem=[23, 23]MB wall=6.96s
+[   13.1s] N2_1.00 it1 start: K=2 p=1 b=1000 max_dim=None dims=[74529, 74529] prep=0.13s
+[   19.6s] N2_1.00 it1 done: E=-109.030867 best=-109.030867 dims=[74529, 74529] solve=[6.5, 6.48]s mem=[24, 24]MB wall=6.66s
+[   19.8s] N2_1.00 it2 start: K=2 p=1 b=1000 max_dim=None dims=[84100, 84100] prep=0.13s
+[   26.7s] N2_1.00 it2 done: E=-109.031555 best=-109.031555 dims=[84100, 84100] solve=[6.88, 6.92]s mem=[18, 18]MB wall=7.08s
+[   26.8s] N2_1.00 it3 start: K=2 p=1 b=1000 max_dim=None dims=[87025, 87025] prep=0.13s
+[   34.1s] N2_1.00 it3 done: E=-109.031579 best=-109.031579 dims=[87025, 87025] solve=[7.24, 7.25]s mem=[19, 18]MB wall=7.40s
+[   34.2s] N2_1.00 it4 start: K=2 p=1 b=1000 max_dim=None dims=[88209, 88209] prep=0.13s
+[   41.8s] N2_1.00 it4 done: E=-109.031589 best=-109.031589 dims=[88209, 88209] solve=[7.59, 7.58]s mem=[18, 18]MB wall=7.74s
+[   42.0s] N2_1.00 it5 start: K=2 p=1 b=1000 max_dim=None dims=[89401, 89401] prep=0.14s
+[   49.7s] N2_1.00 it5 done: E=-109.031601 best=-109.031601 dims=[89401, 89401] solve=[7.71, 7.67]s mem=[18, 19]MB wall=7.88s
+[   49.9s] N2_1.00 it6 start: K=2 p=1 b=1000 max_dim=None dims=[90601, 90601] prep=0.13s
+[   57.1s] N2_1.00 it6 done: E=-109.031614 best=-109.031614 dims=[90601, 90601] solve=[7.24, 7.23]s mem=[19, 19]MB wall=7.39s
+[   57.2s] N2_1.00 it7 start: K=2 p=1 b=1000 max_dim=None dims=[91204, 91204] prep=0.13s
+[   65.0s] N2_1.00 it7 done: E=-109.031635 best=-109.031635 dims=[91204, 91204] solve=[7.69, 7.7]s mem=[19, 19]MB wall=7.86s
+[   65.1s] N2_1.00 it8 start: K=2 p=1 b=1000 max_dim=None dims=[93636, 93636] prep=0.13s
+[   78.5s] N2_1.00 it8 done: E=-109.031637 best=-109.031637 dims=[93636, 93636] solve=[13.32, 13.24]s mem=[19, 19]MB wall=13.52s
+[   78.7s] N2_1.00 it9 start: K=2 p=1 b=1000 max_dim=None dims=[95481, 95481] prep=0.22s
+[   93.1s] N2_1.00 it9 done: E=-109.031640 best=-109.031640 dims=[95481, 95481] solve=[14.37, 14.21]s mem=[19, 20]MB wall=14.63s
+[   93.1s] N2_1.00 done (max_iterations) after 10 iterations, E=-109.0316404442919
+--- N2_1.00_s20000_b1000_K2_p1_seed11: ok in 92s (iters 10, core-s 171); grid elapsed 697.1 min, 50 left
+
+=== [32/81] N2_1.30_s20000_b1000_K2_p1_seed11  (mem avail 6259 MB, load 2.54)
+[    0.0s] starting workers
+[    6.0s] N2_1.30 got 20000 shots (modeled wait 0.0s, service 6.0s); total 20000
+[    7.4s] N2_1.30 it0 start: K=2 p=1 b=1000 max_dim=None dims=[64009, 57121] prep=1.44s
+[   21.1s] N2_1.30 it0 done: E=-109.048383 best=-109.048383 dims=[64009, 57121] solve=[13.54, 12.23]s mem=[23, 22]MB wall=15.05s
+[   22.2s] N2_1.30 it1 start: K=2 p=1 b=1000 max_dim=None dims=[98596, 96721] prep=1.18s
+[   40.6s] N2_1.30 it1 done: E=-109.051484 best=-109.051484 dims=[98596, 96721] solve=[18.29, 17.9]s mem=[33, 32]MB wall=19.54s
+[   41.1s] N2_1.30 it2 start: K=2 p=1 b=1000 max_dim=None dims=[120409, 126025] prep=0.49s
+[   63.4s] N2_1.30 it2 done: E=-109.052229 best=-109.052229 dims=[120409, 126025] solve=[21.06, 22.21]s mem=[31, 33]MB wall=22.78s
+[   63.8s] N2_1.30 it3 start: K=2 p=1 b=1000 max_dim=None dims=[137641, 141376] prep=0.46s
+[   89.5s] N2_1.30 it3 done: E=-109.052846 best=-109.052846 dims=[137641, 141376] solve=[25.09, 25.57]s mem=[35, 36]MB wall=26.09s
+[   89.9s] N2_1.30 it4 start: K=2 p=1 b=1000 max_dim=None dims=[155236, 159201] prep=0.45s
+[  115.2s] N2_1.30 it4 done: E=-109.053626 best=-109.053626 dims=[155236, 159201] solve=[23.69, 25.26]s mem=[36, 36]MB wall=25.77s
+[  115.8s] N2_1.30 it5 start: K=2 p=1 b=1000 max_dim=None dims=[170569, 172225] prep=0.51s
+[  144.1s] N2_1.30 it5 done: E=-109.053791 best=-109.053791 dims=[170569, 172225] solve=[28.0, 28.33]s mem=[38, 39]MB wall=28.90s
+[  144.6s] N2_1.30 it6 start: K=2 p=1 b=1000 max_dim=None dims=[178929, 177241] prep=0.46s
+[  173.2s] N2_1.30 it6 done: E=-109.054304 best=-109.054304 dims=[178929, 177241] solve=[28.48, 28.17]s mem=[39, 28]MB wall=29.01s
+[  173.6s] N2_1.30 it7 start: K=2 p=1 b=1000 max_dim=None dims=[183184, 188356] prep=0.48s
+[  203.2s] N2_1.30 it7 done: E=-109.054412 best=-109.054412 dims=[183184, 188356] solve=[28.82, 29.5]s mem=[29, 30]MB wall=30.04s
+[  203.6s] N2_1.30 it8 start: K=2 p=1 b=1000 max_dim=None dims=[198025, 194481] prep=0.44s
+[  233.2s] N2_1.30 it8 done: E=-109.054448 best=-109.054448 dims=[198025, 194481] solve=[29.47, 29.15]s mem=[32, 31]MB wall=29.99s
+[  233.6s] N2_1.30 it9 start: K=2 p=1 b=1000 max_dim=None dims=[196249, 201601] prep=0.42s
+[  266.2s] N2_1.30 it9 done: E=-109.054685 best=-109.054685 dims=[196249, 201601] solve=[31.79, 32.48]s mem=[30, 32]MB wall=32.98s
+[  266.2s] N2_1.30 done (max_iterations) after 10 iterations, E=-109.05468491975368
+--- N2_1.30_s20000_b1000_K2_p1_seed11: ok in 450s (iters 10, core-s 500); grid elapsed 704.6 min, 49 left
+
+=== [33/81] N2_2.00_s20000_b1000_K2_p1_seed11  (mem avail 6247 MB, load 2.41)
+[    0.0s] starting workers
+[    6.0s] N2_2.00 got 20000 shots (modeled wait 0.0s, service 6.0s); total 20000
+[    6.3s] N2_2.00 it0 start: K=2 p=1 b=1000 max_dim=None dims=[27556, 27556] prep=0.30s
+[   16.6s] N2_2.00 it0 done: E=-108.808315 best=-108.808315 dims=[27556, 27556] solve=[10.21, 10.18]s mem=[12, 12]MB wall=10.55s
+[   16.8s] N2_2.00 it1 start: K=2 p=1 b=1000 max_dim=None dims=[30625, 30625] prep=0.23s
+[   28.3s] N2_2.00 it1 done: E=-108.809793 best=-108.809793 dims=[30625, 30625] solve=[11.53, 11.45]s mem=[13, 13]MB wall=11.79s
+[   28.5s] N2_2.00 it2 start: K=2 p=1 b=1000 max_dim=None dims=[32400, 32400] prep=0.16s
+[   39.5s] N2_2.00 it2 done: E=-108.810115 best=-108.810115 dims=[32400, 32400] solve=[11.0, 10.98]s mem=[7, 7]MB wall=11.18s
+[   39.7s] N2_2.00 it3 start: K=2 p=1 b=1000 max_dim=None dims=[34225, 34225] prep=0.15s
+[   51.9s] N2_2.00 it3 done: E=-108.810651 best=-108.810651 dims=[34225, 34225] solve=[12.16, 12.19]s mem=[8, 8]MB wall=12.37s
+[   52.1s] N2_2.00 it4 start: K=2 p=1 b=1000 max_dim=None dims=[36481, 36481] prep=0.15s
+[   64.7s] N2_2.00 it4 done: E=-108.811498 best=-108.811498 dims=[36481, 36481] solve=[12.59, 12.56]s mem=[8, 8]MB wall=12.77s
+[   64.8s] N2_2.00 it5 start: K=2 p=1 b=1000 max_dim=None dims=[37636, 37636] prep=0.15s
+[   77.7s] N2_2.00 it5 done: E=-108.812320 best=-108.812320 dims=[37636, 37636] solve=[12.81, 12.86]s mem=[8, 9]MB wall=13.04s
+[   77.9s] N2_2.00 it6 start: K=2 p=1 b=1000 max_dim=None dims=[38809, 38809] prep=0.23s
+[   91.3s] N2_2.00 it6 done: E=-108.812726 best=-108.812726 dims=[38809, 38809] solve=[13.38, 13.28]s mem=[9, 8]MB wall=13.64s
+[   91.5s] N2_2.00 it7 start: K=2 p=1 b=1000 max_dim=None dims=[40000, 40000] prep=0.15s
+[  104.6s] N2_2.00 it7 done: E=-108.813149 best=-108.813149 dims=[40000, 40000] solve=[13.12, 13.02]s mem=[9, 9]MB wall=13.29s
+[  104.8s] N2_2.00 it8 start: K=2 p=1 b=1000 max_dim=None dims=[41209, 41209] prep=0.19s
+[  118.9s] N2_2.00 it8 done: E=-108.813396 best=-108.813396 dims=[41209, 41209] solve=[14.02, 13.97]s mem=[9, 9]MB wall=14.23s
+[  119.0s] N2_2.00 it9 start: K=2 p=1 b=1000 max_dim=None dims=[42025, 42025] prep=0.15s
+[  133.4s] N2_2.00 it9 done: E=-108.813411 best=-108.813411 dims=[42025, 42025] solve=[14.33, 14.29]s mem=[9, 9]MB wall=14.50s
+[  133.4s] N2_2.00 done (max_iterations) after 10 iterations, E=-108.8134105840125
+--- N2_2.00_s20000_b1000_K2_p1_seed11: ok in 132s (iters 10, core-s 250); grid elapsed 706.8 min, 48 left
+
+=== [34/81] N2_1.00_s20000_b1000_K4_p1_seed11  (mem avail 6266 MB, load 2.33)
+[    0.0s] starting workers
+[    6.0s] N2_1.00 got 20000 shots (modeled wait 0.0s, service 6.0s); total 20000
+[    6.5s] N2_1.00 it0 start: K=4 p=1 b=1000 max_dim=None dims=[68644, 68644, 68644, 68644] prep=0.49s
+[   18.8s] N2_1.00 it0 done: E=-109.030818 best=-109.030818 dims=[68644, 68644, 68644, 68644] solve=[12.18, 11.95, 11.86, 12.29]s mem=[23, 23, 23, 23]MB wall=12.83s
+[   19.1s] N2_1.00 it1 start: K=4 p=1 b=1000 max_dim=None dims=[74529, 74529, 74529, 74529] prep=0.24s
+[   32.1s] N2_1.00 it1 done: E=-109.030867 best=-109.030867 dims=[74529, 74529, 74529, 74529] solve=[12.77, 12.84, 12.81, 12.98]s mem=[16, 16, 15, 15]MB wall=13.26s
+[   32.4s] N2_1.00 it2 start: K=4 p=1 b=1000 max_dim=None dims=[84100, 84100, 84100, 84100] prep=0.23s
+[   47.3s] N2_1.00 it2 done: E=-109.031555 best=-109.031555 dims=[84100, 84100, 84100, 84100] solve=[14.77, 14.56, 14.47, 14.92]s mem=[18, 18, 19, 18]MB wall=15.20s
+[   47.6s] N2_1.00 it3 start: K=4 p=1 b=1000 max_dim=None dims=[87025, 87025, 87025, 87025] prep=0.22s
+[   62.5s] N2_1.00 it3 done: E=-109.031579 best=-109.031579 dims=[87025, 87025, 87025, 87025] solve=[14.47, 14.57, 14.55, 14.87]s mem=[18, 18, 19, 18]MB wall=15.14s
+[   64.2s] N2_1.00 it4 start: K=4 p=1 b=1000 max_dim=None dims=[88209, 88209, 88209, 88209] prep=1.73s
+[   79.0s] N2_1.00 it4 done: E=-109.031589 best=-109.031589 dims=[88209, 88209, 88209, 88209] solve=[14.37, 14.22, 14.44, 14.76]s mem=[18, 19, 18, 17]MB wall=16.53s
+[   79.2s] N2_1.00 it5 start: K=4 p=1 b=1000 max_dim=None dims=[89401, 89401, 89401, 89401] prep=0.23s
+[   93.9s] N2_1.00 it5 done: E=-109.031601 best=-109.031601 dims=[89401, 89401, 89401, 89401] solve=[14.16, 14.6, 14.41, 14.49]s mem=[19, 18, 19, 19]MB wall=14.87s
+[   94.1s] N2_1.00 it6 start: K=4 p=1 b=1000 max_dim=None dims=[90601, 90601, 90601, 90601] prep=0.21s
+[  110.1s] N2_1.00 it6 done: E=-109.031614 best=-109.031614 dims=[90601, 90601, 90601, 90601] solve=[15.6, 15.65, 15.8, 15.96]s mem=[18, 19, 19, 18]MB wall=16.22s
+[  110.3s] N2_1.00 it7 start: K=4 p=1 b=1000 max_dim=None dims=[91204, 91204, 91204, 91204] prep=0.22s
+[  125.9s] N2_1.00 it7 done: E=-109.031635 best=-109.031635 dims=[91204, 91204, 91204, 91204] solve=[14.99, 15.35, 15.56, 15.24]s mem=[19, 19, 19, 19]MB wall=15.83s
+[  126.2s] N2_1.00 it8 start: K=4 p=1 b=1000 max_dim=None dims=[93636, 93636, 93636, 93636] prep=0.25s
+[  141.5s] N2_1.00 it8 done: E=-109.031637 best=-109.031637 dims=[93636, 93636, 93636, 93636] solve=[15.26, 14.87, 14.84, 15.24]s mem=[19, 19, 19, 19]MB wall=15.55s
+[  141.7s] N2_1.00 it9 start: K=4 p=1 b=1000 max_dim=None dims=[95481, 95481, 95481, 95481] prep=0.20s
+[  157.4s] N2_1.00 it9 done: E=-109.031640 best=-109.031640 dims=[95481, 95481, 95481, 95481] solve=[15.44, 15.55, 15.55, 15.6]s mem=[20, 20, 20, 20]MB wall=15.88s
+[  157.4s] N2_1.00 done (max_iterations) after 10 iterations, E=-109.0316404442919
+--- N2_1.00_s20000_b1000_K4_p1_seed11: ok in 157s (iters 10, core-s 581); grid elapsed 709.4 min, 47 left
+
+=== [35/81] N2_1.30_s20000_b1000_K4_p1_seed11  (mem avail 6210 MB, load 4.34)
+[    0.0s] starting workers
+[    6.0s] N2_1.30 got 20000 shots (modeled wait 0.0s, service 6.0s); total 20000
+[    6.6s] N2_1.30 it0 start: K=4 p=1 b=1000 max_dim=None dims=[64009, 57121, 64009, 62001] prep=0.56s
+[   19.9s] N2_1.30 it0 done: E=-109.049832 best=-109.049832 dims=[64009, 57121, 64009, 62001] solve=[13.21, 12.4, 13.19, 13.0]s mem=[24, 22, 23, 23]MB wall=13.82s
+[   20.3s] N2_1.30 it1 start: K=4 p=1 b=1000 max_dim=None dims=[94864, 99225, 95481, 106276] prep=0.42s
+[   41.7s] N2_1.30 it1 done: E=-109.052762 best=-109.052762 dims=[94864, 99225, 95481, 106276] solve=[19.45, 20.16, 19.65, 21.34]s mem=[24, 25, 23, 28]MB wall=21.83s
+[   42.2s] N2_1.30 it2 start: K=4 p=1 b=1000 max_dim=None dims=[121801, 124609, 123201, 126736] prep=0.49s
+[   66.1s] N2_1.30 it2 done: E=-109.053505 best=-109.053505 dims=[121801, 124609, 123201, 126736] solve=[22.6, 23.03, 23.26, 23.89]s mem=[29, 29, 28, 29]MB wall=24.43s
+[   66.5s] N2_1.30 it3 start: K=4 p=1 b=1000 max_dim=None dims=[142129, 136161, 142129, 140625] prep=0.41s
+[   93.0s] N2_1.30 it3 done: E=-109.054197 best=-109.054197 dims=[142129, 136161, 142129, 140625] solve=[26.4, 24.49, 25.25, 25.69]s mem=[32, 30, 31, 31]MB wall=26.87s
+[   93.6s] N2_1.30 it4 start: K=4 p=1 b=1000 max_dim=None dims=[148225, 155236, 147456, 149769] prep=0.62s
+[  123.2s] N2_1.30 it4 done: E=-109.054674 best=-109.054674 dims=[148225, 155236, 147456, 149769] solve=[28.87, 29.51, 27.8, 28.67]s mem=[33, 34, 31, 23]MB wall=30.19s
+[  123.6s] N2_1.30 it5 start: K=4 p=1 b=1000 max_dim=None dims=[159201, 165649, 162409, 159201] prep=0.46s
+[  152.6s] N2_1.30 it5 done: E=-109.054936 best=-109.054936 dims=[159201, 165649, 162409, 159201] solve=[28.4, 28.93, 28.7, 28.4]s mem=[34, 36, 25, 24]MB wall=29.45s
+[  153.1s] N2_1.30 it6 start: K=4 p=1 b=1000 max_dim=None dims=[177241, 184900, 178929, 177241] prep=0.44s
+[  185.3s] N2_1.30 it6 done: E=-109.055121 best=-109.055121 dims=[177241, 184900, 178929, 177241] solve=[31.23, 32.21, 31.57, 31.71]s mem=[28, 31, 29, 28]MB wall=32.72s
+[  185.8s] N2_1.30 it7 start: K=4 p=1 b=1000 max_dim=None dims=[182329, 184900, 181476, 182329] prep=0.43s
+[  219.6s] N2_1.30 it7 done: E=-109.055415 best=-109.055415 dims=[182329, 184900, 181476, 182329] solve=[33.32, 33.77, 33.56, 33.28]s mem=[29, 29, 28, 26]MB wall=34.27s
+[  220.2s] N2_1.30 it8 start: K=4 p=1 b=1000 max_dim=None dims=[200704, 192721, 196249, 198916] prep=0.60s
+[  254.9s] N2_1.30 it8 done: E=-109.055593 best=-109.055593 dims=[200704, 192721, 196249, 198916] solve=[34.27, 33.49, 33.79, 34.64]s mem=[33, 30, 31, 31]MB wall=35.30s
+[  255.4s] N2_1.30 it9 start: K=4 p=1 b=1000 max_dim=None dims=[209764, 203401, 203401, 201601] prep=0.45s
+[  291.4s] N2_1.30 it9 done: E=-109.055765 best=-109.055765 dims=[209764, 203401, 203401, 201601] solve=[35.61, 35.74, 35.77, 35.95]s mem=[33, 31, 30, 30]MB wall=36.48s
+[  291.4s] N2_1.30 done (max_iterations) after 10 iterations, E=-109.05576487490025
+--- N2_1.30_s20000_b1000_K4_p1_seed11: ok in 1034s (iters 10, core-s 1099); grid elapsed 726.6 min, 46 left
+
+=== [36/81] N2_2.00_s20000_b1000_K4_p1_seed11  (mem avail 6216 MB, load 4.88)
+[    0.0s] starting workers
+[    6.0s] N2_2.00 got 20000 shots (modeled wait 0.0s, service 6.0s); total 20000
+[    6.3s] N2_2.00 it0 start: K=4 p=1 b=1000 max_dim=None dims=[27556, 27556, 27556, 27556] prep=0.29s
+[   17.8s] N2_2.00 it0 done: E=-108.808315 best=-108.808315 dims=[27556, 27556, 27556, 27556] solve=[11.45, 11.27, 11.05, 11.39]s mem=[12, 12, 12, 12]MB wall=11.79s
+[   17.9s] N2_2.00 it1 start: K=4 p=1 b=1000 max_dim=None dims=[30625, 30625, 30625, 30625] prep=0.15s
+[   30.3s] N2_2.00 it1 done: E=-108.809793 best=-108.809793 dims=[30625, 30625, 30625, 30625] solve=[12.21, 12.27, 12.22, 12.31]s mem=[6, 6, 6, 6]MB wall=12.50s
+[   30.5s] N2_2.00 it2 start: K=4 p=1 b=1000 max_dim=None dims=[32400, 32400, 32400, 32400] prep=0.16s
+[   43.1s] N2_2.00 it2 done: E=-108.810115 best=-108.810115 dims=[32400, 32400, 32400, 32400] solve=[12.56, 12.65, 12.56, 12.63]s mem=[6, 7, 7, 7]MB wall=12.83s
+[   43.3s] N2_2.00 it3 start: K=4 p=1 b=1000 max_dim=None dims=[34225, 34225, 34225, 34225] prep=0.16s
+[   56.4s] N2_2.00 it3 done: E=-108.810651 best=-108.810651 dims=[34225, 34225, 34225, 34225] solve=[12.86, 12.95, 13.13, 13.08]s mem=[8, 8, 8, 8]MB wall=13.32s
+[   56.6s] N2_2.00 it4 start: K=4 p=1 b=1000 max_dim=None dims=[36481, 36481, 36481, 36481] prep=0.15s
+[   70.2s] N2_2.00 it4 done: E=-108.811498 best=-108.811498 dims=[36481, 36481, 36481, 36481] solve=[13.27, 13.43, 13.63, 13.41]s mem=[7, 8, 8, 8]MB wall=13.81s
+[   70.5s] N2_2.00 it5 start: K=4 p=1 b=1000 max_dim=None dims=[37636, 37636, 37636, 37636] prep=0.21s
+[   84.6s] N2_2.00 it5 done: E=-108.812320 best=-108.812320 dims=[37636, 37636, 37636, 37636] solve=[13.54, 14.14, 13.89, 14.12]s mem=[8, 8, 8, 8]MB wall=14.38s
+[   84.8s] N2_2.00 it6 start: K=4 p=1 b=1000 max_dim=None dims=[38809, 38809, 38809, 38809] prep=0.17s
+[   99.0s] N2_2.00 it6 done: E=-108.812726 best=-108.812726 dims=[38809, 38809, 38809, 38809] solve=[13.99, 14.18, 14.23, 14.17]s mem=[8, 8, 8, 8]MB wall=14.42s
+[   99.2s] N2_2.00 it7 start: K=4 p=1 b=1000 max_dim=None dims=[40000, 40000, 40000, 40000] prep=0.16s
+[  114.7s] N2_2.00 it7 done: E=-108.813149 best=-108.813149 dims=[40000, 40000, 40000, 40000] solve=[14.73, 15.08, 14.8, 15.45]s mem=[8, 9, 9, 8]MB wall=15.65s
+[  114.9s] N2_2.00 it8 start: K=4 p=1 b=1000 max_dim=None dims=[41209, 41209, 41209, 41209] prep=0.16s
+[  129.9s] N2_2.00 it8 done: E=-108.813396 best=-108.813396 dims=[41209, 41209, 41209, 41209] solve=[14.92, 14.96, 15.0, 14.7]s mem=[8, 9, 9, 9]MB wall=15.19s
+[  130.1s] N2_2.00 it9 start: K=4 p=1 b=1000 max_dim=None dims=[42025, 42025, 42025, 42025] prep=0.17s
+[  146.3s] N2_2.00 it9 done: E=-108.813411 best=-108.813411 dims=[42025, 42025, 42025, 42025] solve=[15.66, 15.88, 16.05, 16.18]s mem=[9, 9, 9, 9]MB wall=16.41s
+[  146.3s] N2_2.00 done (max_iterations) after 10 iterations, E=-108.8134105840125
+--- N2_2.00_s20000_b1000_K4_p1_seed11: ok in 145s (iters 10, core-s 547); grid elapsed 729.1 min, 45 left
+
+=== [37/81] N2_1.00_s50000_b1000_K1_p1_seed11  (mem avail 6184 MB, load 4.28)
+[    0.0s] starting workers
+[   12.0s] N2_1.00 got 50000 shots (modeled wait 0.0s, service 12.0s); total 50000
+[   12.8s] N2_1.00 it0 start: K=1 p=1 b=1000 max_dim=None dims=[83521] prep=0.82s
+[   23.4s] N2_1.00 it0 done: E=-109.033946 best=-109.033946 dims=[83521] solve=[10.5]s mem=[26]MB wall=11.37s
+[   23.8s] N2_1.00 it1 start: K=1 p=1 b=1000 max_dim=None dims=[116281] prep=0.41s
+[   38.1s] N2_1.00 it1 done: E=-109.035247 best=-109.035247 dims=[116281] solve=[14.21]s mem=[34]MB wall=14.68s
+[   38.5s] N2_1.00 it2 start: K=1 p=1 b=1000 max_dim=None dims=[131769] prep=0.41s
+[   54.4s] N2_1.00 it2 done: E=-109.035452 best=-109.035452 dims=[131769] solve=[15.87]s mem=[38]MB wall=16.34s
+[   54.8s] N2_1.00 it3 start: K=1 p=1 b=1000 max_dim=None dims=[145161] prep=0.42s
+[   71.9s] N2_1.00 it3 done: E=-109.036183 best=-109.036183 dims=[145161] solve=[17.01]s mem=[40]MB wall=17.49s
+[   72.3s] N2_1.00 it4 start: K=1 p=1 b=1000 max_dim=None dims=[150544] prep=0.42s
+[   89.9s] N2_1.00 it4 done: E=-109.036546 best=-109.036546 dims=[150544] solve=[17.53]s mem=[34]MB wall=18.00s
+[   90.4s] N2_1.00 it5 start: K=1 p=1 b=1000 max_dim=None dims=[164025] prep=0.49s
+[  109.2s] N2_1.00 it5 done: E=-109.036731 best=-109.036731 dims=[164025] solve=[18.8]s mem=[35]MB wall=19.35s
+[  109.7s] N2_1.00 it6 start: K=1 p=1 b=1000 max_dim=None dims=[167281] prep=0.47s
+[  128.7s] N2_1.00 it6 done: E=-109.036768 best=-109.036768 dims=[167281] solve=[18.91]s mem=[37]MB wall=19.44s
+[  129.1s] N2_1.00 it7 start: K=1 p=1 b=1000 max_dim=None dims=[168100] prep=0.46s
+[  148.7s] N2_1.00 it7 done: E=-109.036776 best=-109.036776 dims=[168100] solve=[19.47]s mem=[37]MB wall=20.00s
+[  149.2s] N2_1.00 it8 start: K=1 p=1 b=1000 max_dim=None dims=[172225] prep=0.53s
+[  169.5s] N2_1.00 it8 done: E=-109.036895 best=-109.036895 dims=[172225] solve=[20.25]s mem=[36]MB wall=20.83s
+[  170.0s] N2_1.00 it9 start: K=1 p=1 b=1000 max_dim=None dims=[173889] prep=0.46s
+[  189.4s] N2_1.00 it9 done: E=-109.036972 best=-109.036972 dims=[173889] solve=[19.4]s mem=[35]MB wall=19.91s
+[  189.4s] N2_1.00 done (max_iterations) after 10 iterations, E=-109.03697158165431
+--- N2_1.00_s50000_b1000_K1_p1_seed11: ok in 187s (iters 10, core-s 173); grid elapsed 732.2 min, 44 left
+
+=== [38/81] N2_1.30_s50000_b1000_K1_p1_seed11  (mem avail 6276 MB, load 1.64)
+[    0.0s] starting workers
+[   12.0s] N2_1.30 got 50000 shots (modeled wait 0.0s, service 12.0s); total 50000
+[   13.2s] N2_1.30 it0 start: K=1 p=1 b=1000 max_dim=None dims=[56644] prep=1.21s
+[   22.7s] N2_1.30 it0 done: E=-109.047469 best=-109.047469 dims=[56644] solve=[9.41]s mem=[21]MB wall=10.67s
+[   23.5s] N2_1.30 it1 start: K=1 p=1 b=1000 max_dim=None dims=[94864] prep=0.83s
+[   38.3s] N2_1.30 it1 done: E=-109.051381 best=-109.051381 dims=[94864] solve=[14.78]s mem=[32]MB wall=15.65s
+[   39.2s] N2_1.30 it2 start: K=1 p=1 b=1000 max_dim=None dims=[121801] prep=0.82s
+[   56.5s] N2_1.30 it2 done: E=-109.052630 best=-109.052630 dims=[121801] solve=[17.28]s mem=[40]MB wall=18.15s
+[   57.3s] N2_1.30 it3 start: K=1 p=1 b=1000 max_dim=None dims=[144400] prep=0.83s
+[   77.4s] N2_1.30 it3 done: E=-109.053138 best=-109.053138 dims=[144400] solve=[20.0]s mem=[45]MB wall=20.89s
+[   78.1s] N2_1.30 it4 start: K=1 p=1 b=1000 max_dim=None dims=[168921] prep=0.76s
+[  103.4s] N2_1.30 it4 done: E=-109.053447 best=-109.053447 dims=[168921] solve=[25.24]s mem=[44]MB wall=26.05s
+[  104.3s] N2_1.30 it5 start: K=1 p=1 b=1000 max_dim=None dims=[189225] prep=0.87s
+[  130.4s] N2_1.30 it5 done: E=-109.054005 best=-109.054005 dims=[189225] solve=[26.02]s mem=[47]MB wall=26.96s
+[  131.2s] N2_1.30 it6 start: K=1 p=1 b=1000 max_dim=None dims=[210681] prep=0.80s
+[  159.8s] N2_1.30 it6 done: E=-109.054762 best=-109.054762 dims=[210681] solve=[28.54]s mem=[54]MB wall=29.40s
+[  160.6s] N2_1.30 it7 start: K=1 p=1 b=1000 max_dim=None dims=[233289] prep=0.78s
+[  191.2s] N2_1.30 it7 done: E=-109.055358 best=-109.055358 dims=[233289] solve=[30.58]s mem=[59]MB wall=31.42s
+[  192.1s] N2_1.30 it8 start: K=1 p=1 b=1000 max_dim=None dims=[251001] prep=0.86s
+[  225.3s] N2_1.30 it8 done: E=-109.055475 best=-109.055475 dims=[251001] solve=[33.19]s mem=[46]MB wall=34.12s
+[  226.2s] N2_1.30 it9 start: K=1 p=1 b=1000 max_dim=None dims=[267289] prep=0.84s
+[  260.3s] N2_1.30 it9 done: E=-109.055833 best=-109.055833 dims=[267289] solve=[34.01]s mem=[48]MB wall=34.93s
+[  260.3s] N2_1.30 done (max_iterations) after 10 iterations, E=-109.05583285613102
+--- N2_1.30_s50000_b1000_K1_p1_seed11: ok in 256s (iters 10, core-s 240); grid elapsed 736.4 min, 43 left
+
+=== [39/81] N2_2.00_s50000_b1000_K1_p1_seed11  (mem avail 6270 MB, load 1.17)
+[    0.0s] starting workers
+[   12.0s] N2_2.00 got 50000 shots (modeled wait 0.0s, service 12.0s); total 50000
+[   12.7s] N2_2.00 it0 start: K=1 p=1 b=1000 max_dim=None dims=[59049] prep=0.67s
+[   29.2s] N2_2.00 it0 done: E=-108.820839 best=-108.820839 dims=[59049] solve=[16.44]s mem=[22]MB wall=17.15s
+[   29.4s] N2_2.00 it1 start: K=1 p=1 b=1000 max_dim=None dims=[66564] prep=0.28s
+[   47.7s] N2_2.00 it1 done: E=-108.823210 best=-108.823210 dims=[66564] solve=[18.18]s mem=[24]MB wall=18.50s
+[   47.9s] N2_2.00 it2 start: K=1 p=1 b=1000 max_dim=None dims=[71824] prep=0.27s
+[   67.4s] N2_2.00 it2 done: E=-108.823716 best=-108.823716 dims=[71824] solve=[19.44]s mem=[25]MB wall=19.75s
+[   67.8s] N2_2.00 it3 start: K=1 p=1 b=1000 max_dim=None dims=[77284] prep=0.39s
+[   89.0s] N2_2.00 it3 done: E=-108.825076 best=-108.825076 dims=[77284] solve=[21.17]s mem=[26]MB wall=21.60s
+[   89.3s] N2_2.00 it4 start: K=1 p=1 b=1000 max_dim=None dims=[80089] prep=0.29s
+[  110.9s] N2_2.00 it4 done: E=-108.825366 best=-108.825366 dims=[80089] solve=[21.54]s mem=[20]MB wall=21.87s
+[  111.2s] N2_2.00 it5 start: K=1 p=1 b=1000 max_dim=None dims=[82369] prep=0.29s
+[  133.8s] N2_2.00 it5 done: E=-108.825539 best=-108.825539 dims=[82369] solve=[22.55]s mem=[19]MB wall=22.88s
+[  134.0s] N2_2.00 it6 start: K=1 p=1 b=1000 max_dim=None dims=[82944] prep=0.28s
+[  156.4s] N2_2.00 it6 done: E=-108.825544 best=-108.825544 dims=[82944] solve=[22.3]s mem=[19]MB wall=22.61s
+[  156.7s] N2_2.00 it7 start: K=1 p=1 b=1000 max_dim=None dims=[84100] prep=0.28s
+[  178.7s] N2_2.00 it7 done: E=-108.825670 best=-108.825670 dims=[84100] solve=[22.05]s mem=[13]MB wall=22.37s
+[  179.0s] N2_2.00 it8 start: K=1 p=1 b=1000 max_dim=None dims=[87616] prep=0.29s
+[  202.8s] N2_2.00 it8 done: E=-108.825788 best=-108.825788 dims=[87616] solve=[23.73]s mem=[14]MB wall=24.05s
+[  203.1s] N2_2.00 it9 start: K=1 p=1 b=1000 max_dim=None dims=[89401] prep=0.29s
+[  226.4s] N2_2.00 it9 done: E=-108.825813 best=-108.825813 dims=[89401] solve=[23.31]s mem=[14]MB wall=23.64s
+[  226.4s] N2_2.00 done (max_iterations) after 10 iterations, E=-108.82581343503955
+--- N2_2.00_s50000_b1000_K1_p1_seed11: ok in 222s (iters 10, core-s 211); grid elapsed 740.1 min, 42 left
+
+=== [40/81] N2_1.00_s50000_b1000_K2_p1_seed11  (mem avail 6267 MB, load 1.44)
+[    0.0s] starting workers
+[   12.0s] N2_1.00 got 50000 shots (modeled wait 0.0s, service 12.0s); total 50000
+[   12.9s] N2_1.00 it0 start: K=2 p=1 b=1000 max_dim=None dims=[83521, 80656] prep=0.93s
+[   26.1s] N2_1.00 it0 done: E=-109.033946 best=-109.033946 dims=[83521, 80656] solve=[13.13, 12.73]s mem=[26, 25]MB wall=14.11s
+[   26.6s] N2_1.00 it1 start: K=2 p=1 b=1000 max_dim=None dims=[117649, 113569] prep=0.50s
+[   43.9s] N2_1.00 it1 done: E=-109.034913 best=-109.034913 dims=[117649, 113569] solve=[17.17, 16.86]s mem=[35, 33]MB wall=17.74s
+[   44.3s] N2_1.00 it2 start: K=2 p=1 b=1000 max_dim=None dims=[134689, 129600] prep=0.43s
+[   63.2s] N2_1.00 it2 done: E=-109.035801 best=-109.035801 dims=[134689, 129600] solve=[18.84, 18.37]s mem=[30, 29]MB wall=19.33s
+[   63.6s] N2_1.00 it3 start: K=2 p=1 b=1000 max_dim=None dims=[142129, 139876] prep=0.45s
+[   83.4s] N2_1.00 it3 done: E=-109.036305 best=-109.036305 dims=[142129, 139876] solve=[19.69, 19.46]s mem=[30, 30]MB wall=20.19s
+[   83.8s] N2_1.00 it4 start: K=2 p=1 b=1000 max_dim=None dims=[151321, 153664] prep=0.43s
+[  104.7s] N2_1.00 it4 done: E=-109.036438 best=-109.036438 dims=[151321, 153664] solve=[20.73, 20.83]s mem=[32, 33]MB wall=21.32s
+[  105.1s] N2_1.00 it5 start: K=2 p=1 b=1000 max_dim=None dims=[155236, 154449] prep=0.40s
+[  126.5s] N2_1.00 it5 done: E=-109.036517 best=-109.036517 dims=[155236, 154449] solve=[21.36, 21.19]s mem=[32, 32]MB wall=21.80s
+[  126.9s] N2_1.00 it6 start: K=2 p=1 b=1000 max_dim=None dims=[159201, 162409] prep=0.42s
+[  149.1s] N2_1.00 it6 done: E=-109.036595 best=-109.036595 dims=[159201, 162409] solve=[21.6, 22.16]s mem=[32, 32]MB wall=22.63s
+[  149.8s] N2_1.00 it7 start: K=2 p=1 b=1000 max_dim=None dims=[164025, 162409] prep=0.63s
+[  171.9s] N2_1.00 it7 done: E=-109.036685 best=-109.036685 dims=[164025, 162409] solve=[22.05, 21.8]s mem=[34, 32]MB wall=22.76s
+[  172.3s] N2_1.00 it8 start: K=2 p=1 b=1000 max_dim=None dims=[162409, 166464] prep=0.44s
+[  194.4s] N2_1.00 it8 done: E=-109.036752 best=-109.036752 dims=[162409, 166464] solve=[21.47, 22.04]s mem=[32, 32]MB wall=22.55s
+[  194.9s] N2_1.00 it9 start: K=2 p=1 b=1000 max_dim=None dims=[168921, 168100] prep=0.46s
+[  216.7s] N2_1.00 it9 done: E=-109.036961 best=-109.036961 dims=[168921, 168100] solve=[21.61, 21.7]s mem=[33, 33]MB wall=22.23s
+[  216.7s] N2_1.00 done (max_iterations) after 10 iterations, E=-109.03696070970422
+--- N2_1.00_s50000_b1000_K2_p1_seed11: ok in 211s (iters 10, core-s 396); grid elapsed 743.7 min, 41 left
+
+=== [41/81] N2_1.30_s50000_b1000_K2_p1_seed11  (mem avail 6195 MB, load 2.34)
+[    0.0s] starting workers
+[   12.0s] N2_1.30 got 50000 shots (modeled wait 0.0s, service 12.0s); total 50000
+[   13.4s] N2_1.30 it0 start: K=2 p=1 b=1000 max_dim=None dims=[56644, 67081] prep=1.36s
+[   25.6s] N2_1.30 it0 done: E=-109.047618 best=-109.047618 dims=[56644, 67081] solve=[11.0, 12.19]s mem=[21, 25]MB wall=13.60s
+[   26.5s] N2_1.30 it1 start: K=2 p=1 b=1000 max_dim=None dims=[104976, 103041] prep=0.84s
+[   45.4s] N2_1.30 it1 done: E=-109.051513 best=-109.051513 dims=[104976, 103041] solve=[18.91, 18.67]s mem=[35, 34]MB wall=19.81s
+[   46.2s] N2_1.30 it2 start: K=2 p=1 b=1000 max_dim=None dims=[141376, 136161] prep=0.79s
+[   69.5s] N2_1.30 it2 done: E=-109.052733 best=-109.052733 dims=[141376, 136161] solve=[23.27, 22.84]s mem=[37, 36]MB wall=24.12s
+[   70.3s] N2_1.30 it3 start: K=2 p=1 b=1000 max_dim=None dims=[158404, 163216] prep=0.79s
+[   96.9s] N2_1.30 it3 done: E=-109.053387 best=-109.053387 dims=[158404, 163216] solve=[25.79, 26.5]s mem=[39, 41]MB wall=27.35s
+[   97.7s] N2_1.30 it4 start: K=2 p=1 b=1000 max_dim=None dims=[178084, 178929] prep=0.82s
+[  126.3s] N2_1.30 it4 done: E=-109.053922 best=-109.053922 dims=[178084, 178929] solve=[28.28, 28.55]s mem=[40, 40]MB wall=29.44s
+[  127.1s] N2_1.30 it5 start: K=2 p=1 b=1000 max_dim=None dims=[189225, 192721] prep=0.81s
+[  159.9s] N2_1.30 it5 done: E=-109.054320 best=-109.054320 dims=[189225, 192721] solve=[32.09, 32.65]s mem=[42, 43]MB wall=33.53s
+[  160.6s] N2_1.30 it6 start: K=2 p=1 b=1000 max_dim=None dims=[207936, 205209] prep=0.78s
+[  195.6s] N2_1.30 it6 done: E=-109.054515 best=-109.054515 dims=[207936, 205209] solve=[34.92, 34.3]s mem=[46, 45]MB wall=35.78s
+[  196.4s] N2_1.30 it7 start: K=2 p=1 b=1000 max_dim=None dims=[216225, 219961] prep=0.80s
+[  231.9s] N2_1.30 it7 done: E=-109.054614 best=-109.054614 dims=[216225, 219961] solve=[35.06, 35.43]s mem=[36, 36]MB wall=36.29s
+[  232.7s] N2_1.30 it8 start: K=2 p=1 b=1000 max_dim=None dims=[232324, 228484] prep=0.78s
+[  270.0s] N2_1.30 it8 done: E=-109.055084 best=-109.055084 dims=[232324, 228484] solve=[37.2, 36.88]s mem=[38, 36]MB wall=38.04s
+[  270.8s] N2_1.30 it9 start: K=2 p=1 b=1000 max_dim=None dims=[241081, 238144] prep=0.79s
+[  309.1s] N2_1.30 it9 done: E=-109.055303 best=-109.055303 dims=[241081, 238144] solve=[38.29, 38.01]s mem=[38, 38]MB wall=39.15s
+[  309.1s] N2_1.30 done (max_iterations) after 10 iterations, E=-109.05530341314834
+--- N2_1.30_s50000_b1000_K2_p1_seed11: ok in 300s (iters 10, core-s 572); grid elapsed 748.7 min, 40 left
+
+=== [42/81] N2_2.00_s50000_b1000_K2_p1_seed11  (mem avail 6150 MB, load 2.41)
+[    0.0s] starting workers
+[   12.0s] N2_2.00 got 50000 shots (modeled wait 0.0s, service 12.0s); total 50000
+[   12.7s] N2_2.00 it0 start: K=2 p=1 b=1000 max_dim=None dims=[59049, 59049] prep=0.70s
+[   31.8s] N2_2.00 it0 done: E=-108.820839 best=-108.820839 dims=[59049, 59049] solve=[19.04, 18.95]s mem=[22, 22]MB wall=19.78s
+[   32.1s] N2_2.00 it1 start: K=2 p=1 b=1000 max_dim=None dims=[66564, 66564] prep=0.33s
+[   54.0s] N2_2.00 it1 done: E=-108.823210 best=-108.823210 dims=[66564, 66564] solve=[21.73, 21.83]s mem=[24, 23]MB wall=22.21s
+[   54.5s] N2_2.00 it2 start: K=2 p=1 b=1000 max_dim=None dims=[71824, 71824] prep=0.48s
+[   78.3s] N2_2.00 it2 done: E=-108.823716 best=-108.823716 dims=[71824, 71824] solve=[23.74, 23.7]s mem=[17, 17]MB wall=24.25s
+[   78.6s] N2_2.00 it3 start: K=2 p=1 b=1000 max_dim=None dims=[77284, 77284] prep=0.32s
+[  104.8s] N2_2.00 it3 done: E=-108.825076 best=-108.825076 dims=[77284, 77284] solve=[26.18, 26.18]s mem=[18, 17]MB wall=26.54s
+[  105.1s] N2_2.00 it4 start: K=2 p=1 b=1000 max_dim=None dims=[80089, 80089] prep=0.29s
+[  131.5s] N2_2.00 it4 done: E=-108.825366 best=-108.825366 dims=[80089, 80089] solve=[26.4, 26.32]s mem=[18, 18]MB wall=26.73s
+[  131.8s] N2_2.00 it5 start: K=2 p=1 b=1000 max_dim=None dims=[82369, 82369] prep=0.29s
+[  159.2s] N2_2.00 it5 done: E=-108.825539 best=-108.825539 dims=[82369, 82369] solve=[27.37, 27.37]s mem=[13, 13]MB wall=27.71s
+[  159.5s] N2_2.00 it6 start: K=2 p=1 b=1000 max_dim=None dims=[82944, 82944] prep=0.30s
+[  187.5s] N2_2.00 it6 done: E=-108.825544 best=-108.825544 dims=[82944, 82944] solve=[27.85, 27.91]s mem=[12, 12]MB wall=28.24s
+[  187.8s] N2_2.00 it7 start: K=2 p=1 b=1000 max_dim=None dims=[84100, 84100] prep=0.29s
+[  216.0s] N2_2.00 it7 done: E=-108.825670 best=-108.825670 dims=[84100, 84100] solve=[28.17, 28.23]s mem=[13, 12]MB wall=28.56s
+[  216.3s] N2_2.00 it8 start: K=2 p=1 b=1000 max_dim=None dims=[87616, 87616] prep=0.31s
+[  245.0s] N2_2.00 it8 done: E=-108.825788 best=-108.825788 dims=[87616, 87616] solve=[28.55, 28.64]s mem=[14, 14]MB wall=28.99s
+[  245.3s] N2_2.00 it9 start: K=2 p=1 b=1000 max_dim=None dims=[89401, 89401] prep=0.30s
+[  274.3s] N2_2.00 it9 done: E=-108.825813 best=-108.825813 dims=[89401, 89401] solve=[28.98, 28.98]s mem=[14, 14]MB wall=29.31s
+[  274.3s] N2_2.00 done (max_iterations) after 10 iterations, E=-108.82581343503955
+--- N2_2.00_s50000_b1000_K2_p1_seed11: ok in 267s (iters 10, core-s 517); grid elapsed 753.1 min, 39 left
+
+=== [43/81] N2_1.00_s50000_b1000_K4_p1_seed11  (mem avail 6260 MB, load 2.65)
+[    0.0s] starting workers
+[   12.0s] N2_1.00 got 50000 shots (modeled wait 0.0s, service 12.0s); total 50000
+[   12.9s] N2_1.00 it0 start: K=4 p=1 b=1000 max_dim=None dims=[83521, 80656, 80089, 86436] prep=0.85s
+[   26.6s] N2_1.00 it0 done: E=-109.033946 best=-109.033946 dims=[83521, 80656, 80089, 86436] solve=[13.4, 12.65, 12.83, 13.64]s mem=[26, 25, 26, 27]MB wall=14.54s
+[   27.3s] N2_1.00 it1 start: K=4 p=1 b=1000 max_dim=None dims=[112225, 114921, 114921, 112896] prep=0.76s
+[   43.9s] N2_1.00 it1 done: E=-109.035156 best=-109.035156 dims=[112225, 114921, 114921, 112896] solve=[16.1, 16.29, 16.57, 16.49]s mem=[24, 25, 25, 25]MB wall=17.37s
+[   44.4s] N2_1.00 it2 start: K=4 p=1 b=1000 max_dim=None dims=[136900, 135424, 136900, 131769] prep=0.42s
+[   63.4s] N2_1.00 it2 done: E=-109.035959 best=-109.035959 dims=[136900, 135424, 136900, 131769] solve=[19.0, 18.85, 18.98, 18.59]s mem=[29, 28, 28, 27]MB wall=19.47s
+[   63.9s] N2_1.00 it3 start: K=4 p=1 b=1000 max_dim=None dims=[145161, 152881, 151321, 145924] prep=0.49s
+[   84.4s] N2_1.00 it3 done: E=-109.036253 best=-109.036253 dims=[145161, 152881, 151321, 145924] solve=[20.06, 20.42, 20.42, 20.04]s mem=[29, 31, 32, 28]MB wall=20.97s
+[   84.8s] N2_1.00 it4 start: K=4 p=1 b=1000 max_dim=None dims=[159201, 156816, 154449, 161604] prep=0.43s
+[  106.8s] N2_1.00 it4 done: E=-109.036638 best=-109.036638 dims=[159201, 156816, 154449, 161604] solve=[21.89, 21.32, 20.78, 21.89]s mem=[33, 31, 30, 32]MB wall=22.40s
+[  107.2s] N2_1.00 it5 start: K=4 p=1 b=1000 max_dim=None dims=[160000, 161604, 163216, 157609] prep=0.46s
+[  129.0s] N2_1.00 it5 done: E=-109.036753 best=-109.036753 dims=[160000, 161604, 163216, 157609] solve=[21.32, 21.53, 21.68, 21.37]s mem=[33, 32, 32, 30]MB wall=22.20s
+[  129.4s] N2_1.00 it6 start: K=4 p=1 b=1000 max_dim=None dims=[163216, 164025, 164025, 164836] prep=0.43s
+[  150.7s] N2_1.00 it6 done: E=-109.036767 best=-109.036767 dims=[163216, 164025, 164025, 164836] solve=[20.7, 21.18, 20.98, 21.26]s mem=[32, 33, 32, 32]MB wall=21.77s
+[  151.3s] N2_1.00 it7 start: K=4 p=1 b=1000 max_dim=None dims=[168921, 164836, 172225, 171396] prep=0.55s
+[  172.9s] N2_1.00 it7 done: E=-109.036947 best=-109.036947 dims=[168921, 164836, 172225, 171396] solve=[21.14, 20.88, 21.5, 21.49]s mem=[33, 32, 34, 33]MB wall=22.12s
+[  173.3s] N2_1.00 it8 start: K=4 p=1 b=1000 max_dim=None dims=[173056, 175561, 177241, 176400] prep=0.47s
+[  195.3s] N2_1.00 it8 done: E=-109.037017 best=-109.037017 dims=[173056, 175561, 177241, 176400] solve=[21.62, 21.51, 21.8, 21.88]s mem=[33, 35, 34, 34]MB wall=22.43s
+[  195.8s] N2_1.00 it9 start: K=4 p=1 b=1000 max_dim=None dims=[177241, 179776, 175561, 180625] prep=0.46s
+[  218.1s] N2_1.00 it9 done: E=-109.037035 best=-109.037035 dims=[177241, 179776, 175561, 180625] solve=[21.87, 22.18, 21.79, 22.31]s mem=[34, 35, 34, 35]MB wall=22.83s
+[  218.1s] N2_1.00 done (max_iterations) after 10 iterations, E=-109.03703498717366
+--- N2_1.00_s50000_b1000_K4_p1_seed11: ok in 212s (iters 10, core-s 793); grid elapsed 756.6 min, 38 left
+
+=== [44/81] N2_1.30_s50000_b1000_K4_p1_seed11  (mem avail 6157 MB, load 6.54)
+[    0.0s] starting workers
+[   12.0s] N2_1.30 got 50000 shots (modeled wait 0.0s, service 12.0s); total 50000
+[   13.3s] N2_1.30 it0 start: K=4 p=1 b=1000 max_dim=None dims=[56644, 67081, 64516, 64516] prep=1.29s
+[   26.4s] N2_1.30 it0 done: E=-109.049900 best=-109.049900 dims=[56644, 67081, 64516, 64516] solve=[11.48, 12.78, 12.42, 13.02]s mem=[21, 25, 24, 24]MB wall=14.36s
+[   27.2s] N2_1.30 it1 start: K=4 p=1 b=1000 max_dim=None dims=[94864, 105625, 109561, 105625] prep=0.88s
+[   45.8s] N2_1.30 it1 done: E=-109.053254 best=-109.053254 dims=[94864, 105625, 109561, 105625] solve=[16.51, 17.78, 18.48, 17.63]s mem=[24, 27, 29, 27]MB wall=19.42s
+[   46.7s] N2_1.30 it2 start: K=4 p=1 b=1000 max_dim=None dims=[142884, 134689, 139129, 139876] prep=0.91s
+[   71.1s] N2_1.30 it2 done: E=-109.054078 best=-109.054078 dims=[142884, 134689, 139129, 139876] solve=[24.31, 21.81, 22.86, 22.77]s mem=[35, 31, 33, 33]MB wall=25.28s
+[   72.0s] N2_1.30 it3 start: K=4 p=1 b=1000 max_dim=None dims=[163216, 169744, 159201, 168921] prep=0.89s
+[   99.4s] N2_1.30 it3 done: E=-109.054861 best=-109.054861 dims=[163216, 169744, 159201, 168921] solve=[26.8, 27.29, 24.85, 27.32]s mem=[37, 38, 36, 28]MB wall=28.28s
+[  100.3s] N2_1.30 it4 start: K=4 p=1 b=1000 max_dim=None dims=[190969, 193600, 179776, 193600] prep=0.92s
+[  131.6s] N2_1.30 it4 done: E=-109.055498 best=-109.055498 dims=[190969, 193600, 179776, 193600] solve=[30.77, 31.09, 29.5, 31.27]s mem=[42, 32, 28, 32]MB wall=32.28s
+[  132.6s] N2_1.30 it5 start: K=4 p=1 b=1000 max_dim=None dims=[211600, 203401, 214369, 208849] prep=0.93s
+[  166.5s] N2_1.30 it5 done: E=-109.056412 best=-109.056412 dims=[211600, 203401, 214369, 208849] solve=[32.98, 31.99, 33.85, 33.15]s mem=[35, 32, 34, 33]MB wall=34.86s
+[  167.4s] N2_1.30 it6 start: K=4 p=1 b=1000 max_dim=None dims=[229441, 236196, 225625, 228484] prep=0.92s
+[  204.3s] N2_1.30 it6 done: E=-109.056772 best=-109.056772 dims=[229441, 236196, 225625, 228484] solve=[36.32, 36.85, 35.8, 36.56]s mem=[37, 38, 36, 35]MB wall=37.85s
+[  205.3s] N2_1.30 it7 start: K=4 p=1 b=1000 max_dim=None dims=[243049, 243049, 250000, 243049] prep=0.99s
+[  243.8s] N2_1.30 it7 done: E=-109.056921 best=-109.056921 dims=[243049, 243049, 250000, 243049] solve=[37.15, 37.49, 38.37, 37.33]s mem=[38, 38, 39, 37]MB wall=39.45s
+[  245.0s] N2_1.30 it8 start: K=4 p=1 b=1000 max_dim=None dims=[254016, 262144, 251001, 252004] prep=1.17s
+[  284.7s] N2_1.30 it8 done: E=-109.057285 best=-109.057285 dims=[254016, 262144, 251001, 252004] solve=[38.95, 39.65, 38.78, 39.23]s mem=[40, 42, 38, 62]MB wall=40.90s
+[  285.6s] N2_1.30 it9 start: K=4 p=1 b=1000 max_dim=None dims=[272484, 271441, 267289, 270400] prep=0.89s
+[  326.3s] N2_1.30 it9 done: E=-109.057404 best=-109.057404 dims=[272484, 271441, 267289, 270400] solve=[40.6, 40.33, 40.19, 40.39]s mem=[67, 69, 69, 41]MB wall=41.60s
+[  326.3s] N2_1.30 done (max_iterations) after 10 iterations, E=-109.05740352273865
+--- N2_1.30_s50000_b1000_K4_p1_seed11: ok in 316s (iters 10, core-s 1190); grid elapsed 761.9 min, 37 left
+
+=== [45/81] N2_2.00_s50000_b1000_K4_p1_seed11  (mem avail 6213 MB, load 4.51)
+[    0.0s] starting workers
+[   12.0s] N2_2.00 got 50000 shots (modeled wait 0.0s, service 12.0s); total 50000
+[   12.8s] N2_2.00 it0 start: K=4 p=1 b=1000 max_dim=None dims=[59049, 59049, 59049, 59049] prep=0.76s
+[   32.6s] N2_2.00 it0 done: E=-108.820839 best=-108.820839 dims=[59049, 59049, 59049, 59049] solve=[19.81, 19.65, 19.76, 19.8]s mem=[21, 21, 22, 21]MB wall=20.61s
+[   32.9s] N2_2.00 it1 start: K=4 p=1 b=1000 max_dim=None dims=[66564, 66564, 66564, 66564] prep=0.33s
+[   55.9s] N2_2.00 it1 done: E=-108.823210 best=-108.823210 dims=[66564, 66564, 66564, 66564] solve=[22.68, 22.74, 22.92, 22.95]s mem=[15, 16, 15, 16]MB wall=23.32s
+[   56.2s] N2_2.00 it2 start: K=4 p=1 b=1000 max_dim=None dims=[71824, 71824, 71824, 71824] prep=0.30s
+[   80.2s] N2_2.00 it2 done: E=-108.823716 best=-108.823716 dims=[71824, 71824, 71824, 71824] solve=[23.26, 23.97, 23.66, 23.76]s mem=[16, 16, 16, 16]MB wall=24.31s
+[   80.6s] N2_2.00 it3 start: K=4 p=1 b=1000 max_dim=None dims=[77284, 77284, 77284, 77284] prep=0.31s
+[  107.6s] N2_2.00 it3 done: E=-108.825076 best=-108.825076 dims=[77284, 77284, 77284, 77284] solve=[26.67, 26.96, 26.55, 26.68]s mem=[16, 16, 17, 17]MB wall=27.31s
+[  107.9s] N2_2.00 it4 start: K=4 p=1 b=1000 max_dim=None dims=[80089, 80089, 80089, 80089] prep=0.33s
+[  134.9s] N2_2.00 it4 done: E=-108.825366 best=-108.825366 dims=[80089, 80089, 80089, 80089] solve=[26.6, 26.94, 26.72, 26.61]s mem=[12, 12, 12, 12]MB wall=27.32s
+[  135.2s] N2_2.00 it5 start: K=4 p=1 b=1000 max_dim=None dims=[82369, 82369, 82369, 82369] prep=0.33s
+[  163.1s] N2_2.00 it5 done: E=-108.825539 best=-108.825539 dims=[82369, 82369, 82369, 82369] solve=[27.83, 27.49, 27.43, 27.59]s mem=[12, 12, 12, 11]MB wall=28.20s
+[  163.4s] N2_2.00 it6 start: K=4 p=1 b=1000 max_dim=None dims=[82944, 82944, 82944, 82944] prep=0.37s
+[  192.0s] N2_2.00 it6 done: E=-108.825544 best=-108.825544 dims=[82944, 82944, 82944, 82944] solve=[27.92, 28.11, 28.0, 28.47]s mem=[13, 12, 12, 12]MB wall=28.89s
+[  193.3s] N2_2.00 it7 start: K=4 p=1 b=1000 max_dim=None dims=[84100, 84100, 84100, 84100] prep=1.33s
+[  219.5s] N2_2.00 it7 done: E=-108.825670 best=-108.825670 dims=[84100, 84100, 84100, 84100] solve=[26.02, 26.12, 26.06, 26.16]s mem=[12, 12, 12, 12]MB wall=27.54s
+[  219.8s] N2_2.00 it8 start: K=4 p=1 b=1000 max_dim=None dims=[87616, 87616, 87616, 87616] prep=0.31s
+[  247.5s] N2_2.00 it8 done: E=-108.825788 best=-108.825788 dims=[87616, 87616, 87616, 87616] solve=[27.61, 27.67, 27.58, 27.65]s mem=[13, 13, 13, 13]MB wall=28.02s
+[  247.9s] N2_2.00 it9 start: K=4 p=1 b=1000 max_dim=None dims=[89401, 89401, 89401, 89401] prep=0.35s
+[  275.9s] N2_2.00 it9 done: E=-108.825813 best=-108.825813 dims=[89401, 89401, 89401, 89401] solve=[27.77, 27.66, 27.82, 27.95]s mem=[14, 13, 13, 13]MB wall=28.35s
+[  275.9s] N2_2.00 done (max_iterations) after 10 iterations, E=-108.82581343503955
+--- N2_2.00_s50000_b1000_K4_p1_seed11: ok in 267s (iters 10, core-s 1029); grid elapsed 766.4 min, 36 left
+
+=== [46/81] N2_1.00_s100000_b1000_K1_p1_seed11  (mem avail 6240 MB, load 4.14)
+[    0.0s] starting workers
+[   22.0s] N2_1.00 got 100000 shots (modeled wait 0.0s, service 22.0s); total 100000
+[   23.7s] N2_1.00 it0 start: K=1 p=1 b=1000 max_dim=None dims=[81796] prep=1.74s
+[   35.0s] N2_1.00 it0 done: E=-109.031679 best=-109.031679 dims=[81796] solve=[11.21]s mem=[26]MB wall=12.99s
+[   35.7s] N2_1.00 it1 start: K=1 p=1 b=1000 max_dim=None dims=[119716] prep=0.70s
+[   51.0s] N2_1.00 it1 done: E=-109.033216 best=-109.033216 dims=[119716] solve=[15.19]s mem=[35]MB wall=15.95s
+[   51.7s] N2_1.00 it2 start: K=1 p=1 b=1000 max_dim=None dims=[144400] prep=0.73s
+[   69.8s] N2_1.00 it2 done: E=-109.034594 best=-109.034594 dims=[144400] solve=[18.01]s mem=[40]MB wall=18.81s
+[   70.5s] N2_1.00 it3 start: K=1 p=1 b=1000 max_dim=None dims=[163216] prep=0.72s
+[   90.0s] N2_1.00 it3 done: E=-109.035488 best=-109.035488 dims=[163216] solve=[19.41]s mem=[44]MB wall=20.20s
+[   90.7s] N2_1.00 it4 start: K=1 p=1 b=1000 max_dim=None dims=[181476] prep=0.71s
+[  111.1s] N2_1.00 it4 done: E=-109.037324 best=-109.037324 dims=[181476] solve=[20.37]s mem=[40]MB wall=21.14s
+[  111.9s] N2_1.00 it5 start: K=1 p=1 b=1000 max_dim=None dims=[189225] prep=0.81s
+[  133.2s] N2_1.00 it5 done: E=-109.037863 best=-109.037863 dims=[189225] solve=[21.18]s mem=[41]MB wall=22.08s
+[  134.1s] N2_1.00 it6 start: K=1 p=1 b=1000 max_dim=None dims=[203401] prep=0.91s
+[  158.7s] N2_1.00 it6 done: E=-109.038164 best=-109.038164 dims=[203401] solve=[24.56]s mem=[44]MB wall=25.54s
+[  159.4s] N2_1.00 it7 start: K=1 p=1 b=1000 max_dim=None dims=[214369] prep=0.72s
+[  183.2s] N2_1.00 it7 done: E=-109.038353 best=-109.038353 dims=[214369] solve=[23.67]s mem=[46]MB wall=24.47s
+[  183.9s] N2_1.00 it8 start: K=1 p=1 b=1000 max_dim=None dims=[217156] prep=0.73s
+[  208.1s] N2_1.00 it8 done: E=-109.038371 best=-109.038371 dims=[217156] solve=[24.07]s mem=[43]MB wall=24.88s
+[  208.9s] N2_1.00 it9 start: K=1 p=1 b=1000 max_dim=None dims=[223729] prep=0.80s
+[  234.9s] N2_1.00 it9 done: E=-109.038458 best=-109.038458 dims=[223729] solve=[25.97]s mem=[48]MB wall=26.85s
+[  234.9s] N2_1.00 done (max_iterations) after 10 iterations, E=-109.03845753498987
+--- N2_1.00_s100000_b1000_K1_p1_seed11: ok in 230s (iters 10, core-s 204); grid elapsed 770.2 min, 35 left
+
+=== [47/81] N2_1.30_s100000_b1000_K1_p1_seed11  (mem avail 6261 MB, load 2.02)
+[    0.0s] starting workers
+[   22.0s] N2_1.30 got 100000 shots (modeled wait 0.0s, service 22.0s); total 100000
+[   24.6s] N2_1.30 it0 start: K=1 p=1 b=1000 max_dim=None dims=[72361] prep=2.63s
+[   37.6s] N2_1.30 it0 done: E=-109.048987 best=-109.048987 dims=[72361] solve=[12.92]s mem=[26]MB wall=15.59s
+[   39.3s] N2_1.30 it1 start: K=1 p=1 b=1000 max_dim=None dims=[112896] prep=1.68s
+[   58.0s] N2_1.30 it1 done: E=-109.051824 best=-109.051824 dims=[112896] solve=[18.7]s mem=[37]MB wall=20.44s
+[   59.7s] N2_1.30 it2 start: K=1 p=1 b=1000 max_dim=None dims=[148996] prep=1.64s
+[   82.8s] N2_1.30 it2 done: E=-109.053064 best=-109.053064 dims=[148996] solve=[23.06]s mem=[46]MB wall=24.77s
+[   84.7s] N2_1.30 it3 start: K=1 p=1 b=1000 max_dim=None dims=[172225] prep=1.93s
+[  112.8s] N2_1.30 it3 done: E=-109.053691 best=-109.053691 dims=[172225] solve=[27.98]s mem=[52]MB wall=29.99s
+[  114.5s] N2_1.30 it4 start: K=1 p=1 b=1000 max_dim=None dims=[194481] prep=1.69s
+[  145.4s] N2_1.30 it4 done: E=-109.053869 best=-109.053869 dims=[194481] solve=[30.89]s mem=[49]MB wall=32.64s
+[  147.4s] N2_1.30 it5 start: K=1 p=1 b=1000 max_dim=None dims=[207025] prep=1.99s
+[  180.0s] N2_1.30 it5 done: E=-109.054349 best=-109.054349 dims=[207025] solve=[32.49]s mem=[52]MB wall=34.56s
+[  181.6s] N2_1.30 it6 start: K=1 p=1 b=1000 max_dim=None dims=[228484] prep=1.63s
+[  217.1s] N2_1.30 it6 done: E=-109.055273 best=-109.055273 dims=[228484] solve=[35.36]s mem=[57]MB wall=37.08s
+[  218.7s] N2_1.30 it7 start: K=1 p=1 b=1000 max_dim=None dims=[242064] prep=1.65s
+[  255.7s] N2_1.30 it7 done: E=-109.055492 best=-109.055492 dims=[242064] solve=[36.88]s mem=[48]MB wall=38.60s
+[  257.3s] N2_1.30 it8 start: K=1 p=1 b=1000 max_dim=None dims=[256036] prep=1.65s
+[  296.3s] N2_1.30 it8 done: E=-109.055561 best=-109.055561 dims=[256036] solve=[38.83]s mem=[45]MB wall=40.57s
+[  297.9s] N2_1.30 it9 start: K=1 p=1 b=1000 max_dim=None dims=[263169] prep=1.62s
+[  337.5s] N2_1.30 it9 done: E=-109.055613 best=-109.055613 dims=[263169] solve=[39.48]s mem=[45]MB wall=41.20s
+[  337.5s] N2_1.30 done (max_iterations) after 10 iterations, E=-109.05561331986925
+--- N2_1.30_s100000_b1000_K1_p1_seed11: ok in 327s (iters 10, core-s 297); grid elapsed 775.6 min, 34 left
+
+=== [48/81] N2_2.00_s100000_b1000_K1_p1_seed11  (mem avail 6203 MB, load 1.38)
+[    0.0s] starting workers
+[   22.0s] N2_2.00 got 100000 shots (modeled wait 0.0s, service 22.0s); total 100000
+[   23.6s] N2_2.00 it0 start: K=1 p=1 b=1000 max_dim=None dims=[69169] prep=1.63s
+[   46.2s] N2_2.00 it0 done: E=-108.822427 best=-108.822427 dims=[69169] solve=[22.54]s mem=[24]MB wall=24.21s
+[   46.8s] N2_2.00 it1 start: K=1 p=1 b=1000 max_dim=None dims=[93025] prep=0.57s
+[   75.0s] N2_2.00 it1 done: E=-108.825831 best=-108.825831 dims=[93025] solve=[28.17]s mem=[31]MB wall=28.80s
+[   75.6s] N2_2.00 it2 start: K=1 p=1 b=1000 max_dim=None dims=[103684] prep=0.58s
+[  107.2s] N2_2.00 it2 done: E=-108.827845 best=-108.827845 dims=[103684] solve=[31.55]s mem=[34]MB wall=32.19s
+[  107.8s] N2_2.00 it3 start: K=1 p=1 b=1000 max_dim=None dims=[116964] prep=0.58s
+[  142.8s] N2_2.00 it3 done: E=-108.830185 best=-108.830185 dims=[116964] solve=[34.92]s mem=[37]MB wall=35.57s
+[  143.4s] N2_2.00 it4 start: K=1 p=1 b=1000 max_dim=None dims=[123201] prep=0.57s
+[  179.5s] N2_2.00 it4 done: E=-108.830741 best=-108.830741 dims=[123201] solve=[36.14]s mem=[29]MB wall=36.76s
+[  180.5s] N2_2.00 it5 start: K=1 p=1 b=1000 max_dim=None dims=[128881] prep=0.94s
+[  218.1s] N2_2.00 it5 done: E=-108.831944 best=-108.831944 dims=[128881] solve=[37.58]s mem=[31]MB wall=38.57s
+[  218.6s] N2_2.00 it6 start: K=1 p=1 b=1000 max_dim=None dims=[132496] prep=0.50s
+[  252.4s] N2_2.00 it6 done: E=-108.832195 best=-108.832195 dims=[132496] solve=[33.69]s mem=[24]MB wall=34.24s
+[  252.8s] N2_2.00 it7 start: K=1 p=1 b=1000 max_dim=None dims=[135424] prep=0.44s
+[  285.2s] N2_2.00 it7 done: E=-108.832291 best=-108.832291 dims=[135424] solve=[32.37]s mem=[24]MB wall=32.86s
+[  285.7s] N2_2.00 it8 start: K=1 p=1 b=1000 max_dim=None dims=[141376] prep=0.46s
+[  319.3s] N2_2.00 it8 done: E=-108.832690 best=-108.832690 dims=[141376] solve=[33.6]s mem=[22]MB wall=34.11s
+[  319.8s] N2_2.00 it9 start: K=1 p=1 b=1000 max_dim=None dims=[142129] prep=0.43s
+[  353.9s] N2_2.00 it9 done: E=-108.832700 best=-108.832700 dims=[142129] solve=[34.06]s mem=[22]MB wall=34.54s
+[  353.9s] N2_2.00 done (max_iterations) after 10 iterations, E=-108.83270023010823
+--- N2_2.00_s100000_b1000_K1_p1_seed11: ok in 343s (iters 10, core-s 325); grid elapsed 781.4 min, 33 left
+
+=== [49/81] N2_1.00_s100000_b1000_K2_p1_seed11  (mem avail 6265 MB, load 1.34)
+[    0.0s] starting workers
+[   22.0s] N2_1.00 got 100000 shots (modeled wait 0.0s, service 22.0s); total 100000
+[   23.5s] N2_1.00 it0 start: K=2 p=1 b=1000 max_dim=None dims=[81796, 81225] prep=1.54s
+[   36.4s] N2_1.00 it0 done: E=-109.033308 best=-109.033308 dims=[81796, 81225] solve=[12.83, 12.61]s mem=[26, 25]MB wall=14.41s
+[   37.1s] N2_1.00 it1 start: K=2 p=1 b=1000 max_dim=None dims=[120409, 112225] prep=0.66s
+[   53.9s] N2_1.00 it1 done: E=-109.034570 best=-109.034570 dims=[120409, 112225] solve=[16.8, 15.96]s mem=[34, 32]MB wall=17.52s
+[   54.6s] N2_1.00 it2 start: K=2 p=1 b=1000 max_dim=None dims=[139876, 133225] prep=0.62s
+[   73.7s] N2_1.00 it2 done: E=-109.035509 best=-109.035509 dims=[139876, 133225] solve=[19.06, 18.42]s mem=[31, 30]MB wall=19.74s
+[   74.5s] N2_1.00 it3 start: K=2 p=1 b=1000 max_dim=None dims=[159201, 155236] prep=0.79s
+[   95.5s] N2_1.00 it3 done: E=-109.036317 best=-109.036317 dims=[159201, 155236] solve=[20.98, 20.7]s mem=[35, 33]MB wall=21.82s
+[   96.2s] N2_1.00 it4 start: K=2 p=1 b=1000 max_dim=None dims=[174724, 171396] prep=0.65s
+[  119.6s] N2_1.00 it4 done: E=-109.036642 best=-109.036642 dims=[174724, 171396] solve=[23.36, 23.33]s mem=[36, 35]MB wall=24.07s
+[  120.2s] N2_1.00 it5 start: K=2 p=1 b=1000 max_dim=None dims=[186624, 185761] prep=0.62s
+[  144.3s] N2_1.00 it5 done: E=-109.037444 best=-109.037444 dims=[186624, 185761] solve=[24.01, 23.88]s mem=[38, 37]MB wall=24.70s
+[  144.9s] N2_1.00 it6 start: K=2 p=1 b=1000 max_dim=None dims=[200704, 198916] prep=0.62s
+[  172.0s] N2_1.00 it6 done: E=-109.037946 best=-109.037946 dims=[200704, 198916] solve=[27.01, 25.03]s mem=[43, 40]MB wall=27.70s
+[  172.7s] N2_1.00 it7 start: K=2 p=1 b=1000 max_dim=None dims=[199809, 202500] prep=0.68s
+[  197.9s] N2_1.00 it7 done: E=-109.037955 best=-109.037955 dims=[199809, 202500] solve=[25.04, 25.2]s mem=[39, 39]MB wall=25.95s
+[  198.8s] N2_1.00 it8 start: K=2 p=1 b=1000 max_dim=None dims=[214369, 219024] prep=0.91s
+[  225.9s] N2_1.00 it8 done: E=-109.038080 best=-109.038080 dims=[214369, 219024] solve=[26.27, 26.98]s mem=[40, 44]MB wall=27.97s
+[  226.5s] N2_1.00 it9 start: K=2 p=1 b=1000 max_dim=None dims=[216225, 220900] prep=0.61s
+[  253.4s] N2_1.00 it9 done: E=-109.038148 best=-109.038148 dims=[216225, 220900] solve=[26.55, 26.81]s mem=[41, 43]MB wall=27.49s
+[  253.4s] N2_1.00 done (max_iterations) after 10 iterations, E=-109.03814770146725
+--- N2_1.00_s100000_b1000_K2_p1_seed11: ok in 246s (iters 10, core-s 442); grid elapsed 785.5 min, 32 left
+
+=== [50/81] N2_1.30_s100000_b1000_K2_p1_seed11  (mem avail 6275 MB, load 2.20)
+[    0.0s] starting workers
+[   22.0s] N2_1.30 got 100000 shots (modeled wait 0.0s, service 22.0s); total 100000
+[   24.3s] N2_1.30 it0 start: K=2 p=1 b=1000 max_dim=None dims=[72361, 61504] prep=2.26s
+[   37.0s] N2_1.30 it0 done: E=-109.048987 best=-109.048987 dims=[72361, 61504] solve=[12.62, 11.21]s mem=[26, 23]MB wall=14.92s
+[   38.5s] N2_1.30 it1 start: K=2 p=1 b=1000 max_dim=None dims=[111556, 119025] prep=1.57s
+[   59.8s] N2_1.30 it1 done: E=-109.052324 best=-109.052324 dims=[111556, 119025] solve=[20.52, 21.21]s mem=[37, 39]MB wall=22.84s
+[   61.1s] N2_1.30 it2 start: K=2 p=1 b=1000 max_dim=None dims=[149769, 148996] prep=1.32s
+[   86.0s] N2_1.30 it2 done: E=-109.053401 best=-109.053401 dims=[149769, 148996] solve=[24.69, 24.81]s mem=[39, 38]MB wall=26.19s
+[   87.3s] N2_1.30 it3 start: K=2 p=1 b=1000 max_dim=None dims=[173889, 175561] prep=1.31s
+[  116.0s] N2_1.30 it3 done: E=-109.054098 best=-109.054098 dims=[173889, 175561] solve=[27.99, 28.61]s mem=[43, 43]MB wall=29.99s
+[  117.5s] N2_1.30 it4 start: K=2 p=1 b=1000 max_dim=None dims=[199809, 194481] prep=1.49s
+[  149.9s] N2_1.30 it4 done: E=-109.054595 best=-109.054595 dims=[199809, 194481] solve=[31.47, 32.36]s mem=[45, 44]MB wall=33.92s
+[  151.3s] N2_1.30 it5 start: K=2 p=1 b=1000 max_dim=None dims=[221841, 218089] prep=1.43s
+[  187.5s] N2_1.30 it5 done: E=-109.054920 best=-109.054920 dims=[221841, 218089] solve=[36.12, 35.68]s mem=[50, 48]MB wall=37.63s
+[  189.2s] N2_1.30 it6 start: K=2 p=1 b=1000 max_dim=None dims=[238144, 235225] prep=1.64s
+[  226.9s] N2_1.30 it6 done: E=-109.055142 best=-109.055142 dims=[238144, 235225] solve=[37.62, 37.35]s mem=[52, 40]MB wall=39.35s
+[  228.3s] N2_1.30 it7 start: K=2 p=1 b=1000 max_dim=None dims=[254016, 251001] prep=1.35s
+[  267.7s] N2_1.30 it7 done: E=-109.055450 best=-109.055450 dims=[254016, 251001] solve=[39.36, 39.24]s mem=[42, 41]MB wall=40.80s
+[  269.0s] N2_1.30 it8 start: K=2 p=1 b=1000 max_dim=None dims=[265225, 269361] prep=1.32s
+[  308.4s] N2_1.30 it8 done: E=-109.055552 best=-109.055552 dims=[265225, 269361] solve=[38.99, 39.3]s mem=[42, 43]MB wall=40.72s
+[  309.9s] N2_1.30 it9 start: K=2 p=1 b=1000 max_dim=None dims=[276676, 272484] prep=1.47s
+[  353.0s] N2_1.30 it9 done: E=-109.055770 best=-109.055770 dims=[276676, 272484] solve=[43.06, 42.45]s mem=[44, 43]MB wall=44.62s
+[  353.0s] N2_1.30 done (max_iterations) after 10 iterations, E=-109.05576989000261
+--- N2_1.30_s100000_b1000_K2_p1_seed11: ok in 342s (iters 10, core-s 626); grid elapsed 791.1 min, 31 left
+
+=== [51/81] N2_2.00_s100000_b1000_K2_p1_seed11  (mem avail 6261 MB, load 2.41)
+[    0.0s] starting workers
+[   22.0s] N2_2.00 got 100000 shots (modeled wait 0.0s, service 22.0s); total 100000
+[   23.6s] N2_2.00 it0 start: K=2 p=1 b=1000 max_dim=None dims=[69169, 65025] prep=1.60s
+[   46.2s] N2_2.00 it0 done: E=-108.822786 best=-108.822786 dims=[69169, 65025] solve=[22.53, 20.86]s mem=[24, 23]MB wall=24.17s
+[   46.7s] N2_2.00 it1 start: K=2 p=1 b=1000 max_dim=None dims=[88209, 92416] prep=0.48s
+[   75.2s] N2_2.00 it1 done: E=-108.827451 best=-108.827451 dims=[88209, 92416] solve=[27.78, 28.45]s mem=[30, 31]MB wall=28.99s
+[   75.6s] N2_2.00 it2 start: K=2 p=1 b=1000 max_dim=None dims=[103041, 101761] prep=0.43s
+[  107.7s] N2_2.00 it2 done: E=-108.829872 best=-108.829872 dims=[103041, 101761] solve=[32.04, 31.95]s mem=[25, 24]MB wall=32.51s
+[  108.1s] N2_2.00 it3 start: K=2 p=1 b=1000 max_dim=None dims=[111556, 110889] prep=0.46s
+[  141.8s] N2_2.00 it3 done: E=-108.830935 best=-108.830935 dims=[111556, 110889] solve=[33.51, 33.59]s mem=[21, 20]MB wall=34.08s
+[  142.2s] N2_2.00 it4 start: K=2 p=1 b=1000 max_dim=None dims=[118336, 116964] prep=0.43s
+[  176.9s] N2_2.00 it4 done: E=-108.831530 best=-108.831530 dims=[118336, 116964] solve=[34.63, 34.37]s mem=[19, 19]MB wall=35.11s
+[  177.3s] N2_2.00 it5 start: K=2 p=1 b=1000 max_dim=None dims=[121801, 120409] prep=0.44s
+[  213.7s] N2_2.00 it5 done: E=-108.831908 best=-108.831908 dims=[121801, 120409] solve=[36.32, 35.95]s mem=[19, 19]MB wall=36.80s
+[  214.1s] N2_2.00 it6 start: K=2 p=1 b=1000 max_dim=None dims=[126025, 123201] prep=0.45s
+[  250.8s] N2_2.00 it6 done: E=-108.832133 best=-108.832133 dims=[126025, 123201] solve=[36.64, 36.28]s mem=[19, 19]MB wall=37.14s
+[  251.2s] N2_2.00 it7 start: K=2 p=1 b=1000 max_dim=None dims=[129600, 127449] prep=0.42s
+[  289.3s] N2_2.00 it7 done: E=-108.832517 best=-108.832517 dims=[129600, 127449] solve=[38.02, 37.73]s mem=[20, 19]MB wall=38.48s
+[  289.7s] N2_2.00 it8 start: K=2 p=1 b=1000 max_dim=None dims=[133225, 130321] prep=0.42s
+[  327.3s] N2_2.00 it8 done: E=-108.832581 best=-108.832581 dims=[133225, 130321] solve=[37.56, 37.31]s mem=[20, 20]MB wall=38.02s
+[  327.8s] N2_2.00 it9 start: K=2 p=1 b=1000 max_dim=None dims=[133956, 137641] prep=0.45s
+[  361.5s] N2_2.00 it9 done: E=-108.832869 best=-108.832869 dims=[133956, 137641] solve=[33.41, 33.67]s mem=[21, 21]MB wall=34.16s
+[  361.5s] N2_2.00 done (max_iterations) after 10 iterations, E=-108.83286896966808
+--- N2_2.00_s100000_b1000_K2_p1_seed11: ok in 1601s (iters 10, core-s 664); grid elapsed 817.8 min, 30 left
+
+=== [52/81] N2_1.00_s100000_b1000_K4_p1_seed11  (mem avail 6124 MB, load 4.83)
+[    0.0s] starting workers
+[   22.0s] N2_1.00 got 100000 shots (modeled wait 0.0s, service 22.0s); total 100000
+[   22.9s] N2_1.00 it0 start: K=4 p=1 b=1000 max_dim=None dims=[81796, 81225, 80656, 67600] prep=0.93s
+[   30.2s] N2_1.00 it0 done: E=-109.033308 best=-109.033308 dims=[81796, 81225, 80656, 67600] solve=[7.1, 7.2, 7.21, 6.36]s mem=[26, 25, 25, 23]MB wall=8.18s
+[   30.6s] N2_1.00 it1 start: K=4 p=1 b=1000 max_dim=None dims=[112225, 120409, 120409, 123201] prep=0.37s
+[   40.6s] N2_1.00 it1 done: E=-109.035441 best=-109.035441 dims=[112225, 120409, 120409, 123201] solve=[9.08, 10.05, 9.51, 9.59]s mem=[25, 27, 26, 27]MB wall=10.45s
+[   41.0s] N2_1.00 it2 start: K=4 p=1 b=1000 max_dim=None dims=[150544, 148225, 149769, 148996] prep=0.38s
+[   53.5s] N2_1.00 it2 done: E=-109.036628 best=-109.036628 dims=[150544, 148225, 149769, 148996] solve=[12.41, 12.05, 11.67, 11.64]s mem=[32, 30, 31, 31]MB wall=12.82s
+[   53.8s] N2_1.00 it3 start: K=4 p=1 b=1000 max_dim=None dims=[168100, 164836, 168100, 171396] prep=0.37s
+[   66.1s] N2_1.00 it3 done: E=-109.037352 best=-109.037352 dims=[168100, 164836, 168100, 171396] solve=[12.1, 12.09, 12.21, 12.1]s mem=[34, 33, 35, 36]MB wall=12.63s
+[   66.4s] N2_1.00 it4 start: K=4 p=1 b=1000 max_dim=None dims=[182329, 179776, 187489, 181476] prep=0.36s
+[   90.9s] N2_1.00 it4 done: E=-109.037858 best=-109.037858 dims=[182329, 179776, 187489, 181476] solve=[23.44, 24.19, 24.33, 24.07]s mem=[36, 35, 37, 35]MB wall=24.77s
+[   91.5s] N2_1.00 it5 start: K=4 p=1 b=1000 max_dim=None dims=[183184, 195364, 188356, 196249] prep=0.67s
+[  117.6s] N2_1.00 it5 done: E=-109.038029 best=-109.038029 dims=[183184, 195364, 188356, 196249] solve=[24.36, 25.93, 25.74, 26.01]s mem=[35, 38, 37, 39]MB wall=26.76s
+[  118.3s] N2_1.00 it6 start: K=4 p=1 b=1000 max_dim=None dims=[205209, 204304, 199809, 204304] prep=0.64s
+[  144.9s] N2_1.00 it6 done: E=-109.038305 best=-109.038305 dims=[205209, 204304, 199809, 204304] solve=[26.25, 26.54, 25.84, 26.61]s mem=[41, 40, 38, 41]MB wall=27.31s
+[  145.5s] N2_1.00 it7 start: K=4 p=1 b=1000 max_dim=None dims=[210681, 211600, 210681, 212521] prep=0.62s
+[  170.3s] N2_1.00 it7 done: E=-109.038459 best=-109.038459 dims=[210681, 211600, 210681, 212521] solve=[24.49, 24.7, 24.2, 24.12]s mem=[41, 40, 40, 41]MB wall=25.40s
+[  171.0s] N2_1.00 it8 start: K=4 p=1 b=1000 max_dim=None dims=[215296, 220900, 217156, 212521] prep=0.67s
+[  201.6s] N2_1.00 it8 done: E=-109.038674 best=-109.038674 dims=[215296, 220900, 217156, 212521] solve=[30.57, 29.09, 30.39, 30.13]s mem=[44, 42, 46, 43]MB wall=31.31s
+[  202.3s] N2_1.00 it9 start: K=4 p=1 b=1000 max_dim=None dims=[233289, 226576, 226576, 221841] prep=0.70s
+[  235.1s] N2_1.00 it9 done: E=-109.038748 best=-109.038748 dims=[233289, 226576, 226576, 221841] solve=[32.67, 31.88, 32.1, 31.52]s mem=[49, 46, 47, 45]MB wall=33.45s
+[  235.1s] N2_1.00 done (max_iterations) after 10 iterations, E=-109.03874807854243
+--- N2_1.00_s100000_b1000_K4_p1_seed11: ok in 229s (iters 10, core-s 814); grid elapsed 821.6 min, 29 left
+
+=== [53/81] N2_1.30_s100000_b1000_K4_p1_seed11  (mem avail 6229 MB, load 4.31)
+[    0.0s] starting workers
+[   22.0s] N2_1.30 got 100000 shots (modeled wait 0.0s, service 22.0s); total 100000
+[   24.1s] N2_1.30 it0 start: K=4 p=1 b=1000 max_dim=None dims=[72361, 61504, 65536, 65536] prep=2.11s
+[   38.6s] N2_1.30 it0 done: E=-109.049285 best=-109.049285 dims=[72361, 61504, 65536, 65536] solve=[14.4, 13.04, 13.91, 13.42]s mem=[26, 23, 24, 24]MB wall=16.56s
+[   39.8s] N2_1.30 it1 start: K=4 p=1 b=1000 max_dim=None dims=[106276, 99225, 103041, 110224] prep=1.24s
+[   60.5s] N2_1.30 it1 done: E=-109.052996 best=-109.052996 dims=[106276, 99225, 103041, 110224] solve=[19.77, 18.75, 19.76, 20.59]s mem=[27, 25, 26, 27]MB wall=21.89s
+[   61.7s] N2_1.30 it2 start: K=4 p=1 b=1000 max_dim=None dims=[137641, 134689, 135424, 145161] prep=1.27s
+[   83.3s] N2_1.30 it2 done: E=-109.054386 best=-109.054386 dims=[137641, 134689, 135424, 145161] solve=[20.41, 19.92, 20.02, 21.48]s mem=[32, 31, 31, 34]MB wall=22.81s
+[   84.6s] N2_1.30 it3 start: K=4 p=1 b=1000 max_dim=None dims=[173889, 167281, 161604, 173056] prep=1.27s
+[  116.3s] N2_1.30 it3 done: E=-109.055342 best=-109.055342 dims=[173889, 167281, 161604, 173056] solve=[31.5, 29.59, 28.6, 31.67]s mem=[41, 37, 35, 37]MB wall=33.02s
+[  117.5s] N2_1.30 it4 start: K=4 p=1 b=1000 max_dim=None dims=[190969, 194481, 199809, 191844] prep=1.23s
+[  148.9s] N2_1.30 it4 done: E=-109.055801 best=-109.055801 dims=[190969, 194481, 199809, 191844] solve=[29.93, 31.08, 31.3, 30.0]s mem=[43, 43, 33, 31]MB wall=32.61s
+[  150.3s] N2_1.30 it5 start: K=4 p=1 b=1000 max_dim=None dims=[212521, 214369, 207936, 213444] prep=1.40s
+[  184.7s] N2_1.30 it5 done: E=-109.056114 best=-109.056114 dims=[212521, 214369, 207936, 213444] solve=[33.65, 34.13, 33.11, 34.31]s mem=[34, 34, 32, 33]MB wall=35.78s
+[  186.2s] N2_1.30 it6 start: K=4 p=1 b=1000 max_dim=None dims=[228484, 224676, 223729, 224676] prep=1.49s
+[  225.3s] N2_1.30 it6 done: E=-109.056307 best=-109.056307 dims=[228484, 224676, 223729, 224676] solve=[38.46, 38.87, 38.83, 39.06]s mem=[36, 35, 34, 34]MB wall=40.64s
+[  227.0s] N2_1.30 it7 start: K=4 p=1 b=1000 max_dim=None dims=[244036, 241081, 237169, 239121] prep=1.68s
+[  267.9s] N2_1.30 it7 done: E=-109.056655 best=-109.056655 dims=[244036, 241081, 237169, 239121] solve=[40.83, 40.53, 39.97, 40.45]s mem=[38, 37, 37, 37]MB wall=42.58s
+[  269.1s] N2_1.30 it8 start: K=4 p=1 b=1000 max_dim=None dims=[249001, 256036, 249001, 248004] prep=1.21s
+[  311.3s] N2_1.30 it8 done: E=-109.056783 best=-109.056783 dims=[249001, 256036, 249001, 248004] solve=[41.33, 42.07, 42.04, 41.58]s mem=[39, 63, 40, 61]MB wall=43.35s
+[  312.5s] N2_1.30 it9 start: K=4 p=1 b=1000 max_dim=None dims=[262144, 266256, 266256, 267289] prep=1.23s
+[  357.9s] N2_1.30 it9 done: E=-109.057022 best=-109.057022 dims=[262144, 266256, 266256, 267289] solve=[43.26, 45.26, 44.7, 45.24]s mem=[40, 65, 41, 69]MB wall=46.59s
+[  357.9s] N2_1.30 done (max_iterations) after 10 iterations, E=-109.05702209161868
+--- N2_1.30_s100000_b1000_K4_p1_seed11: ok in 348s (iters 10, core-s 1260); grid elapsed 827.4 min, 28 left
+
+=== [54/81] N2_2.00_s100000_b1000_K4_p1_seed11  (mem avail 6222 MB, load 4.78)
+[    0.0s] starting workers
+[   22.0s] N2_2.00 got 100000 shots (modeled wait 0.0s, service 22.0s); total 100000
+[   23.5s] N2_2.00 it0 start: K=4 p=1 b=1000 max_dim=None dims=[69169, 65025, 70756, 68644] prep=1.43s
+[   48.5s] N2_2.00 it0 done: E=-108.822786 best=-108.822786 dims=[69169, 65025, 70756, 68644] solve=[25.02, 22.61, 24.97, 25.02]s mem=[24, 23, 25, 25]MB wall=26.51s
+[   48.9s] N2_2.00 it1 start: K=4 p=1 b=1000 max_dim=None dims=[89401, 92416, 92416, 90000] prep=0.41s
+[   79.9s] N2_2.00 it1 done: E=-108.828339 best=-108.828339 dims=[89401, 92416, 92416, 90000] solve=[29.9, 30.92, 30.71, 30.73]s mem=[22, 22, 21, 20]MB wall=31.37s
+[   80.4s] N2_2.00 it2 start: K=4 p=1 b=1000 max_dim=None dims=[106929, 103684, 104329, 104976] prep=0.48s
+[  114.5s] N2_2.00 it2 done: E=-108.829900 best=-108.829900 dims=[106929, 103684, 104329, 104976] solve=[34.13, 33.6, 33.22, 34.08]s mem=[18, 16, 17, 17]MB wall=34.64s
+[  115.0s] N2_2.00 it3 start: K=4 p=1 b=1000 max_dim=None dims=[111556, 115600, 111556, 111556] prep=0.41s
+[  147.7s] N2_2.00 it3 done: E=-108.830587 best=-108.830587 dims=[111556, 115600, 111556, 111556] solve=[31.96, 32.66, 31.93, 31.73]s mem=[17, 19, 17, 17]MB wall=33.11s
+[  147.9s] N2_2.00 it4 start: K=4 p=1 b=1000 max_dim=None dims=[122500, 121801, 123904, 123201] prep=0.27s
+[  188.0s] N2_2.00 it4 done: E=-108.831336 best=-108.831336 dims=[122500, 121801, 123904, 123201] solve=[40.02, 39.49, 39.63, 39.89]s mem=[20, 19, 20, 20]MB wall=40.34s
+[  188.6s] N2_2.00 it5 start: K=4 p=1 b=1000 max_dim=None dims=[126736, 126736, 127449, 126736] prep=0.56s
+[  228.7s] N2_2.00 it5 done: E=-108.831567 best=-108.831567 dims=[126736, 126736, 127449, 126736] solve=[39.99, 39.51, 40.07, 40.09]s mem=[19, 19, 20, 20]MB wall=40.71s
+[  229.1s] N2_2.00 it6 start: K=4 p=1 b=1000 max_dim=None dims=[132496, 132496, 132496, 131769] prep=0.42s
+[  267.1s] N2_2.00 it6 done: E=-108.832055 best=-108.832055 dims=[132496, 132496, 132496, 131769] solve=[37.89, 37.32, 37.08, 36.97]s mem=[20, 20, 20, 20]MB wall=38.35s
+[  267.5s] N2_2.00 it7 start: K=4 p=1 b=1000 max_dim=None dims=[137641, 139129, 136900, 138384] prep=0.47s
+[  310.8s] N2_2.00 it7 done: E=-108.832751 best=-108.832751 dims=[137641, 139129, 136900, 138384] solve=[42.18, 42.98, 42.65, 43.2]s mem=[21, 21, 21, 21]MB wall=43.74s
+[  311.4s] N2_2.00 it8 start: K=4 p=1 b=1000 max_dim=None dims=[142884, 140625, 142129, 142129] prep=0.59s
+[  354.9s] N2_2.00 it8 done: E=-108.832892 best=-108.832892 dims=[142884, 140625, 142129, 142129] solve=[43.5, 42.99, 42.8, 43.16]s mem=[22, 21, 21, 21]MB wall=44.14s
+[  355.4s] N2_2.00 it9 start: K=4 p=1 b=1000 max_dim=None dims=[144400, 145161, 142129, 143641] prep=0.43s
+[  400.5s] N2_2.00 it9 done: E=-108.832939 best=-108.832939 dims=[144400, 145161, 142129, 143641] solve=[43.14, 44.27, 43.55, 45.09]s mem=[22, 22, 21, 22]MB wall=45.57s
+[  400.5s] N2_2.00 done (max_iterations) after 10 iterations, E=-108.83293890031874
+--- N2_2.00_s100000_b1000_K4_p1_seed11: ok in 390s (iters 10, core-s 1473); grid elapsed 833.9 min, 27 left
+
+=== [55/81] N2_1.00_s20000_b2000_K1_p1_seed11  (mem avail 6241 MB, load 4.55)
+[    0.0s] starting workers
+[    6.0s] N2_1.00 got 20000 shots (modeled wait 0.0s, service 6.0s); total 20000
+[    6.3s] N2_1.00 it0 start: K=1 p=1 b=2000 max_dim=None dims=[68644] prep=0.34s
+[   15.5s] N2_1.00 it0 done: E=-109.030818 best=-109.030818 dims=[68644] solve=[9.11]s mem=[23]MB wall=9.49s
+[   15.8s] N2_1.00 it1 start: K=1 p=1 b=2000 max_dim=None dims=[74529] prep=0.33s
+[   25.6s] N2_1.00 it1 done: E=-109.030867 best=-109.030867 dims=[74529] solve=[9.71]s mem=[24]MB wall=10.09s
+[   25.8s] N2_1.00 it2 start: K=1 p=1 b=2000 max_dim=None dims=[84100] prep=0.22s
+[   36.8s] N2_1.00 it2 done: E=-109.031555 best=-109.031555 dims=[84100] solve=[10.98]s mem=[26]MB wall=11.24s
+[   37.0s] N2_1.00 it3 start: K=1 p=1 b=2000 max_dim=None dims=[87025] prep=0.21s
+[   48.4s] N2_1.00 it3 done: E=-109.031579 best=-109.031579 dims=[87025] solve=[11.37]s mem=[27]MB wall=11.62s
+[   48.7s] N2_1.00 it4 start: K=1 p=1 b=2000 max_dim=None dims=[88209] prep=0.21s
+[   59.6s] N2_1.00 it4 done: E=-109.031589 best=-109.031589 dims=[88209] solve=[10.96]s mem=[19]MB wall=11.19s
+[   59.8s] N2_1.00 it5 start: K=1 p=1 b=2000 max_dim=None dims=[89401] prep=0.14s
+[   67.2s] N2_1.00 it5 done: E=-109.031601 best=-109.031601 dims=[89401] solve=[7.38]s mem=[19]MB wall=7.54s
+[   67.3s] N2_1.00 it6 start: K=1 p=1 b=2000 max_dim=None dims=[90601] prep=0.13s
+[   75.0s] N2_1.00 it6 done: E=-109.031614 best=-109.031614 dims=[90601] solve=[7.66]s mem=[19]MB wall=7.82s
+[   75.1s] N2_1.00 it7 start: K=1 p=1 b=2000 max_dim=None dims=[91204] prep=0.13s
+[   82.6s] N2_1.00 it7 done: E=-109.031635 best=-109.031635 dims=[91204] solve=[7.48]s mem=[19]MB wall=7.64s
+[   82.8s] N2_1.00 it8 start: K=1 p=1 b=2000 max_dim=None dims=[93636] prep=0.14s
+[   90.7s] N2_1.00 it8 done: E=-109.031637 best=-109.031637 dims=[93636] solve=[7.85]s mem=[19]MB wall=8.01s
+[   90.8s] N2_1.00 it9 start: K=1 p=1 b=2000 max_dim=None dims=[95481] prep=0.15s
+[   98.4s] N2_1.00 it9 done: E=-109.031640 best=-109.031640 dims=[95481] solve=[7.57]s mem=[19]MB wall=7.75s
+[   98.4s] N2_1.00 done (max_iterations) after 10 iterations, E=-109.0316404442919
+--- N2_1.00_s20000_b2000_K1_p1_seed11: ok in 1020s (iters 10, core-s 90); grid elapsed 850.9 min, 26 left
+
+=== [56/81] N2_1.30_s20000_b2000_K1_p1_seed11  (mem avail 6203 MB, load 2.36)
+[    0.0s] starting workers
+[    6.0s] N2_1.30 got 20000 shots (modeled wait 0.0s, service 6.0s); total 20000
+[    6.3s] N2_1.30 it0 start: K=1 p=1 b=2000 max_dim=None dims=[137641] prep=0.35s
+[   18.5s] N2_1.30 it0 done: E=-109.053541 best=-109.053541 dims=[137641] solve=[12.08]s mem=[44]MB wall=12.47s
+[   18.7s] N2_1.30 it1 start: K=1 p=1 b=2000 max_dim=None dims=[190969] prep=0.25s
+[   34.9s] N2_1.30 it1 done: E=-109.055024 best=-109.055024 dims=[190969] solve=[16.15]s mem=[58]MB wall=16.45s
+[   35.2s] N2_1.30 it2 start: K=1 p=1 b=2000 max_dim=None dims=[219024] prep=0.25s
+[   61.2s] N2_1.30 it2 done: E=-109.055627 best=-109.055627 dims=[219024] solve=[25.93]s mem=[64]MB wall=26.24s
+[   61.7s] N2_1.30 it3 start: K=1 p=1 b=2000 max_dim=None dims=[237169] prep=0.51s
+[   94.3s] N2_1.30 it3 done: E=-109.055866 best=-109.055866 dims=[237169] solve=[32.54]s mem=[68]MB wall=33.14s
+[   94.7s] N2_1.30 it4 start: K=1 p=1 b=2000 max_dim=None dims=[253009] prep=0.42s
+[  127.5s] N2_1.30 it4 done: E=-109.056061 best=-109.056061 dims=[253009] solve=[32.66]s mem=[63]MB wall=33.16s
+[  127.9s] N2_1.30 it5 start: K=1 p=1 b=2000 max_dim=None dims=[261121] prep=0.41s
+[  161.9s] N2_1.30 it5 done: E=-109.056180 best=-109.056180 dims=[261121] solve=[33.97]s mem=[51]MB wall=34.44s
+[  162.5s] N2_1.30 it6 start: K=1 p=1 b=2000 max_dim=None dims=[267289] prep=0.62s
+[  186.3s] N2_1.30 it6 done: E=-109.056198 best=-109.056198 dims=[267289] solve=[23.73]s mem=[50]MB wall=24.42s
+[  186.6s] N2_1.30 it7 start: K=1 p=1 b=2000 max_dim=None dims=[274576] prep=0.25s
+[  208.9s] N2_1.30 it7 done: E=-109.056226 best=-109.056226 dims=[274576] solve=[22.25]s mem=[51]MB wall=22.56s
+[  209.1s] N2_1.30 it8 start: K=1 p=1 b=2000 max_dim=None dims=[277729] prep=0.24s
+[  230.7s] N2_1.30 it8 done: E=-109.056254 best=-109.056254 dims=[277729] solve=[21.46]s mem=[45]MB wall=21.79s
+[  230.9s] N2_1.30 it9 start: K=1 p=1 b=2000 max_dim=None dims=[276676] prep=0.25s
+[  252.3s] N2_1.30 it9 done: E=-109.056255 best=-109.056255 dims=[276676] solve=[21.32]s mem=[44]MB wall=21.62s
+[  252.3s] N2_1.30 done (max_iterations) after 10 iterations, E=-109.05625474815344
+--- N2_1.30_s20000_b2000_K1_p1_seed11: ok in 1168s (iters 10, core-s 243); grid elapsed 870.4 min, 25 left
+
+=== [57/81] N2_2.00_s20000_b2000_K1_p1_seed11  (mem avail 6249 MB, load 1.73)
+[    0.0s] starting workers
+[    6.0s] N2_2.00 got 20000 shots (modeled wait 0.0s, service 6.0s); total 20000
+[    6.3s] N2_2.00 it0 start: K=1 p=1 b=2000 max_dim=None dims=[27556] prep=0.29s
+[   15.8s] N2_2.00 it0 done: E=-108.808315 best=-108.808315 dims=[27556] solve=[9.52]s mem=[12]MB wall=9.84s
+[   16.0s] N2_2.00 it1 start: K=1 p=1 b=2000 max_dim=None dims=[30625] prep=0.16s
+[   26.5s] N2_2.00 it1 done: E=-108.809793 best=-108.809793 dims=[30625] solve=[10.4]s mem=[12]MB wall=10.61s
+[   26.6s] N2_2.00 it2 start: K=1 p=1 b=2000 max_dim=None dims=[32400] prep=0.19s
+[   36.8s] N2_2.00 it2 done: E=-108.810115 best=-108.810115 dims=[32400] solve=[10.14]s mem=[14]MB wall=10.36s
+[   37.0s] N2_2.00 it3 start: K=1 p=1 b=2000 max_dim=None dims=[34225] prep=0.15s
+[   47.5s] N2_2.00 it3 done: E=-108.810651 best=-108.810651 dims=[34225] solve=[10.51]s mem=[15]MB wall=10.70s
+[   47.7s] N2_2.00 it4 start: K=1 p=1 b=2000 max_dim=None dims=[36481] prep=0.16s
+[   58.6s] N2_2.00 it4 done: E=-108.811498 best=-108.811498 dims=[36481] solve=[10.96]s mem=[8]MB wall=11.14s
+[   58.9s] N2_2.00 it5 start: K=1 p=1 b=2000 max_dim=None dims=[37636] prep=0.20s
+[   69.9s] N2_2.00 it5 done: E=-108.812320 best=-108.812320 dims=[37636] solve=[11.03]s mem=[9]MB wall=11.25s
+[   70.1s] N2_2.00 it6 start: K=1 p=1 b=2000 max_dim=None dims=[38809] prep=0.15s
+[   81.2s] N2_2.00 it6 done: E=-108.812726 best=-108.812726 dims=[38809] solve=[11.15]s mem=[9]MB wall=11.32s
+[   81.4s] N2_2.00 it7 start: K=1 p=1 b=2000 max_dim=None dims=[40000] prep=0.15s
+[   92.9s] N2_2.00 it7 done: E=-108.813149 best=-108.813149 dims=[40000] solve=[11.52]s mem=[9]MB wall=11.69s
+[   93.1s] N2_2.00 it8 start: K=1 p=1 b=2000 max_dim=None dims=[41209] prep=0.16s
+[  105.8s] N2_2.00 it8 done: E=-108.813396 best=-108.813396 dims=[41209] solve=[12.65]s mem=[9]MB wall=12.83s
+[  105.9s] N2_2.00 it9 start: K=1 p=1 b=2000 max_dim=None dims=[42025] prep=0.18s
+[  118.2s] N2_2.00 it9 done: E=-108.813411 best=-108.813411 dims=[42025] solve=[12.25]s mem=[9]MB wall=12.46s
+[  118.2s] N2_2.00 done (max_iterations) after 10 iterations, E=-108.8134105840125
+--- N2_2.00_s20000_b2000_K1_p1_seed11: ok in 1043s (iters 10, core-s 110); grid elapsed 887.8 min, 24 left
+
+=== [58/81] N2_1.00_s20000_b2000_K2_p1_seed11  (mem avail 6158 MB, load 2.10)
+[    0.0s] starting workers
+[    6.0s] N2_1.00 got 20000 shots (modeled wait 0.0s, service 6.0s); total 20000
+[    6.2s] N2_1.00 it0 start: K=2 p=1 b=2000 max_dim=None dims=[68644, 68644] prep=0.22s
+[   12.2s] N2_1.00 it0 done: E=-109.030818 best=-109.030818 dims=[68644, 68644] solve=[5.94, 5.93]s mem=[23, 23]MB wall=6.19s
+[   12.3s] N2_1.00 it1 start: K=2 p=1 b=2000 max_dim=None dims=[74529, 74529] prep=0.14s
+[   18.9s] N2_1.00 it1 done: E=-109.030867 best=-109.030867 dims=[74529, 74529] solve=[6.57, 6.56]s mem=[24, 24]MB wall=6.73s
+[   19.1s] N2_1.00 it2 start: K=2 p=1 b=2000 max_dim=None dims=[84100, 84100] prep=0.16s
+[   26.6s] N2_1.00 it2 done: E=-109.031555 best=-109.031555 dims=[84100, 84100] solve=[7.47, 7.33]s mem=[18, 18]MB wall=7.65s
+[   26.7s] N2_1.00 it3 start: K=2 p=1 b=2000 max_dim=None dims=[87025, 87025] prep=0.13s
+[   33.9s] N2_1.00 it3 done: E=-109.031579 best=-109.031579 dims=[87025, 87025] solve=[7.08, 7.12]s mem=[19, 18]MB wall=7.28s
+[   34.0s] N2_1.00 it4 start: K=2 p=1 b=2000 max_dim=None dims=[88209, 88209] prep=0.13s
+[   41.5s] N2_1.00 it4 done: E=-109.031589 best=-109.031589 dims=[88209, 88209] solve=[7.44, 7.46]s mem=[18, 18]MB wall=7.62s
+[   41.6s] N2_1.00 it5 start: K=2 p=1 b=2000 max_dim=None dims=[89401, 89401] prep=0.13s
+[   48.8s] N2_1.00 it5 done: E=-109.031601 best=-109.031601 dims=[89401, 89401] solve=[7.13, 7.12]s mem=[18, 19]MB wall=7.28s
+[   48.9s] N2_1.00 it6 start: K=2 p=1 b=2000 max_dim=None dims=[90601, 90601] prep=0.13s
+[   56.5s] N2_1.00 it6 done: E=-109.031614 best=-109.031614 dims=[90601, 90601] solve=[7.55, 7.59]s mem=[19, 19]MB wall=7.74s
+[   56.6s] N2_1.00 it7 start: K=2 p=1 b=2000 max_dim=None dims=[91204, 91204] prep=0.13s
+[   64.0s] N2_1.00 it7 done: E=-109.031635 best=-109.031635 dims=[91204, 91204] solve=[7.31, 7.31]s mem=[18, 19]MB wall=7.47s
+[   64.1s] N2_1.00 it8 start: K=2 p=1 b=2000 max_dim=None dims=[93636, 93636] prep=0.13s
+[   71.8s] N2_1.00 it8 done: E=-109.031637 best=-109.031637 dims=[93636, 93636] solve=[7.67, 7.7]s mem=[19, 19]MB wall=7.85s
+[   71.9s] N2_1.00 it9 start: K=2 p=1 b=2000 max_dim=None dims=[95481, 95481] prep=0.13s
+[   79.7s] N2_1.00 it9 done: E=-109.031640 best=-109.031640 dims=[95481, 95481] solve=[7.73, 7.74]s mem=[20, 20]MB wall=7.90s
+[   79.7s] N2_1.00 done (max_iterations) after 10 iterations, E=-109.0316404442919
+--- N2_1.00_s20000_b2000_K2_p1_seed11: ok in 79s (iters 10, core-s 144); grid elapsed 889.1 min, 23 left
+
+=== [59/81] N2_1.30_s20000_b2000_K2_p1_seed11  (mem avail 6176 MB, load 2.15)
+[    0.0s] starting workers
+[    6.0s] N2_1.30 got 20000 shots (modeled wait 0.0s, service 6.0s); total 20000
+[    6.6s] N2_1.30 it0 start: K=2 p=1 b=2000 max_dim=None dims=[137641, 131044] prep=0.55s
+[   30.2s] N2_1.30 it0 done: E=-109.053541 best=-109.053541 dims=[137641, 131044] solve=[23.57, 22.69]s mem=[44, 42]MB wall=24.19s
+[   30.7s] N2_1.30 it1 start: K=2 p=1 b=2000 max_dim=None dims=[189225, 187489] prep=0.51s
+[   61.4s] N2_1.30 it1 done: E=-109.055776 best=-109.055776 dims=[189225, 187489] solve=[30.56, 30.61]s mem=[57, 56]MB wall=31.20s
+[   61.9s] N2_1.30 it2 start: K=2 p=1 b=2000 max_dim=None dims=[212521, 207025] prep=0.48s
+[   96.3s] N2_1.30 it2 done: E=-109.056276 best=-109.056276 dims=[212521, 207025] solve=[34.36, 33.8]s mem=[53, 52]MB wall=34.90s
+[   96.8s] N2_1.30 it3 start: K=2 p=1 b=2000 max_dim=None dims=[230400, 227529] prep=0.42s
+[  135.7s] N2_1.30 it3 done: E=-109.056512 best=-109.056512 dims=[230400, 227529] solve=[38.83, 38.57]s mem=[44, 43]MB wall=39.31s
+[  136.3s] N2_1.30 it4 start: K=2 p=1 b=2000 max_dim=None dims=[246016, 238144] prep=0.64s
+[  174.6s] N2_1.30 it4 done: E=-109.056817 best=-109.056817 dims=[246016, 238144] solve=[38.25, 37.12]s mem=[41, 39]MB wall=38.97s
+[  175.0s] N2_1.30 it5 start: K=2 p=1 b=2000 max_dim=None dims=[250000, 254016] prep=0.41s
+[  215.5s] N2_1.30 it5 done: E=-109.056990 best=-109.056990 dims=[250000, 254016] solve=[40.08, 40.34]s mem=[40, 41]MB wall=40.84s
+[  216.0s] N2_1.30 it6 start: K=2 p=1 b=2000 max_dim=None dims=[268324, 261121] prep=0.49s
+[  257.9s] N2_1.30 it6 done: E=-109.057081 best=-109.057081 dims=[268324, 261121] solve=[41.84, 40.96]s mem=[44, 42]MB wall=42.41s
+[  258.3s] N2_1.30 it7 start: K=2 p=1 b=2000 max_dim=None dims=[269361, 271441] prep=0.41s
+[  299.6s] N2_1.30 it7 done: E=-109.057125 best=-109.057125 dims=[269361, 271441] solve=[41.1, 41.21]s mem=[42, 43]MB wall=41.71s
+[  300.0s] N2_1.30 it8 start: K=2 p=1 b=2000 max_dim=None dims=[269361, 268324] prep=0.41s
+[  341.5s] N2_1.30 it8 done: E=-109.057146 best=-109.057146 dims=[269361, 268324] solve=[41.39, 41.34]s mem=[41, 40]MB wall=41.89s
+[  342.0s] N2_1.30 it9 start: K=2 p=1 b=2000 max_dim=None dims=[274576, 274576] prep=0.51s
+[  384.2s] N2_1.30 it9 done: E=-109.057154 best=-109.057154 dims=[274576, 274576] solve=[41.85, 42.13]s mem=[42, 43]MB wall=42.73s
+[  384.2s] N2_1.30 done (max_iterations) after 10 iterations, E=-109.05715357586405
+--- N2_1.30_s20000_b2000_K2_p1_seed11: ok in 722s (iters 10, core-s 742); grid elapsed 901.2 min, 22 left
+
+=== [60/81] N2_2.00_s20000_b2000_K2_p1_seed11  (mem avail 6259 MB, load 2.73)
+[    0.0s] starting workers
+[    6.0s] N2_2.00 got 20000 shots (modeled wait 0.0s, service 6.0s); total 20000
+[    6.3s] N2_2.00 it0 start: K=2 p=1 b=2000 max_dim=None dims=[27556, 27556] prep=0.30s
+[   17.1s] N2_2.00 it0 done: E=-108.808315 best=-108.808315 dims=[27556, 27556] solve=[10.69, 10.74]s mem=[12, 12]MB wall=11.06s
+[   17.2s] N2_2.00 it1 start: K=2 p=1 b=2000 max_dim=None dims=[30625, 30625] prep=0.11s
+[   26.8s] N2_2.00 it1 done: E=-108.809793 best=-108.809793 dims=[30625, 30625] solve=[9.61, 9.61]s mem=[13, 13]MB wall=9.75s
+[   26.9s] N2_2.00 it2 start: K=2 p=1 b=2000 max_dim=None dims=[32400, 32400] prep=0.10s
+[   33.6s] N2_2.00 it2 done: E=-108.810115 best=-108.810115 dims=[32400, 32400] solve=[6.69, 6.69]s mem=[7, 7]MB wall=6.81s
+[   33.7s] N2_2.00 it3 start: K=2 p=1 b=2000 max_dim=None dims=[34225, 34225] prep=0.10s
+[   40.2s] N2_2.00 it3 done: E=-108.810651 best=-108.810651 dims=[34225, 34225] solve=[6.41, 6.38]s mem=[8, 8]MB wall=6.53s
+[   40.2s] N2_2.00 it4 start: K=2 p=1 b=2000 max_dim=None dims=[36481, 36481] prep=0.09s
+[   46.7s] N2_2.00 it4 done: E=-108.811498 best=-108.811498 dims=[36481, 36481] solve=[6.47, 6.46]s mem=[8, 8]MB wall=6.57s
+[   46.8s] N2_2.00 it5 start: K=2 p=1 b=2000 max_dim=None dims=[37636, 37636] prep=0.09s
+[   53.6s] N2_2.00 it5 done: E=-108.812320 best=-108.812320 dims=[37636, 37636] solve=[6.76, 6.76]s mem=[8, 8]MB wall=6.87s
+[   53.7s] N2_2.00 it6 start: K=2 p=1 b=2000 max_dim=None dims=[38809, 38809] prep=0.09s
+[   61.0s] N2_2.00 it6 done: E=-108.812726 best=-108.812726 dims=[38809, 38809] solve=[7.32, 7.33]s mem=[8, 8]MB wall=7.44s
+[   61.1s] N2_2.00 it7 start: K=2 p=1 b=2000 max_dim=None dims=[40000, 40000] prep=0.10s
+[   68.6s] N2_2.00 it7 done: E=-108.813149 best=-108.813149 dims=[40000, 40000] solve=[7.39, 7.41]s mem=[8, 8]MB wall=7.52s
+[   68.7s] N2_2.00 it8 start: K=2 p=1 b=2000 max_dim=None dims=[41209, 41209] prep=0.12s
+[   77.2s] N2_2.00 it8 done: E=-108.813396 best=-108.813396 dims=[41209, 41209] solve=[8.54, 8.54]s mem=[8, 9]MB wall=8.68s
+[   77.3s] N2_2.00 it9 start: K=2 p=1 b=2000 max_dim=None dims=[42025, 42025] prep=0.10s
+[   85.7s] N2_2.00 it9 done: E=-108.813411 best=-108.813411 dims=[42025, 42025] solve=[8.34, 8.33]s mem=[9, 9]MB wall=8.45s
+[   85.7s] N2_2.00 done (max_iterations) after 10 iterations, E=-108.8134105840125
+--- N2_2.00_s20000_b2000_K2_p1_seed11: ok in 1011s (iters 10, core-s 157); grid elapsed 918.0 min, 21 left
+
+=== [61/81] N2_1.00_s20000_b2000_K4_p1_seed11  (mem avail 6224 MB, load 2.51)
+[    0.0s] starting workers
+[    6.0s] N2_1.00 got 20000 shots (modeled wait 0.0s, service 6.0s); total 20000
+[    6.2s] N2_1.00 it0 start: K=4 p=1 b=2000 max_dim=None dims=[68644, 68644, 68644, 68644] prep=0.21s
+[   12.5s] N2_1.00 it0 done: E=-109.030818 best=-109.030818 dims=[68644, 68644, 68644, 68644] solve=[5.88, 6.25, 5.97, 6.17]s mem=[23, 23, 23, 23]MB wall=6.49s
+[   12.6s] N2_1.00 it1 start: K=4 p=1 b=2000 max_dim=None dims=[74529, 74529, 74529, 74529] prep=0.12s
+[   19.7s] N2_1.00 it1 done: E=-109.030867 best=-109.030867 dims=[74529, 74529, 74529, 74529] solve=[6.51, 7.01, 6.58, 6.63]s mem=[16, 16, 16, 15]MB wall=7.15s
+[   19.8s] N2_1.00 it2 start: K=4 p=1 b=2000 max_dim=None dims=[84100, 84100, 84100, 84100] prep=0.12s
+[   31.9s] N2_1.00 it2 done: E=-109.031555 best=-109.031555 dims=[84100, 84100, 84100, 84100] solve=[11.56, 11.4, 11.65, 12.03]s mem=[18, 18, 18, 18]MB wall=12.22s
+[   32.1s] N2_1.00 it3 start: K=4 p=1 b=2000 max_dim=None dims=[87025, 87025, 87025, 87025] prep=0.23s
+[   47.2s] N2_1.00 it3 done: E=-109.031579 best=-109.031579 dims=[87025, 87025, 87025, 87025] solve=[14.77, 14.99, 14.89, 15.03]s mem=[18, 18, 18, 18]MB wall=15.31s
+[   47.4s] N2_1.00 it4 start: K=4 p=1 b=2000 max_dim=None dims=[88209, 88209, 88209, 88209] prep=0.21s
+[   61.7s] N2_1.00 it4 done: E=-109.031589 best=-109.031589 dims=[88209, 88209, 88209, 88209] solve=[13.69, 14.23, 14.15, 13.99]s mem=[18, 18, 18, 18]MB wall=14.49s
+[   61.9s] N2_1.00 it5 start: K=4 p=1 b=2000 max_dim=None dims=[89401, 89401, 89401, 89401] prep=0.22s
+[   76.8s] N2_1.00 it5 done: E=-109.031601 best=-109.031601 dims=[89401, 89401, 89401, 89401] solve=[14.6, 14.58, 14.86, 14.78]s mem=[19, 18, 19, 19]MB wall=15.12s
+[   77.0s] N2_1.00 it6 start: K=4 p=1 b=2000 max_dim=None dims=[90601, 90601, 90601, 90601] prep=0.20s
+[   92.1s] N2_1.00 it6 done: E=-109.031614 best=-109.031614 dims=[90601, 90601, 90601, 90601] solve=[15.06, 14.86, 14.75, 14.78]s mem=[18, 19, 18, 18]MB wall=15.31s
+[   92.3s] N2_1.00 it7 start: K=4 p=1 b=2000 max_dim=None dims=[91204, 91204, 91204, 91204] prep=0.22s
+[  107.6s] N2_1.00 it7 done: E=-109.031635 best=-109.031635 dims=[91204, 91204, 91204, 91204] solve=[14.98, 14.49, 14.95, 15.18]s mem=[18, 18, 19, 18]MB wall=15.45s
+[  107.8s] N2_1.00 it8 start: K=4 p=1 b=2000 max_dim=None dims=[93636, 93636, 93636, 93636] prep=0.25s
+[  123.5s] N2_1.00 it8 done: E=-109.031637 best=-109.031637 dims=[93636, 93636, 93636, 93636] solve=[15.16, 15.66, 15.23, 15.54]s mem=[19, 19, 19, 19]MB wall=15.95s
+[  123.8s] N2_1.00 it9 start: K=4 p=1 b=2000 max_dim=None dims=[95481, 95481, 95481, 95481] prep=0.25s
+[  138.8s] N2_1.00 it9 done: E=-109.031640 best=-109.031640 dims=[95481, 95481, 95481, 95481] solve=[14.59, 14.79, 14.95, 14.92]s mem=[19, 20, 20, 20]MB wall=15.24s
+[  138.8s] N2_1.00 done (max_iterations) after 10 iterations, E=-109.0316404442919
+--- N2_1.00_s20000_b2000_K4_p1_seed11: ok in 619s (iters 10, core-s 514); grid elapsed 928.3 min, 20 left
+
+=== [62/81] N2_1.30_s20000_b2000_K4_p1_seed11  (mem avail 6173 MB, load 5.56)
+[    0.0s] starting workers
+[    6.0s] N2_1.30 got 20000 shots (modeled wait 0.0s, service 6.0s); total 20000
+[    6.6s] N2_1.30 it0 start: K=4 p=1 b=2000 max_dim=None dims=[137641, 131044, 136900, 144400] prep=0.56s
+[   31.0s] N2_1.30 it0 done: E=-109.053725 best=-109.053725 dims=[137641, 131044, 136900, 144400] solve=[23.71, 23.14, 23.85, 24.42]s mem=[44, 42, 44, 45]MB wall=25.04s
+[   31.5s] N2_1.30 it1 start: K=4 p=1 b=2000 max_dim=None dims=[176400, 175561, 179776, 173889] prep=0.43s
+[   62.6s] N2_1.30 it1 done: E=-109.054971 best=-109.054971 dims=[176400, 175561, 179776, 173889] solve=[28.57, 30.66, 31.06, 30.35]s mem=[45, 45, 45, 44]MB wall=31.57s
+[   63.1s] N2_1.30 it2 start: K=4 p=1 b=2000 max_dim=None dims=[205209, 206116, 207936, 206116] prep=0.49s
+[   99.2s] N2_1.30 it2 done: E=-109.055650 best=-109.055650 dims=[205209, 206116, 207936, 206116] solve=[35.42, 35.91, 36.07, 36.07]s mem=[45, 35, 34, 34]MB wall=36.63s
+[   99.8s] N2_1.30 it3 start: K=4 p=1 b=2000 max_dim=None dims=[225625, 229441, 221841, 223729] prep=0.59s
+[  141.1s] N2_1.30 it3 done: E=-109.055820 best=-109.055820 dims=[225625, 229441, 221841, 223729] solve=[39.73, 41.17, 39.78, 40.4]s mem=[36, 37, 36, 36]MB wall=41.84s
+[  141.6s] N2_1.30 it4 start: K=4 p=1 b=2000 max_dim=None dims=[234256, 234256, 241081, 238144] prep=0.52s
+[  182.1s] N2_1.30 it4 done: E=-109.055920 best=-109.055920 dims=[234256, 234256, 241081, 238144] solve=[38.86, 39.64, 40.39, 40.02]s mem=[36, 37, 39, 36]MB wall=40.98s
+[  182.5s] N2_1.30 it5 start: K=4 p=1 b=2000 max_dim=None dims=[253009, 249001, 256036, 253009] prep=0.48s
+[  225.1s] N2_1.30 it5 done: E=-109.055965 best=-109.055965 dims=[253009, 249001, 256036, 253009] solve=[42.31, 41.7, 42.42, 42.05]s mem=[40, 38, 41, 39]MB wall=43.00s
+[  225.6s] N2_1.30 it6 start: K=4 p=1 b=2000 max_dim=None dims=[260100, 261121, 259081, 258064] prep=0.53s
+[  269.2s] N2_1.30 it6 done: E=-109.056135 best=-109.056135 dims=[260100, 261121, 259081, 258064] solve=[43.52, 43.49, 43.29, 43.14]s mem=[40, 40, 39, 39]MB wall=44.15s
+[  269.7s] N2_1.30 it7 start: K=4 p=1 b=2000 max_dim=None dims=[273529, 273529, 272484, 273529] prep=0.49s
+[  317.7s] N2_1.30 it7 done: E=-109.056168 best=-109.056168 dims=[273529, 273529, 272484, 273529] solve=[47.16, 47.76, 46.83, 47.91]s mem=[42, 44, 42, 43]MB wall=48.52s
+[  318.3s] N2_1.30 it8 start: K=4 p=1 b=2000 max_dim=None dims=[276676, 276676, 277729, 276676] prep=0.53s
+[  364.8s] N2_1.30 it8 done: E=-109.056242 best=-109.056242 dims=[276676, 276676, 277729, 276676] solve=[45.28, 45.26, 46.04, 46.44]s mem=[42, 41, 42, 42]MB wall=47.11s
+[  365.5s] N2_1.30 it9 start: K=4 p=1 b=2000 max_dim=None dims=[278784, 278784, 275625, 277729] prep=0.69s
+[  411.9s] N2_1.30 it9 done: E=-109.056246 best=-109.056246 dims=[278784, 278784, 275625, 277729] solve=[45.42, 45.69, 45.59, 46.28]s mem=[42, 42, 41, 42]MB wall=47.06s
+[  411.9s] N2_1.30 done (max_iterations) after 10 iterations, E=-109.05624647055046
+--- N2_1.30_s20000_b2000_K4_p1_seed11: ok in 402s (iters 10, core-s 1580); grid elapsed 935.0 min, 19 left
+
+=== [63/81] N2_2.00_s20000_b2000_K4_p1_seed11  (mem avail 6178 MB, load 4.30)
+[    0.0s] starting workers
+[    6.0s] N2_2.00 got 20000 shots (modeled wait 0.0s, service 6.0s); total 20000
+[    6.4s] N2_2.00 it0 start: K=4 p=1 b=2000 max_dim=None dims=[27556, 27556, 27556, 27556] prep=0.35s
+[   17.9s] N2_2.00 it0 done: E=-108.808315 best=-108.808315 dims=[27556, 27556, 27556, 27556] solve=[11.41, 11.5, 11.51, 11.43]s mem=[12, 12, 12, 12]MB wall=11.90s
+[   18.1s] N2_2.00 it1 start: K=4 p=1 b=2000 max_dim=None dims=[30625, 30625, 30625, 30625] prep=0.20s
+[   30.8s] N2_2.00 it1 done: E=-108.809793 best=-108.809793 dims=[30625, 30625, 30625, 30625] solve=[12.13, 12.46, 12.65, 12.27]s mem=[6, 6, 6, 6]MB wall=12.89s
+[   31.0s] N2_2.00 it2 start: K=4 p=1 b=2000 max_dim=None dims=[32400, 32400, 32400, 32400] prep=0.16s
+[   44.0s] N2_2.00 it2 done: E=-108.810115 best=-108.810115 dims=[32400, 32400, 32400, 32400] solve=[12.77, 12.98, 12.36, 12.66]s mem=[7, 6, 7, 6]MB wall=13.16s
+[   44.1s] N2_2.00 it3 start: K=4 p=1 b=2000 max_dim=None dims=[34225, 34225, 34225, 34225] prep=0.14s
+[   57.9s] N2_2.00 it3 done: E=-108.810651 best=-108.810651 dims=[34225, 34225, 34225, 34225] solve=[13.78, 13.44, 13.76, 13.1]s mem=[8, 7, 8, 7]MB wall=13.95s
+[   58.1s] N2_2.00 it4 start: K=4 p=1 b=2000 max_dim=None dims=[36481, 36481, 36481, 36481] prep=0.16s
+[   72.0s] N2_2.00 it4 done: E=-108.811498 best=-108.811498 dims=[36481, 36481, 36481, 36481] solve=[13.66, 13.89, 13.74, 13.79]s mem=[7, 8, 7, 7]MB wall=14.09s
+[   72.2s] N2_2.00 it5 start: K=4 p=1 b=2000 max_dim=None dims=[37636, 37636, 37636, 37636] prep=0.18s
+[   86.5s] N2_2.00 it5 done: E=-108.812320 best=-108.812320 dims=[37636, 37636, 37636, 37636] solve=[14.32, 14.2, 14.13, 14.31]s mem=[7, 8, 8, 7]MB wall=14.52s
+[   86.7s] N2_2.00 it6 start: K=4 p=1 b=2000 max_dim=None dims=[38809, 38809, 38809, 38809] prep=0.20s
+[  101.3s] N2_2.00 it6 done: E=-108.812726 best=-108.812726 dims=[38809, 38809, 38809, 38809] solve=[14.43, 14.14, 14.47, 14.5]s mem=[8, 8, 8, 8]MB wall=14.74s
+[  101.4s] N2_2.00 it7 start: K=4 p=1 b=2000 max_dim=None dims=[40000, 40000, 40000, 40000] prep=0.18s
+[  116.5s] N2_2.00 it7 done: E=-108.813149 best=-108.813149 dims=[40000, 40000, 40000, 40000] solve=[14.81, 14.73, 14.52, 15.03]s mem=[9, 8, 8, 8]MB wall=15.24s
+[  116.7s] N2_2.00 it8 start: K=4 p=1 b=2000 max_dim=None dims=[41209, 41209, 41209, 41209] prep=0.17s
+[  131.9s] N2_2.00 it8 done: E=-108.813396 best=-108.813396 dims=[41209, 41209, 41209, 41209] solve=[15.12, 14.94, 15.18, 14.86]s mem=[8, 9, 9, 9]MB wall=15.38s
+[  132.2s] N2_2.00 it9 start: K=4 p=1 b=2000 max_dim=None dims=[42025, 42025, 42025, 42025] prep=0.25s
+[  147.7s] N2_2.00 it9 done: E=-108.813411 best=-108.813411 dims=[42025, 42025, 42025, 42025] solve=[15.14, 15.46, 15.45, 15.34]s mem=[9, 9, 9, 9]MB wall=15.74s
+[  147.7s] N2_2.00 done (max_iterations) after 10 iterations, E=-108.8134105840125
+--- N2_2.00_s20000_b2000_K4_p1_seed11: ok in 144s (iters 10, core-s 552); grid elapsed 937.4 min, 18 left
+
+=== [64/81] N2_1.00_s50000_b2000_K1_p1_seed11  (mem avail 6245 MB, load 4.79)
+[    0.0s] starting workers
+[   12.0s] N2_1.00 got 50000 shots (modeled wait 0.0s, service 12.0s); total 50000
+[   13.0s] N2_1.00 it0 start: K=1 p=1 b=2000 max_dim=None dims=[150544] prep=0.93s
+[   29.9s] N2_1.00 it0 done: E=-109.035481 best=-109.035481 dims=[150544] solve=[16.82]s mem=[42]MB wall=17.82s
+[   30.2s] N2_1.00 it1 start: K=1 p=1 b=2000 max_dim=None dims=[160801] prep=0.39s
+[   48.7s] N2_1.00 it1 done: E=-109.036111 best=-109.036111 dims=[160801] solve=[18.37]s mem=[44]MB wall=18.83s
+[   49.1s] N2_1.00 it2 start: K=1 p=1 b=2000 max_dim=None dims=[173056] prep=0.41s
+[   67.5s] N2_1.00 it2 done: E=-109.036601 best=-109.036601 dims=[173056] solve=[18.34]s mem=[47]MB wall=18.82s
+[   67.9s] N2_1.00 it3 start: K=1 p=1 b=2000 max_dim=None dims=[184900] prep=0.39s
+[   87.6s] N2_1.00 it3 done: E=-109.036780 best=-109.036780 dims=[184900] solve=[19.63]s mem=[49]MB wall=20.10s
+[   88.1s] N2_1.00 it4 start: K=1 p=1 b=2000 max_dim=None dims=[187489] prep=0.44s
+[  108.1s] N2_1.00 it4 done: E=-109.036819 best=-109.036819 dims=[187489] solve=[20.04]s mem=[41]MB wall=20.53s
+[  108.6s] N2_1.00 it5 start: K=1 p=1 b=2000 max_dim=None dims=[192721] prep=0.45s
+[  129.0s] N2_1.00 it5 done: E=-109.037011 best=-109.037011 dims=[192721] solve=[20.33]s mem=[41]MB wall=20.83s
+[  129.2s] N2_1.00 it6 start: K=1 p=1 b=2000 max_dim=None dims=[192721] prep=0.24s
+[  148.3s] N2_1.00 it6 done: E=-109.037034 best=-109.037034 dims=[192721] solve=[18.98]s mem=[42]MB wall=19.28s
+[  148.6s] N2_1.00 it7 start: K=1 p=1 b=2000 max_dim=None dims=[196249] prep=0.40s
+[  169.7s] N2_1.00 it7 done: E=-109.037042 best=-109.037042 dims=[196249] solve=[21.02]s mem=[42]MB wall=21.49s
+[  170.1s] N2_1.00 it8 start: K=1 p=1 b=2000 max_dim=None dims=[197136] prep=0.39s
+[  191.0s] N2_1.00 it8 done: E=-109.037043 best=-109.037043 dims=[197136] solve=[20.8]s mem=[40]MB wall=21.25s
+[  191.4s] N2_1.00 it9 start: K=1 p=1 b=2000 max_dim=None dims=[198025] prep=0.42s
+[  212.5s] N2_1.00 it9 done: E=-109.037077 best=-109.037077 dims=[198025] solve=[21.07]s mem=[40]MB wall=21.56s
+[  212.5s] N2_1.00 done (max_iterations) after 10 iterations, E=-109.03707716655637
+--- N2_1.00_s50000_b2000_K1_p1_seed11: ok in 213s (iters 10, core-s 196); grid elapsed 941.0 min, 17 left
+
+=== [65/81] N2_1.30_s50000_b2000_K1_p1_seed11  (mem avail 6248 MB, load 1.80)
+[    0.0s] starting workers
+[   12.0s] N2_1.30 got 50000 shots (modeled wait 0.0s, service 12.0s); total 50000
+[   13.4s] N2_1.30 it0 start: K=1 p=1 b=2000 max_dim=None dims=[138384] prep=1.40s
+[   32.4s] N2_1.30 it0 done: E=-109.053070 best=-109.053070 dims=[138384] solve=[18.93]s mem=[44]MB wall=20.39s
+[   33.2s] N2_1.30 it1 start: K=1 p=1 b=2000 max_dim=None dims=[198916] prep=0.82s
+[   60.6s] N2_1.30 it1 done: E=-109.054304 best=-109.054304 dims=[198916] solve=[27.34]s mem=[60]MB wall=28.23s
+[   61.5s] N2_1.30 it2 start: K=1 p=1 b=2000 max_dim=None dims=[246016] prep=0.91s
+[   94.2s] N2_1.30 it2 done: E=-109.055227 best=-109.055227 dims=[246016] solve=[32.51]s mem=[71]MB wall=33.52s
+[   95.0s] N2_1.30 it3 start: K=1 p=1 b=2000 max_dim=None dims=[280900] prep=0.80s
+[  131.5s] N2_1.30 it3 done: E=-109.055572 best=-109.055572 dims=[280900] solve=[36.49]s mem=[80]MB wall=37.39s
+[  132.4s] N2_1.30 it4 start: K=1 p=1 b=2000 max_dim=None dims=[299209] prep=0.84s
+[  170.0s] N2_1.30 it4 done: E=-109.055854 best=-109.055854 dims=[299209] solve=[37.51]s mem=[74]MB wall=38.43s
+[  170.8s] N2_1.30 it5 start: K=1 p=1 b=2000 max_dim=None dims=[313600] prep=0.84s
+[  210.4s] N2_1.30 it5 done: E=-109.056049 best=-109.056049 dims=[313600] solve=[39.52]s mem=[64]MB wall=40.47s
+[  211.2s] N2_1.30 it6 start: K=1 p=1 b=2000 max_dim=None dims=[336400] prep=0.79s
+[  252.3s] N2_1.30 it6 done: E=-109.056310 best=-109.056310 dims=[336400] solve=[40.91]s mem=[65]MB wall=41.86s
+[  253.2s] N2_1.30 it7 start: K=1 p=1 b=2000 max_dim=None dims=[349281] prep=0.94s
+[  297.2s] N2_1.30 it7 done: E=-109.057379 best=-109.057379 dims=[349281] solve=[43.86]s mem=[66]MB wall=44.89s
+[  297.7s] N2_1.30 it8 start: K=1 p=1 b=2000 max_dim=None dims=[368449] prep=0.54s

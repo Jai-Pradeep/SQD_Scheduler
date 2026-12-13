@@ -1,0 +1,62 @@
+{
+ "policy": "fixed",
+ "total_cores": 6,
+ "mem_budget_mb": 4000,
+ "makespan_s": 53.91876501099978,
+ "jobs": [
+  {
+   "job_id": "N2_1.00",
+   "problem": "n2_cas12",
+   "pool": "N2_1.00",
+   "arrival_s": 0.0,
+   "t_done": 42.317181516000346,
+   "jct_s": 42.317181516000346,
+   "stop_reason": "policy_stop",
+   "iterations": 5,
+   "shots": 30000,
+   "best_energy": -108.94184411786802,
+   "core_seconds": 11.918915735002884,
+   "solve_seconds": 11.409219606000988,
+   "prep_seconds": 2.0280820740026684,
+   "qpu_service_s": 16.0,
+   "qpu_wait_s": 17.9969271309983,
+   "peak_mem_mb": 4.421875
+  },
+  {
+   "job_id": "N2_1.30",
+   "problem": "n2_cas12",
+   "pool": "N2_1.30",
+   "arrival_s": 5.0,
+   "t_done": 47.976281369999924,
+   "jct_s": 42.976281369999924,
+   "stop_reason": "policy_stop",
+   "iterations": 5,
+   "shots": 30000,
+   "best_energy": -108.98204821962094,
+   "core_seconds": 13.4101890380025,
+   "solve_seconds": 12.967293971003528,
+   "prep_seconds": 1.9663053659987781,
+   "qpu_service_s": 16.0,
+   "qpu_wait_s": 18.148269765000805,
+   "peak_mem_mb": 3.78515625
+  },
+  {
+   "job_id": "N2_2.00",
+   "problem": "n2_cas12",
+   "pool": "N2_2.00",
+   "arrival_s": 10.0,
+   "t_done": 53.91876501099978,
+   "jct_s": 43.91876501099978,
+   "stop_reason": "policy_stop",
+   "iterations": 5,
+   "shots": 30000,
+   "best_energy": -108.77599435768347,
+   "core_seconds": 29.619666143002178,
+   "solve_seconds": 28.901498829001866,
+   "prep_seconds": 2.005988114999127,
+   "qpu_service_s": 16.0,
+   "qpu_wait_s": 10.49175877199741,
+   "peak_mem_mb": 4.4140625
+  }
+ ]
+}

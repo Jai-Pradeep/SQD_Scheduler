@@ -1,0 +1,16 @@
+n2_631g_fc N2_0.90: norb=16 nelec=(5, 5) HF=-108.679361 CCSD=-108.863400 shots=200000 p_flip=0.01 -> data/n2_631g_fc/pools/N2_0.90.npz
+  done in 9s
+n2_631g_fc N2_1.00: norb=16 nelec=(5, 5) HF=-108.835237 CCSD=-109.039826 shots=200000 p_flip=0.01 -> data/n2_631g_fc/pools/N2_1.00.npz
+  done in 7s
+n2_631g_fc N2_1.10: norb=16 nelec=(5, 5) HF=-108.867618 CCSD=-109.093921 shots=200000 p_flip=0.01 -> data/n2_631g_fc/pools/N2_1.10.npz
+  done in 7s
+n2_631g_fc N2_1.30: norb=16 nelec=(5, 5) HF=-108.773482 CCSD=-109.047656 shots=200000 p_flip=0.01 -> data/n2_631g_fc/pools/N2_1.30.npz
+  done in 7s
+n2_631g_fc N2_1.60: norb=16 nelec=(5, 5) HF=-108.551571 CCSD=-108.908794 shots=200000 p_flip=0.01 -> data/n2_631g_fc/pools/N2_1.60.npz
+  done in 7s
+n2_631g_fc N2_2.00: norb=16 nelec=(5, 5) HF=-108.309601 CCSD=-108.866992 shots=200000 p_flip=0.01 -> data/n2_631g_fc/pools/N2_2.00.npz
+  done in 9s
+wrote data/n2_631g_fc/split.json
+n2_631g_fc N2_1.00: norb=16 nelec=(5, 5) HF=-108.835237 CCSD=-109.039826
+  FCI reference E=-109.046671778  (435s)
+  done in 436s
