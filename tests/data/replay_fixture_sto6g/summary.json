@@ -1,0 +1,44 @@
+{
+ "policy": "fixed",
+ "total_cores": 2,
+ "mem_budget_mb": 1000,
+ "makespan_s": 4.605586779998703,
+ "jobs": [
+  {
+   "job_id": "a",
+   "problem": "n2_sto6g",
+   "pool": "N2_1.00",
+   "arrival_s": 0.0,
+   "t_done": 4.131847171000118,
+   "jct_s": 4.131847171000118,
+   "stop_reason": "policy_stop",
+   "iterations": 3,
+   "shots": 30000,
+   "best_energy": -108.59516170954956,
+   "core_seconds": 4.579502284999762,
+   "solve_seconds": 0.5472941090029053,
+   "prep_seconds": 0.31404005799777224,
+   "qpu_service_s": 0.6300000000000001,
+   "qpu_wait_s": 0.0,
+   "peak_mem_mb": 4.1875
+  },
+  {
+   "job_id": "b",
+   "problem": "n2_sto6g",
+   "pool": "N2_1.20",
+   "arrival_s": 0.1,
+   "t_done": 4.605586779998703,
+   "jct_s": 4.505586779998703,
+   "stop_reason": "policy_stop",
+   "iterations": 3,
+   "shots": 30000,
+   "best_energy": -108.72676738998389,
+   "core_seconds": 2.971399638001458,
+   "solve_seconds": 0.6108901260031416,
+   "prep_seconds": 0.23282315300093614,
+   "qpu_service_s": 0.6300000000000001,
+   "qpu_wait_s": 0.11745571200000995,
+   "peak_mem_mb": 0.4765625
+  }
+ ]
+}
