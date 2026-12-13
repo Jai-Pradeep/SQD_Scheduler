@@ -1,6 +1,10 @@
 # One-geometry real-data validation: N2/6-31G hardware samples, label 1.0 (1.0975 Å)
 
 Date 2026-12-13. Approved plan executed as written, except where noted under "Deviations".
+
+> **Update 2026-12-14:** the two control runs (matched random samples, reversed bit order) are done; see
+> [`CONTROLS_REPORT.md`](CONTROLS_REPORT.md). Result: no measurable advantage from the hardware sample distribution
+> was demonstrated. The text below is the original report of the hardware run and is unchanged.
 The run was made in an isolated folder outside the repository with the qcs code at commit 948cf95. The SQD core
 (`qcs/sqd_step.py`, `worker.py`, `sampling.py`, `problems.py`) is byte-identical on `main` after the 2026-12-13
 integration. This folder is the committed copy of that work; paths below are relative to this folder.

@@ -41,6 +41,7 @@ Architecture: [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md).
 | Replay is biased | 0.67–0.76 of live strings; cost 0.55–0.91 of live | fig_replay_vs_live |
 | Replay b-fold validation | **failed** in both folds, all bond lengths | `06_replay_bfold/RESULTS.md` |
 | Real hardware samples (1 geometry) | pipeline works; 0.65% valid shots; 0.53 mHa at d ≈ 3.3M | `07_realdata_n2_631g/RESULTS.md` |
+| Controls on the same data (1 run each) | matched random 0.21 mHa, reversed order 1.38 mHa; no measurable hardware advantage | `07_realdata_n2_631g/CONTROLS_REPORT.md` |
 
 ## 4. Figures and tables (paths from the repository root)
 - `experiments/03_grid_analysis_81/supplementary/fig1_final_error_by_setting.png`
@@ -52,20 +53,37 @@ Architecture: [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md).
 - `experiments/05_replay_v0_81/fig_replay_vs_live.png` (and `.pdf`)
 - Tables: `experiments/03_grid_analysis_81/REPORT.md` (accuracy, shots, paired K, cost per iteration,
   sensitivity), `experiments/05_replay_v0_81/tables.json`, `experiments/06_replay_bfold/RESULTS.md`
-  (validation criteria), `experiments/07_realdata_n2_631g/RESULTS.md` (per-iteration hardware run).
+  (validation criteria), `experiments/07_realdata_n2_631g/RESULTS.md` (per-iteration hardware run),
+  `experiments/07_realdata_n2_631g/CONTROLS_REPORT.md` (hardware vs controls, per iteration).
 
 ## 5. Failed approaches and lessons
 - **Stand-in sampler** (`scripts/trial_sqd.py`): not real SQD (no batches, no recovery); replaced. Its 12-orbital
   cost model is still what the policies use — a known weakness.
 - **Wrapping the official SQD function** failed for scheduling (settings fixed at call time) → own stepper.
 - **LUCJ without `optimize=True`** gave ~99% Hartree–Fock samples (almost no new configurations).
-- **Memory** was expected to be a constraint; peak was 105 MB, so it is not.
+- **Memory** was expected to be a constraint; peak was 105 MB on the synthetic grid, so it is not (the real-data
+  runs peaked at 1.14 GB, still far below the 7.5 GB available).
 - **Interim analyses** on partial data overstated effects (e.g. 38× → ~20×) → always recompute on complete data.
 - **Replay** looked plausible until compared with live runs; silent flat extrapolation made it optimistic; it then
   failed the pre-registered validation. Lesson: validate a simulator before using it to rank anything.
 - **Host sleep** interrupted the grid once; monotonic timing kept costs valid.
 
-## 6. Claims we can safely make
+## 6. The evidence in five parts (one slide)
+1. **81-run synthetic study — established (one seed, synthetic samples, in-sample):** settings change the cost
+   of the same accuracy by ~20×; there is measurable waste (duplicate and unhelpful batches, late iterations);
+   oracle headroom 32–64%. No run reached chemical accuracy.
+2. **Replay validation — failed to establish** that the replay simulator predicts live string counts, cost or
+   time (outcome C in both folds); only cost *ordering* passed. Replay cannot be used to tune or rank policies.
+3. **Real-data validation — established** that the unchanged pipeline processes published IBM hardware samples
+   end to end and reaches 0.53 mHa from FCI at one geometry. Bit order could not be verified.
+4. **Controls — showed** that samples with the same electron counts but random orbital positions reached 0.21 mHa
+   and reversed bit order 1.38 mHa (one run each; all three runs reached 1.6 mHa). No measurable advantage
+   from the hardware sample distribution was demonstrated; recovery and classical diagonalization are major
+   contributors.
+5. **Unproven:** that Goodput or any adaptive policy saves resources, any ranking of policies, and anything about
+   multi-user scheduling (mutual slowdown, fairness, throughput). None of these was evaluated.
+
+## 7. Claims we can safely make
 - We built a working prototype: SQD stepper equal to the official function, live concurrent runtime, logging,
   models, four policies, replay simulator, evaluation and a guarded tuning/held-out pipeline (100 tests pass).
 - On our synthetic N2 workload (one seed), settings change the cost of the same accuracy by ~20×, and there is
@@ -73,15 +91,25 @@ Architecture: [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md).
 - In-sample, an oracle choosing settings per molecule could save roughly a third to two thirds of compute.
 - Our replay simulator is not yet accurate enough to evaluate policies, and we showed this with a pre-specified test.
 - Our pipeline processes real published hardware samples end to end.
+- On one geometry of the published N2/6-31G hardware data, the hardware run, a matched random control and a
+  reversed-order control all reached the 1.6 mHa threshold within 10 iterations (0.53 / 0.21 / 1.38 mHa).
+- In that single experiment, no measurable advantage from the hardware sample distribution was demonstrated: the
+  hardware vs random difference (0.31 mHa) is below our 0.5 mHa threshold for single runs, and the random control
+  used a larger subspace and about 15% more CPU time.
+- Configuration recovery and classical diagonalization over a large subspace (3.2–3.7M determinants) are important
+  contributors to the accuracy on these data.
 
-## 7. Claims we must NOT make
+## 8. Claims we must NOT make
 - That Goodput (or any adaptive policy) saves resources — it was never tuned, run live or evaluated.
 - That any policy ranks above another.
 - That results generalise beyond one molecule, three bond lengths, one seed, synthetic noise, one laptop.
 - That QPU times are real (they are modelled) or that jobs' mutual slowdown was measured (it was not).
 - That we reach chemical accuracy on the main grid (we do not).
 - That the hardware-sample run "beats" the published result or shows quantum benefit: versions and settings
-  differ, the samples are near-uniform noise, and the random/reversed-bit-order controls are still pending.
+  differ, and the samples are near-uniform noise.
+- That random samples are better than hardware samples, or that the hardware samples contain no useful
+  information (one run per condition, one geometry, one seed).
+- That bit order matters, or that the original bit order is verified (neither is established).
 - That the draft pre-registration governed the experiments (it is an unapproved draft).
 - Any number from `experiments/04_interim_analyses_SUPERSEDED/`.
 - The smoke test (8-orbital tutorial problem, 0.128 mHa) as a performance result: it is a functional check only,

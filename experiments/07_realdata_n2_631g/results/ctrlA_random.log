@@ -1,0 +1,12 @@
+it 0: d_pre=[1708249] d=[1708249] E=-109.08645044 solve=46.7s cpu=176.1s rss=652MB prep=22.1s changed=None
+it 1: d_pre=[2452356] d=[2452356] E=-109.09734394 solve=65.8s cpu=246.8s rss=882MB prep=20.8s changed=None
+it 2: d_pre=[2856100] d=[2856100] E=-109.09960469 solve=71.9s cpu=271.6s rss=970MB prep=20.7s changed=None
+it 3: d_pre=[3168400] d=[3168400] E=-109.10160257 solve=79.9s cpu=298.6s rss=973MB prep=21.3s changed=None
+it 4: d_pre=[3422500] d=[3422500] E=-109.10226244 solve=85.0s cpu=317.6s rss=1027MB prep=21.6s changed=None
+it 5: d_pre=[3553225] d=[3553225] E=-109.10240987 solve=90.8s cpu=337.4s rss=1055MB prep=22.0s changed=None
+it 6: d_pre=[3602404] d=[3602404] E=-109.10251567 solve=92.7s cpu=346.1s rss=1072MB prep=23.8s changed=None
+it 7: d_pre=[3640464] d=[3640464] E=-109.10256122 solve=100.9s cpu=374.0s rss=1136MB prep=20.2s changed=None
+it 8: d_pre=[3648100] d=[3648100] E=-109.10266177 solve=95.3s cpu=349.2s rss=1087MB prep=22.2s changed=None
+it 9: d_pre=[3705625] d=[3705625] E=-109.10267457 solve=98.6s cpu=360.9s rss=1095MB prep=21.9s changed=None
+status: completed
+exit 0

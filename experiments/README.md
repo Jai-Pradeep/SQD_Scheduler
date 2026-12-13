@@ -24,8 +24,28 @@ runs). Committed evidence lives here; the two `results/` sub-folders inside `07_
 | 4 | Interim analyses (24/54/64 runs) | `04_interim_analyses_SUPERSEDED/` | superseded by 3 |
 | 5 | Replay vs live, v0 (leave-one-run-out) | `05_replay_v0_81/` | done; replay biased |
 | 6 | Replay b-fold validation (pre-registered criteria) | `06_replay_bfold/` | done; **failed** |
-| 7 | Real hardware samples, one geometry | `07_realdata_n2_631g/` | done; controls pending |
+| 7 | Real hardware samples, one geometry, with two controls | `07_realdata_n2_631g/` | done; no measurable hardware advantage |
 | – | Policy tuning and held-out evaluation | not run | blocked (see 6 and `docs/batch3_review.md`) |
+
+## What the evidence establishes, in five parts
+1. **The 81-run synthetic study (sections 2–3) established**, for one molecule, three bond lengths, one seed and
+   synthetic samples, in-sample: the same accuracy costs up to ~20× more core-seconds depending on the settings;
+   there is measurable waste (18.4% duplicate batch work, extra batches that rarely help, late iterations with
+   32–60× smaller gains per core-second); an oracle could save 32–64%. No run reached chemical accuracy.
+2. **The replay validation (sections 5–6) failed to establish** that the replay simulator predicts live string
+   counts, cost or time: outcome C in both folds at all bond lengths; only cost ordering passed. Replay may not be
+   used to tune or rank policies.
+3. **The real-data validation (section 7) established** that the unchanged pipeline processes published IBM
+   hardware samples end to end and reaches 0.53 mHa from FCI at one geometry (d ≈ 3.3M). The bit order of the
+   data could not be verified.
+4. **The controls (section 7) showed** that, in one run per condition, samples with the same electron counts but
+   random orbital positions reached 0.21 mHa and reversed bit order 1.38 mHa. All three runs reached 1.6 mHa. The
+   hardware vs random difference (0.31 mHa) is below the 0.5 mHa single-run threshold, so **no measurable advantage
+   from the hardware sample distribution was demonstrated**; this does not show that random samples are better or
+   that the hardware samples carry no information. Recovery and classical diagonalization are major contributors.
+5. **Unproven:** that Goodput or any adaptive policy reduces cost at equal accuracy; any ranking of policies;
+   held-out generalisation; and everything about multi-user scheduling (mutual slowdown, fairness, throughput under
+   contention). None of these was run or evaluated (see "Not run" at the end).
 
 ---
 
@@ -119,8 +139,17 @@ folder.** `docs/PREREGISTRATION.md` is an unapproved draft written during the gr
   uniform noise); bit order could not be verified from the data. The run reached 0.53 mHa from FCI at
   d ≈ 3.3M (published hardware SQD: 5.0 mHa at d ≈ 4M, different SQD version and unknown settings — not
   comparable). Subspaces were 15–17× larger and iterations ~10× more CPU than in the synthetic grid.
-- **Pending:** two approved controls (matched random samples; reversed bit order) are still being run and will be
-  added in a separate update. Until then, **do not attribute the accuracy to the quantum samples.**
+- **Controls (2026-12-14):** procedures fixed before the runs in `07_realdata_n2_631g/CONTROLS.md`; report in
+  `CONTROLS_REPORT.md`. Control A shuffles the orbital positions within every shot (same electron counts, seed
+  20261213); control B reverses the bit order. Settings, Hamiltonian and SQD seed identical to the hardware run.
+  Raw results: `results/ctrlA_random/`, `results/ctrlB_reversed/`, their logs, `results/controls_comparison.json`,
+  `data/controls_provenance.json`; scripts `make_controls.py`, `compare_controls.py`. The control `.npz` samples are
+  derived from third-party data and not committed; `make_controls.py` regenerates them (hash-checked 2026-12-14).
+- **Control result (one run each, derived error vs FCI):** hardware 0.53 mHa, matched random 0.21 mHa, reversed
+  1.38 mHa; first below 1.6 mHa at iteration 7 / 4 / 9. The random control used a larger subspace (+12%) and ~15%
+  more measured CPU-s. **No measurable advantage from the hardware sample distribution was demonstrated**; an
+  ordering effect is not established; the original bit order remains unverified. Do not attribute the accuracy
+  to the quantum samples.
 
 ## Not run (and why)
 Policy tuning, the held-out evaluation, ablations and any live run of an adaptive policy. The pipeline exists
