@@ -44,9 +44,9 @@
  },
  "spec_file": "configs/grid_error_cost.toml",
  "git": {
-  "commit": "473d1983feecbef7d55de11f172d65c10d5acb5d",
+  "commit": "70ef5abe216203b385c6f30e8a57aa5d6317ab0a",
   "branch": "feat/runtime-error-cost",
-  "dirty": false
+  "dirty": true
  },
  "versions": {
   "python": "3.12.3",
@@ -60,13 +60,13 @@
   "node": "WhiteFang",
   "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
   "physical_cores": 8,
-  "mem_available_mb": 6291.3,
+  "mem_available_mb": 6389.5,
   "mem_total_mb": 7531.9,
-  "load1": 0.69384765625,
+  "load1": 1.3291015625,
   "logical_cpus": 16
  },
- "launched": "2026-12-12T21:54:08+0530",
- "pid": 55868,
+ "launched": "2026-12-13T15:11:17+0530",
+ "pid": 54812,
  "n_runs": 81,
  "run_order": [
   "N2_1.00_s20000_b500_K1_p1_seed11",
