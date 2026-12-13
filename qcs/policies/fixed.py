@@ -40,10 +40,17 @@ class FixedPolicy:
             if missing > 0 and job.shots_remaining_in_pool > 0:
                 actions[job.job_id] = Action(request_shots=missing)
                 continue
-            cores = self.num_batches * self.threads_per_batch
+            if job.shots_available == 0:  # pool exhausted before any shot arrived: a solve would have 0 shots
+                actions[job.job_id] = Action(stop=True)
+                continue
+            # Clip to the machine so that K*p > total_cores cannot wait forever (deadlock). Configs with
+            # K*p <= total_cores (every real config so far, grid_v1 included) are unaffected.
+            p = min(self.threads_per_batch, cluster.total_cores)
+            k = max(1, min(self.num_batches, cluster.total_cores // p))
+            cores = k * p
             if cores <= free_cores and self.mem_reserve_mb <= free_mem:
-                actions[job.job_id] = Action(samples_per_batch=self.samples_per_batch, num_batches=self.num_batches,
-                                             threads_per_batch=self.threads_per_batch, max_dim=self.max_dim,
+                actions[job.job_id] = Action(samples_per_batch=self.samples_per_batch, num_batches=k,
+                                             threads_per_batch=p, max_dim=self.max_dim,
                                              mem_reserve_mb=self.mem_reserve_mb)
                 free_cores -= cores
                 free_mem -= self.mem_reserve_mb
