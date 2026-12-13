@@ -1,0 +1,46 @@
+{
+ "run": {
+  "geometry": "N2_2.00",
+  "shots": 50000,
+  "samples_per_batch": 2000,
+  "num_batches": 4,
+  "threads_per_batch": 1,
+  "seed": 11,
+  "run_id": "N2_2.00_s50000_b2000_K4_p1_seed11"
+ },
+ "grid": "grid_v1",
+ "problem": "n2_631g_fc",
+ "iterations": 10,
+ "policy": {
+  "name": "fixed",
+  "initial_shots": 50000,
+  "shots_per_iteration": 0,
+  "samples_per_batch": 2000,
+  "num_batches": 4,
+  "threads_per_batch": 1,
+  "max_dim": null,
+  "iterations": 10,
+  "energy_tol": null,
+  "mem_reserve_mb": 0.0
+ },
+ "runtime": {
+  "total_cores": 4,
+  "mem_budget_mb": 5000,
+  "max_wall_s": 1200
+ },
+ "qpu": {
+  "overhead_s": 2.0,
+  "per_shot_s": 0.0002
+ },
+ "git": {
+  "commit": "70ef5abe216203b385c6f30e8a57aa5d6317ab0a",
+  "branch": "feat/runtime-error-cost",
+  "dirty": true
+ },
+ "resources_before": {
+  "mem_available_mb": 6348.9,
+  "mem_total_mb": 7531.9,
+  "load1": 4.18994140625,
+  "logical_cpus": 16
+ }
+}

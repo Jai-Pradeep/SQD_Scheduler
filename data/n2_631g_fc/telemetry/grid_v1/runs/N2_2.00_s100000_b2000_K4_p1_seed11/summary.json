@@ -1,0 +1,26 @@
+{
+ "policy": "fixed",
+ "total_cores": 4,
+ "mem_budget_mb": 5000,
+ "makespan_s": 449.191595622,
+ "jobs": [
+  {
+   "job_id": "N2_2.00",
+   "problem": "n2_631g_fc",
+   "pool": "N2_2.00",
+   "arrival_s": 0.0,
+   "t_done": 449.191595622,
+   "jct_s": 449.191595622,
+   "stop_reason": "max_iterations",
+   "iterations": 10,
+   "shots": 100000,
+   "best_energy": -108.83335896133758,
+   "core_seconds": 1669.2962893999984,
+   "solve_seconds": 1666.9613927599985,
+   "prep_seconds": 5.985146132999944,
+   "qpu_service_s": 22.0,
+   "qpu_wait_s": 0.0,
+   "peak_mem_mb": 38.18359375
+  }
+ ]
+}
